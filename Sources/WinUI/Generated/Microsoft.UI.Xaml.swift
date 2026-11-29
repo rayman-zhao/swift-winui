@@ -87,6 +87,36 @@ extension WinUI.ElementHighContrastAdjustment {
 }
 extension WinUI.ElementHighContrastAdjustment: @retroactive Hashable, @retroactive Codable, @retroactive @unchecked Sendable {}
 
+// MARK: - ElementSoundKind
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.elementsoundkind)
+public typealias ElementSoundKind = __x_ABI_CMicrosoft_CUI_CXaml_CElementSoundKind
+
+extension WinUI.ElementSoundKind {
+    public static var focus : WinUI.ElementSoundKind {
+        __x_ABI_CMicrosoft_CUI_CXaml_CElementSoundKind_Focus
+    }
+    public static var invoke : WinUI.ElementSoundKind {
+        __x_ABI_CMicrosoft_CUI_CXaml_CElementSoundKind_Invoke
+    }
+    public static var show : WinUI.ElementSoundKind {
+        __x_ABI_CMicrosoft_CUI_CXaml_CElementSoundKind_Show
+    }
+    public static var hide : WinUI.ElementSoundKind {
+        __x_ABI_CMicrosoft_CUI_CXaml_CElementSoundKind_Hide
+    }
+    public static var movePrevious : WinUI.ElementSoundKind {
+        __x_ABI_CMicrosoft_CUI_CXaml_CElementSoundKind_MovePrevious
+    }
+    public static var moveNext : WinUI.ElementSoundKind {
+        __x_ABI_CMicrosoft_CUI_CXaml_CElementSoundKind_MoveNext
+    }
+    public static var goBack : WinUI.ElementSoundKind {
+        __x_ABI_CMicrosoft_CUI_CXaml_CElementSoundKind_GoBack
+    }
+}
+extension WinUI.ElementSoundKind: @retroactive Hashable, @retroactive Codable, @retroactive @unchecked Sendable {}
+
 // MARK: - ElementSoundMode
 
 /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.elementsoundmode)
@@ -104,6 +134,42 @@ extension WinUI.ElementSoundMode {
     }
 }
 extension WinUI.ElementSoundMode: @retroactive Hashable, @retroactive Codable, @retroactive @unchecked Sendable {}
+
+// MARK: - ElementSoundPlayerState
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.elementsoundplayerstate)
+public typealias ElementSoundPlayerState = __x_ABI_CMicrosoft_CUI_CXaml_CElementSoundPlayerState
+
+extension WinUI.ElementSoundPlayerState {
+    public static var auto : WinUI.ElementSoundPlayerState {
+        __x_ABI_CMicrosoft_CUI_CXaml_CElementSoundPlayerState_Auto
+    }
+    public static var off : WinUI.ElementSoundPlayerState {
+        __x_ABI_CMicrosoft_CUI_CXaml_CElementSoundPlayerState_Off
+    }
+    public static var on : WinUI.ElementSoundPlayerState {
+        __x_ABI_CMicrosoft_CUI_CXaml_CElementSoundPlayerState_On
+    }
+}
+extension WinUI.ElementSoundPlayerState: @retroactive Hashable, @retroactive Codable, @retroactive @unchecked Sendable {}
+
+// MARK: - ElementSpatialAudioMode
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.elementspatialaudiomode)
+public typealias ElementSpatialAudioMode = __x_ABI_CMicrosoft_CUI_CXaml_CElementSpatialAudioMode
+
+extension WinUI.ElementSpatialAudioMode {
+    public static var auto : WinUI.ElementSpatialAudioMode {
+        __x_ABI_CMicrosoft_CUI_CXaml_CElementSpatialAudioMode_Auto
+    }
+    public static var off : WinUI.ElementSpatialAudioMode {
+        __x_ABI_CMicrosoft_CUI_CXaml_CElementSpatialAudioMode_Off
+    }
+    public static var on : WinUI.ElementSpatialAudioMode {
+        __x_ABI_CMicrosoft_CUI_CXaml_CElementSpatialAudioMode_On
+    }
+}
+extension WinUI.ElementSpatialAudioMode: @retroactive Hashable, @retroactive Codable, @retroactive @unchecked Sendable {}
 
 // MARK: - ElementTheme
 
@@ -5130,6 +5196,146 @@ extension __ABI_Microsoft_UI_Xaml {
                 innerInterface = WindowsFoundation.IInspectable(_innerInterface!)
             }
             return IElementFactoryRecycleArgs(value!)
+        }
+
+    }
+
+}
+// MARK: - ElementSoundPlayer
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.elementsoundplayer)
+@MainActor
+public final class ElementSoundPlayer : WinRTClass, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml.IElementSoundPlayer
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CIElementSoundPlayer
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    private static nonisolated let _IElementSoundPlayerStatics: __ABI_Microsoft_UI_Xaml.IElementSoundPlayerStatics = try! RoGetActivationFactory("Microsoft.UI.Xaml.ElementSoundPlayer")
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.elementsoundplayer.play)
+    public static func play(_ sound: ElementSoundKind) throws {
+        try _IElementSoundPlayerStatics.Play(sound)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.elementsoundplayer.spatialaudiomode)
+    public static var spatialAudioMode : ElementSpatialAudioMode {
+        get { try! _IElementSoundPlayerStatics.get_SpatialAudioMode() }
+        set { try! _IElementSoundPlayerStatics.put_SpatialAudioMode(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.elementsoundplayer.state)
+    public static var state : ElementSoundPlayerState {
+        get { try! _IElementSoundPlayerStatics.get_State() }
+        set { try! _IElementSoundPlayerStatics.put_State(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.elementsoundplayer.volume)
+    public static var volume : Double {
+        get { try! _IElementSoundPlayerStatics.get_Volume() }
+        set { try! _IElementSoundPlayerStatics.put_Volume(newValue) }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - ElementSoundPlayer Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml {
+    public enum ElementSoundPlayerBridge: AbiBridge {
+        public typealias SwiftProjection = ElementSoundPlayer
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CIElementSoundPlayer
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CIElementSoundPlayer>?) -> ElementSoundPlayer? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class ElementSoundPlayerMaker: MakeFromAbi {
+    public typealias SwiftType = ElementSoundPlayer
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return ElementSoundPlayer(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CIElementSoundPlayer: WindowsFoundation.IID = .init(
+        Data1: 0x0EA67E68, Data2: 0x937C, Data3: 0x5C00, Data4: ( 0xB6,0x09,0x53,0xB6,0x3D,0x9A,0x5D,0x42 ) // 0EA67E68-937C-5C00-B609-53B63D9A5D42
+    ) 
+
+    public class IElementSoundPlayer: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CIElementSoundPlayer }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CIElementSoundPlayerStatics: WindowsFoundation.IID = .init(
+        Data1: 0x5A5A20C3, Data2: 0x1C9B, Data3: 0x5D61, Data4: ( 0x9D,0x63,0x48,0x7C,0x8B,0xF1,0x6E,0xCB ) // 5A5A20C3-1C9B-5D61-9D63-487C8BF16ECB
+    ) 
+
+    public class IElementSoundPlayerStatics: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CIElementSoundPlayerStatics }
+
+        public func get_Volume() throws -> Double {
+            var value: DOUBLE = 0.0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CIElementSoundPlayerStatics.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Volume(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_Volume(_ value: Double) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CIElementSoundPlayerStatics.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_Volume(pThis, value))
+            }
+        }
+
+        public func get_State() throws -> WinUI.ElementSoundPlayerState {
+            var value: __x_ABI_CMicrosoft_CUI_CXaml_CElementSoundPlayerState = .init(0)
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CIElementSoundPlayerStatics.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_State(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_State(_ value: WinUI.ElementSoundPlayerState) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CIElementSoundPlayerStatics.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_State(pThis, value))
+            }
+        }
+
+        public func get_SpatialAudioMode() throws -> WinUI.ElementSpatialAudioMode {
+            var value: __x_ABI_CMicrosoft_CUI_CXaml_CElementSpatialAudioMode = .init(0)
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CIElementSoundPlayerStatics.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_SpatialAudioMode(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_SpatialAudioMode(_ value: WinUI.ElementSpatialAudioMode) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CIElementSoundPlayerStatics.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_SpatialAudioMode(pThis, value))
+            }
+        }
+
+        public func Play(_ sound: WinUI.ElementSoundKind) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CIElementSoundPlayerStatics.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.Play(pThis, sound))
+            }
         }
 
     }

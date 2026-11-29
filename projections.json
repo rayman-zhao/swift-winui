@@ -136,6 +136,7 @@
     "Microsoft.UI.Xaml.Documents.Paragraph",
     "Microsoft.UI.Xaml.Documents.Run",
     "Microsoft.UI.Xaml.Documents.Underline",
+    "Microsoft.UI.Xaml.ElementSoundPlayer",
     "Microsoft.UI.Xaml.GridLengthHelper",
     
     "Microsoft.UI.Xaml.Hosting.DesktopWindowXamlSource",
