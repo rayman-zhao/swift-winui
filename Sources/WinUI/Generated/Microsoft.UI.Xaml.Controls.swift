@@ -50120,6 +50120,548 @@ extension __ABI_Microsoft_UI_Xaml_Controls {
     }
 
 }
+// MARK: - RatingControl
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.ratingcontrol)
+@MainActor
+open class RatingControl : WinUI.Control, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IRatingControl
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingControl
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override open func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi: fromAbi)
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init<Composable: ComposableImpl>(
+        composing: Composable.Type,
+        _ createCallback: (UnsealedWinRTClassWrapper<Composable>?, inout WindowsFoundation.IInspectable?) -> Composable.Default.SwiftABI)
+    {
+        super.init(composing: composing, createCallback)
+    }
+    nonisolated override open func queryInterface(_ iid: WindowsFoundation.IID) -> IUnknownRef? {
+        return super.queryInterface(iid)
+    }
+    private static nonisolated(unsafe) var _IRatingControlFactory : __ABI_Microsoft_UI_Xaml_Controls.IRatingControlFactory =  try! RoGetActivationFactory("Microsoft.UI.Xaml.Controls.RatingControl")
+
+    nonisolated override public init() {
+        super.init(composing: __IMPL_Microsoft_UI_Xaml_Controls.RatingControlBridge.Composable.self) { baseInterface, innerInterface in 
+            try! Self._IRatingControlFactory.CreateInstance(baseInterface, &innerInterface)
+        }
+    }
+
+    private static nonisolated let _IRatingControlStatics: __ABI_Microsoft_UI_Xaml_Controls.IRatingControlStatics = try! RoGetActivationFactory("Microsoft.UI.Xaml.Controls.RatingControl")
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.ratingcontrol.captionproperty)
+    public class var captionProperty : WinUI.DependencyProperty! {
+        get { try! _IRatingControlStatics.get_CaptionProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.ratingcontrol.initialsetvalueproperty)
+    public class var initialSetValueProperty : WinUI.DependencyProperty! {
+        get { try! _IRatingControlStatics.get_InitialSetValueProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.ratingcontrol.isclearenabledproperty)
+    public class var isClearEnabledProperty : WinUI.DependencyProperty! {
+        get { try! _IRatingControlStatics.get_IsClearEnabledProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.ratingcontrol.isreadonlyproperty)
+    public class var isReadOnlyProperty : WinUI.DependencyProperty! {
+        get { try! _IRatingControlStatics.get_IsReadOnlyProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.ratingcontrol.iteminfoproperty)
+    public class var itemInfoProperty : WinUI.DependencyProperty! {
+        get { try! _IRatingControlStatics.get_ItemInfoProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.ratingcontrol.maxratingproperty)
+    public class var maxRatingProperty : WinUI.DependencyProperty! {
+        get { try! _IRatingControlStatics.get_MaxRatingProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.ratingcontrol.placeholdervalueproperty)
+    public class var placeholderValueProperty : WinUI.DependencyProperty! {
+        get { try! _IRatingControlStatics.get_PlaceholderValueProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.ratingcontrol.valueproperty)
+    public class var valueProperty : WinUI.DependencyProperty! {
+        get { try! _IRatingControlStatics.get_ValueProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.ratingcontrol.caption)
+    public var caption : String {
+        get { try! _default.get_Caption() }
+        set { try! _default.put_Caption(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.ratingcontrol.initialsetvalue)
+    public var initialSetValue : Int32 {
+        get { try! _default.get_InitialSetValue() }
+        set { try! _default.put_InitialSetValue(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.ratingcontrol.isclearenabled)
+    public var isClearEnabled : Bool {
+        get { try! _default.get_IsClearEnabled() }
+        set { try! _default.put_IsClearEnabled(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.ratingcontrol.isreadonly)
+    public var isReadOnly : Bool {
+        get { try! _default.get_IsReadOnly() }
+        set { try! _default.put_IsReadOnly(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.ratingcontrol.iteminfo)
+    public var itemInfo : RatingItemInfo! {
+        get { try! _default.get_ItemInfo() }
+        set { try! _default.put_ItemInfo(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.ratingcontrol.maxrating)
+    public var maxRating : Int32 {
+        get { try! _default.get_MaxRating() }
+        set { try! _default.put_MaxRating(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.ratingcontrol.placeholdervalue)
+    public var placeholderValue : Double {
+        get { try! _default.get_PlaceholderValue() }
+        set { try! _default.put_PlaceholderValue(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.ratingcontrol.value)
+    public var value : Double {
+        get { try! _default.get_Value() }
+        set { try! _default.put_Value(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.ratingcontrol.valuechanged)
+    public lazy var valueChanged : Event<TypedEventHandler<RatingControl?, Any?>> = {
+      .init(
+        add: { [weak self] handler in
+          try! MainActor.assumeIsolated {
+            guard let this = self?._default else { return .init() }
+            return try this.add_ValueChanged(handler)
+          }
+        },
+        remove: { [weak self] token in
+          try? MainActor.assumeIsolated {
+            try self?._default.remove_ValueChanged(token)
+          }
+        }
+      )
+    }()
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - RatingControl Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Controls {
+    public enum RatingControlBridge: ComposableBridge {
+        public typealias SwiftProjection = RatingControl
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingControl
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingControl>?) -> RatingControl? {
+            guard let abi = abi else { return nil }
+            return UnsealedWinRTClassWrapper<Composable>.unwrapFrom(base: abi)
+        }
+        public enum IControlOverrides : ComposableImpl {
+            public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIControlOverrides
+            public typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IControlOverrides
+            public typealias Class = RatingControl
+            public typealias SwiftProjection = WinRTClassWeakReference<Class>
+            public enum Default : AbiInterface {
+                public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingControl
+                public typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IRatingControl
+            }
+        }
+        @_spi(WinRTInternal)
+        public typealias Composable = IControlOverrides
+    }
+
+}
+@_spi(WinRTInternal)
+public class RatingControlMaker: MakeFromAbi {
+    public typealias SwiftType = RatingControl
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return RatingControl(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Controls {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingControl: WindowsFoundation.IID = .init(
+        Data1: 0x5488193B, Data2: 0xEA4B, Data3: 0x52C6, Data4: ( 0x85,0x44,0xC0,0x63,0x21,0x9B,0xCD,0x90 ) // 5488193B-EA4B-52C6-8544-C063219BCD90
+    ) 
+
+    public class IRatingControl: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingControl }
+
+        public func get_Caption() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingControl.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Caption(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func put_Caption(_ value: String) throws {
+            let _value = try! HString(value)
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingControl.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_Caption(pThis, _value.get()))
+            }
+        }
+
+        public func get_InitialSetValue() throws -> Int32 {
+            var value: INT32 = 0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingControl.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_InitialSetValue(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_InitialSetValue(_ value: Int32) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingControl.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_InitialSetValue(pThis, value))
+            }
+        }
+
+        public func get_IsClearEnabled() throws -> Bool {
+            var value: boolean = 0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingControl.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_IsClearEnabled(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func put_IsClearEnabled(_ value: Bool) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingControl.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_IsClearEnabled(pThis, .init(from: value)))
+            }
+        }
+
+        public func get_IsReadOnly() throws -> Bool {
+            var value: boolean = 0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingControl.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_IsReadOnly(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func put_IsReadOnly(_ value: Bool) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingControl.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_IsReadOnly(pThis, .init(from: value)))
+            }
+        }
+
+        public func get_MaxRating() throws -> Int32 {
+            var value: INT32 = 0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingControl.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_MaxRating(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_MaxRating(_ value: Int32) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingControl.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_MaxRating(pThis, value))
+            }
+        }
+
+        public func get_PlaceholderValue() throws -> Double {
+            var value: DOUBLE = 0.0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingControl.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_PlaceholderValue(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_PlaceholderValue(_ value: Double) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingControl.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_PlaceholderValue(pThis, value))
+            }
+        }
+
+        public func get_ItemInfo() throws -> WinUI.RatingItemInfo? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingControl.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_ItemInfo(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml_Controls.RatingItemInfoBridge.from(abi: value)
+        }
+
+        public func put_ItemInfo(_ value: WinUI.RatingItemInfo?) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingControl.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_ItemInfo(pThis, RawPointer(value)))
+            }
+        }
+
+        public func get_Value() throws -> Double {
+            var value: DOUBLE = 0.0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingControl.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Value(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_Value(_ value: Double) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingControl.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_Value(pThis, value))
+            }
+        }
+
+        public func add_ValueChanged(_ handler: TypedEventHandler<WinUI.RatingControl?, Any?>?) throws -> EventRegistrationToken {
+            var token: EventRegistrationToken = .init()
+            let handlerWrapper = WinUI.__x_ABI_C__FITypedEventHandler_2___x_ABI_CMicrosoft__CUI__CXaml__CControls__CRatingControl_IInspectableWrapper(handler)
+            let _handler = try! handlerWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingControl.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.add_ValueChanged(pThis, _handler, &token))
+            }
+            return token
+        }
+
+        public func remove_ValueChanged(_ token: EventRegistrationToken) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingControl.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.remove_ValueChanged(pThis, token))
+            }
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingControlFactory: WindowsFoundation.IID = .init(
+        Data1: 0xA53B9B73, Data2: 0xBFF9, Data3: 0x548D, Data4: ( 0xA2,0x94,0xAC,0x63,0xD8,0x19,0xF7,0x8A ) // A53B9B73-BFF9-548D-A294-AC63D819F78A
+    ) 
+
+    public class IRatingControlFactory: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingControlFactory }
+
+        public func CreateInstance(_ baseInterface: UnsealedWinRTClassWrapper<__IMPL_Microsoft_UI_Xaml_Controls.RatingControlBridge.Composable>?, _ innerInterface: inout WindowsFoundation.IInspectable?) throws -> IRatingControl {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                let _baseInterface = baseInterface?.toIInspectableABI { $0 }
+                let (_innerInterface) = try ComPtrs.initialize { _innerInterfaceAbi in
+                    _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingControlFactory.self) { pThis in
+                        try CHECKED(pThis.pointee.lpVtbl.pointee.CreateInstance(pThis, _baseInterface, &_innerInterfaceAbi, &valueAbi))
+                    }
+                }
+                innerInterface = WindowsFoundation.IInspectable(_innerInterface!)
+            }
+            return IRatingControl(value!)
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingControlStatics: WindowsFoundation.IID = .init(
+        Data1: 0xDAC61D65, Data2: 0xE8F9, Data3: 0x5E4D, Data4: ( 0x81,0x3D,0x05,0xC9,0x80,0xB2,0xF1,0x18 ) // DAC61D65-E8F9-5E4D-813D-05C980B2F118
+    ) 
+
+    public class IRatingControlStatics: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingControlStatics }
+
+        public func get_CaptionProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingControlStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_CaptionProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_InitialSetValueProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingControlStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_InitialSetValueProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_IsClearEnabledProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingControlStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_IsClearEnabledProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_IsReadOnlyProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingControlStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_IsReadOnlyProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_MaxRatingProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingControlStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_MaxRatingProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_PlaceholderValueProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingControlStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_PlaceholderValueProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_ItemInfoProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingControlStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_ItemInfoProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_ValueProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingControlStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_ValueProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+    }
+
+}
+// MARK: - RatingItemInfo
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.ratingiteminfo)
+@MainActor
+open class RatingItemInfo : WinUI.DependencyObject, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IRatingItemInfo
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingItemInfo
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override open func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi: fromAbi)
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init<Composable: ComposableImpl>(
+        composing: Composable.Type,
+        _ createCallback: (UnsealedWinRTClassWrapper<Composable>?, inout WindowsFoundation.IInspectable?) -> Composable.Default.SwiftABI)
+    {
+        super.init(composing: composing, createCallback)
+    }
+    nonisolated override open func queryInterface(_ iid: WindowsFoundation.IID) -> IUnknownRef? {
+        return super.queryInterface(iid)
+    }
+    private static nonisolated(unsafe) var _IRatingItemInfoFactory : __ABI_Microsoft_UI_Xaml_Controls.IRatingItemInfoFactory =  try! RoGetActivationFactory("Microsoft.UI.Xaml.Controls.RatingItemInfo")
+
+    nonisolated override public init() {
+        super.init(composing: __IMPL_Microsoft_UI_Xaml_Controls.RatingItemInfoBridge.Composable.self) { baseInterface, innerInterface in 
+            try! Self._IRatingItemInfoFactory.CreateInstance(baseInterface, &innerInterface)
+        }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - RatingItemInfo Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Controls {
+    public enum RatingItemInfoBridge: ComposableBridge {
+        public typealias SwiftProjection = RatingItemInfo
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingItemInfo
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingItemInfo>?) -> RatingItemInfo? {
+            guard let abi = abi else { return nil }
+            return UnsealedWinRTClassWrapper<Composable>.unwrapFrom(base: abi)
+        }
+        public enum IRatingItemInfo : ComposableImpl {
+            public typealias CABI = C_IInspectable
+            public typealias SwiftABI = WindowsFoundation.IInspectable
+            public typealias Class = RatingItemInfo
+            public typealias SwiftProjection = WinRTClassWeakReference<Class>
+            public enum Default : AbiInterface {
+                public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingItemInfo
+                public typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IRatingItemInfo
+            }
+        }
+        @_spi(WinRTInternal)
+        public typealias Composable = IRatingItemInfo
+    }
+
+}
+@_spi(WinRTInternal)
+public class RatingItemInfoMaker: MakeFromAbi {
+    public typealias SwiftType = RatingItemInfo
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return RatingItemInfo(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Controls {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingItemInfo: WindowsFoundation.IID = .init(
+        Data1: 0x801E924E, Data2: 0x3613, Data3: 0x55DD, Data4: ( 0x83,0x21,0x9E,0xBA,0xBB,0xED,0x0B,0x8A ) // 801E924E-3613-55DD-8321-9EBABBED0B8A
+    ) 
+
+    public class IRatingItemInfo: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingItemInfo }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingItemInfoFactory: WindowsFoundation.IID = .init(
+        Data1: 0x61F13480, Data2: 0xCD0C, Data3: 0x556A, Data4: ( 0xB5,0x32,0xA0,0xCF,0x53,0xE3,0xCD,0xA0 ) // 61F13480-CD0C-556A-B532-A0CF53E3CDA0
+    ) 
+
+    public class IRatingItemInfoFactory: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingItemInfoFactory }
+
+        public func CreateInstance(_ baseInterface: UnsealedWinRTClassWrapper<__IMPL_Microsoft_UI_Xaml_Controls.RatingItemInfoBridge.Composable>?, _ innerInterface: inout WindowsFoundation.IInspectable?) throws -> IRatingItemInfo {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                let _baseInterface = baseInterface?.toIInspectableABI { $0 }
+                let (_innerInterface) = try ComPtrs.initialize { _innerInterfaceAbi in
+                    _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingItemInfoFactory.self) { pThis in
+                        try CHECKED(pThis.pointee.lpVtbl.pointee.CreateInstance(pThis, _baseInterface, &_innerInterfaceAbi, &valueAbi))
+                    }
+                }
+                innerInterface = WindowsFoundation.IInspectable(_innerInterface!)
+            }
+            return IRatingItemInfo(value!)
+        }
+
+    }
+
+}
 // MARK: - RefreshContainer
 
 /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.refreshcontainer)
