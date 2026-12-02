@@ -103,7 +103,9 @@ open class SwiftApplication: Application, IXamlMetadataProvider, @unchecked Send
             // The event is auto-reset: once consumed here it must be re-armed, or the next limitDate
             // finds nothing to drain. The 1 s bound above covers wake-ups that bypass the event.
             var mainQueuePort = dispatchMainQueuePort()
-            if MsgWaitForMultipleObjects(1, &mainQueuePort, false, timeout, QS_ALLINPUT) == WAIT_OBJECT_0 {
+            // limitDate's own pass takes exactly one Windows message and leaves the rest marked as
+            // seen, which the non-Ex wait sleeps through; INPUTAVAILABLE wakes for seen messages too.
+            if MsgWaitForMultipleObjectsEx(1, &mainQueuePort, timeout, DWORD(QS_ALLINPUT), DWORD(MWMO_INPUTAVAILABLE)) == WAIT_OBJECT_0 {
                 SetEvent(mainQueuePort)
             }
         }
