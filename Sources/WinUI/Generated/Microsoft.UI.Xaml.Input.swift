@@ -309,6 +309,66 @@ extension WinUI.ManipulationModes {
 }
 extension WinUI.ManipulationModes: @retroactive Hashable, @retroactive Codable, @retroactive @unchecked Sendable {}
 
+// MARK: - StandardUICommandKind
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.input.standarduicommandkind)
+public typealias StandardUICommandKind = __x_ABI_CMicrosoft_CUI_CXaml_CInput_CStandardUICommandKind
+
+extension WinUI.StandardUICommandKind {
+    public static var none : WinUI.StandardUICommandKind {
+        __x_ABI_CMicrosoft_CUI_CXaml_CInput_CStandardUICommandKind_None
+    }
+    public static var cut : WinUI.StandardUICommandKind {
+        __x_ABI_CMicrosoft_CUI_CXaml_CInput_CStandardUICommandKind_Cut
+    }
+    public static var copy : WinUI.StandardUICommandKind {
+        __x_ABI_CMicrosoft_CUI_CXaml_CInput_CStandardUICommandKind_Copy
+    }
+    public static var paste : WinUI.StandardUICommandKind {
+        __x_ABI_CMicrosoft_CUI_CXaml_CInput_CStandardUICommandKind_Paste
+    }
+    public static var selectAll : WinUI.StandardUICommandKind {
+        __x_ABI_CMicrosoft_CUI_CXaml_CInput_CStandardUICommandKind_SelectAll
+    }
+    public static var delete : WinUI.StandardUICommandKind {
+        __x_ABI_CMicrosoft_CUI_CXaml_CInput_CStandardUICommandKind_Delete
+    }
+    public static var share : WinUI.StandardUICommandKind {
+        __x_ABI_CMicrosoft_CUI_CXaml_CInput_CStandardUICommandKind_Share
+    }
+    public static var save : WinUI.StandardUICommandKind {
+        __x_ABI_CMicrosoft_CUI_CXaml_CInput_CStandardUICommandKind_Save
+    }
+    public static var open : WinUI.StandardUICommandKind {
+        __x_ABI_CMicrosoft_CUI_CXaml_CInput_CStandardUICommandKind_Open
+    }
+    public static var close : WinUI.StandardUICommandKind {
+        __x_ABI_CMicrosoft_CUI_CXaml_CInput_CStandardUICommandKind_Close
+    }
+    public static var pause : WinUI.StandardUICommandKind {
+        __x_ABI_CMicrosoft_CUI_CXaml_CInput_CStandardUICommandKind_Pause
+    }
+    public static var play : WinUI.StandardUICommandKind {
+        __x_ABI_CMicrosoft_CUI_CXaml_CInput_CStandardUICommandKind_Play
+    }
+    public static var stop : WinUI.StandardUICommandKind {
+        __x_ABI_CMicrosoft_CUI_CXaml_CInput_CStandardUICommandKind_Stop
+    }
+    public static var forward : WinUI.StandardUICommandKind {
+        __x_ABI_CMicrosoft_CUI_CXaml_CInput_CStandardUICommandKind_Forward
+    }
+    public static var backward : WinUI.StandardUICommandKind {
+        __x_ABI_CMicrosoft_CUI_CXaml_CInput_CStandardUICommandKind_Backward
+    }
+    public static var undo : WinUI.StandardUICommandKind {
+        __x_ABI_CMicrosoft_CUI_CXaml_CInput_CStandardUICommandKind_Undo
+    }
+    public static var redo : WinUI.StandardUICommandKind {
+        __x_ABI_CMicrosoft_CUI_CXaml_CInput_CStandardUICommandKind_Redo
+    }
+}
+extension WinUI.StandardUICommandKind: @retroactive Hashable, @retroactive Codable, @retroactive @unchecked Sendable {}
+
 // MARK: - XYFocusKeyboardNavigationMode
 
 /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.input.xyfocuskeyboardnavigationmode)
@@ -1555,6 +1615,257 @@ extension __ABI_Microsoft_UI_Xaml_Input {
     }
 
 }
+// MARK: - AccessKeyManager
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.input.accesskeymanager)
+@MainActor
+public final class AccessKeyManager : WinRTClass, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Input.IAccessKeyManager
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CInput_CIAccessKeyManager
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    private static nonisolated let _IAccessKeyManagerStatics: __ABI_Microsoft_UI_Xaml_Input.IAccessKeyManagerStatics = try! RoGetActivationFactory("Microsoft.UI.Xaml.Input.AccessKeyManager")
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.input.accesskeymanager.exitdisplaymode)
+    public static func exitDisplayMode() throws {
+        try _IAccessKeyManagerStatics.ExitDisplayMode()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.input.accesskeymanager.arekeytipsenabled)
+    public static var areKeyTipsEnabled : Bool {
+        get { try! _IAccessKeyManagerStatics.get_AreKeyTipsEnabled() }
+        set { try! _IAccessKeyManagerStatics.put_AreKeyTipsEnabled(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.input.accesskeymanager.isdisplaymodeenabled)
+    public static var isDisplayModeEnabled : Bool {
+        get { try! _IAccessKeyManagerStatics.get_IsDisplayModeEnabled() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.input.accesskeymanager.isdisplaymodeenabledchanged)
+    public static nonisolated(unsafe) var isDisplayModeEnabledChanged : Event<TypedEventHandler<Any?, Any?>> = {
+      .init(
+        add: { try! _IAccessKeyManagerStatics.add_IsDisplayModeEnabledChanged($0) },
+        remove: { try? _IAccessKeyManagerStatics.remove_IsDisplayModeEnabledChanged($0) }
+      )
+    }()
+
+    private static nonisolated let _IAccessKeyManagerStatics2: __ABI_Microsoft_UI_Xaml_Input.IAccessKeyManagerStatics2 = try! RoGetActivationFactory("Microsoft.UI.Xaml.Input.AccessKeyManager")
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.input.accesskeymanager.enterdisplaymode)
+    public static func enterDisplayMode(_ XamlRoot: WinUI.XamlRoot!) throws {
+        try _IAccessKeyManagerStatics2.EnterDisplayModeForXamlRoot(XamlRoot)
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - AccessKeyManager Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Input {
+    public enum AccessKeyManagerBridge: AbiBridge {
+        public typealias SwiftProjection = AccessKeyManager
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CInput_CIAccessKeyManager
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CInput_CIAccessKeyManager>?) -> AccessKeyManager? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class AccessKeyManagerMaker: MakeFromAbi {
+    public typealias SwiftType = AccessKeyManager
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return AccessKeyManager(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Input {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CInput_CIAccessKeyManager: WindowsFoundation.IID = .init(
+        Data1: 0x8F2A4402, Data2: 0xA635, Data3: 0x53DC, Data4: ( 0xBC,0x17,0xDA,0x91,0x1E,0xAB,0xAA,0xDE ) // 8F2A4402-A635-53DC-BC17-DA911EABAADE
+    ) 
+
+    public class IAccessKeyManager: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CInput_CIAccessKeyManager }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CInput_CIAccessKeyManagerStatics: WindowsFoundation.IID = .init(
+        Data1: 0x3375AEF7, Data2: 0x742F, Data3: 0x5E84, Data4: ( 0xB7,0x6F,0xC1,0x87,0xE0,0x82,0x53,0xBF ) // 3375AEF7-742F-5E84-B76F-C187E08253BF
+    ) 
+
+    public class IAccessKeyManagerStatics: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CInput_CIAccessKeyManagerStatics }
+
+        public func get_IsDisplayModeEnabled() throws -> Bool {
+            var value: boolean = 0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CInput_CIAccessKeyManagerStatics.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_IsDisplayModeEnabled(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func get_AreKeyTipsEnabled() throws -> Bool {
+            var value: boolean = 0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CInput_CIAccessKeyManagerStatics.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_AreKeyTipsEnabled(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func put_AreKeyTipsEnabled(_ value: Bool) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CInput_CIAccessKeyManagerStatics.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_AreKeyTipsEnabled(pThis, .init(from: value)))
+            }
+        }
+
+        public func add_IsDisplayModeEnabledChanged(_ handler: TypedEventHandler<Any?, Any?>?) throws -> EventRegistrationToken {
+            var token: EventRegistrationToken = .init()
+            let handlerWrapper = WinUI.__x_ABI_C__FITypedEventHandler_2_IInspectable_IInspectableWrapper(handler)
+            let _handler = try! handlerWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CInput_CIAccessKeyManagerStatics.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.add_IsDisplayModeEnabledChanged(pThis, _handler, &token))
+            }
+            return token
+        }
+
+        public func remove_IsDisplayModeEnabledChanged(_ token: EventRegistrationToken) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CInput_CIAccessKeyManagerStatics.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.remove_IsDisplayModeEnabledChanged(pThis, token))
+            }
+        }
+
+        public func ExitDisplayMode() throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CInput_CIAccessKeyManagerStatics.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.ExitDisplayMode(pThis))
+            }
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CInput_CIAccessKeyManagerStatics2: WindowsFoundation.IID = .init(
+        Data1: 0x512C9F63, Data2: 0x24AD, Data3: 0x5DF2, Data4: ( 0xB8,0xED,0x47,0x24,0x06,0xDB,0x31,0xC0 ) // 512C9F63-24AD-5DF2-B8ED-472406DB31C0
+    ) 
+
+    public class IAccessKeyManagerStatics2: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CInput_CIAccessKeyManagerStatics2 }
+
+        public func EnterDisplayModeForXamlRoot(_ XamlRoot: WinUI.XamlRoot?) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CInput_CIAccessKeyManagerStatics2.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.EnterDisplayModeForXamlRoot(pThis, RawPointer(XamlRoot)))
+            }
+        }
+
+    }
+
+}
+// MARK: - CanExecuteRequestedEventArgs
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.input.canexecuterequestedeventargs)
+@MainActor
+public final class CanExecuteRequestedEventArgs : WinRTClass, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Input.ICanExecuteRequestedEventArgs
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CInput_CICanExecuteRequestedEventArgs
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.input.canexecuterequestedeventargs.canexecute)
+    public var canExecute : Bool {
+        get { try! _default.get_CanExecute() }
+        set { try! _default.put_CanExecute(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.input.canexecuterequestedeventargs.parameter)
+    public var parameter : Any! {
+        get { try! _default.get_Parameter() }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - CanExecuteRequestedEventArgs Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Input {
+    public enum CanExecuteRequestedEventArgsBridge: AbiBridge {
+        public typealias SwiftProjection = CanExecuteRequestedEventArgs
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CInput_CICanExecuteRequestedEventArgs
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CInput_CICanExecuteRequestedEventArgs>?) -> CanExecuteRequestedEventArgs? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class CanExecuteRequestedEventArgsMaker: MakeFromAbi {
+    public typealias SwiftType = CanExecuteRequestedEventArgs
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return CanExecuteRequestedEventArgs(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Input {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CInput_CICanExecuteRequestedEventArgs: WindowsFoundation.IID = .init(
+        Data1: 0xE4BF6D7D, Data2: 0xF6EB, Data3: 0x53CA, Data4: ( 0xA2,0xD4,0xC7,0x41,0xEC,0x87,0x1E,0x38 ) // E4BF6D7D-F6EB-53CA-A2D4-C741EC871E38
+    ) 
+
+    public class ICanExecuteRequestedEventArgs: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CInput_CICanExecuteRequestedEventArgs }
+
+        public func get_Parameter() throws -> Any? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CInput_CICanExecuteRequestedEventArgs.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_Parameter(pThis, &valueAbi))
+                }
+            }
+            return __ABI_.AnyWrapper.unwrapFrom(abi: value)
+        }
+
+        public func get_CanExecute() throws -> Bool {
+            var value: boolean = 0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CInput_CICanExecuteRequestedEventArgs.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_CanExecute(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func put_CanExecute(_ value: Bool) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CInput_CICanExecuteRequestedEventArgs.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_CanExecute(pThis, .init(from: value)))
+            }
+        }
+
+    }
+
+}
 // MARK: - CharacterReceivedRoutedEventArgs
 
 /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.input.characterreceivedroutedeventargs)
@@ -1864,6 +2175,79 @@ extension __ABI_Microsoft_UI_Xaml_Input {
                 try CHECKED(pThis.pointee.lpVtbl.pointee.GetPosition(pThis, RawPointer(relativeTo), &result))
             }
             return .from(abi: result)
+        }
+
+    }
+
+}
+// MARK: - ExecuteRequestedEventArgs
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.input.executerequestedeventargs)
+@MainActor
+public final class ExecuteRequestedEventArgs : WinRTClass, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Input.IExecuteRequestedEventArgs
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CInput_CIExecuteRequestedEventArgs
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.input.executerequestedeventargs.parameter)
+    public var parameter : Any! {
+        get { try! _default.get_Parameter() }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - ExecuteRequestedEventArgs Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Input {
+    public enum ExecuteRequestedEventArgsBridge: AbiBridge {
+        public typealias SwiftProjection = ExecuteRequestedEventArgs
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CInput_CIExecuteRequestedEventArgs
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CInput_CIExecuteRequestedEventArgs>?) -> ExecuteRequestedEventArgs? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class ExecuteRequestedEventArgsMaker: MakeFromAbi {
+    public typealias SwiftType = ExecuteRequestedEventArgs
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return ExecuteRequestedEventArgs(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Input {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CInput_CIExecuteRequestedEventArgs: WindowsFoundation.IID = .init(
+        Data1: 0xE1A9FD0C, Data2: 0x34D0, Data3: 0x5AE2, Data4: ( 0x8F,0x5D,0x37,0x7E,0x7A,0x8A,0x27,0x08 ) // E1A9FD0C-34D0-5AE2-8F5D-377E7A8A2708
+    ) 
+
+    public class IExecuteRequestedEventArgs: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CInput_CIExecuteRequestedEventArgs }
+
+        public func get_Parameter() throws -> Any? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CInput_CIExecuteRequestedEventArgs.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_Parameter(pThis, &valueAbi))
+                }
+            }
+            return __ABI_.AnyWrapper.unwrapFrom(abi: value)
         }
 
     }
@@ -5773,6 +6157,180 @@ extension __ABI_Microsoft_UI_Xaml_Input {
     }
 
 }
+// MARK: - StandardUICommand
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.input.standarduicommand)
+@MainActor
+open class StandardUICommand : WinUI.XamlUICommand, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Input.IStandardUICommand
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CInput_CIStandardUICommand
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override open func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi: fromAbi)
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init<Composable: ComposableImpl>(
+        composing: Composable.Type,
+        _ createCallback: (UnsealedWinRTClassWrapper<Composable>?, inout WindowsFoundation.IInspectable?) -> Composable.Default.SwiftABI)
+    {
+        super.init(composing: composing, createCallback)
+    }
+    nonisolated override open func queryInterface(_ iid: WindowsFoundation.IID) -> IUnknownRef? {
+        return super.queryInterface(iid)
+    }
+    private static nonisolated(unsafe) var _IStandardUICommandFactory : __ABI_Microsoft_UI_Xaml_Input.IStandardUICommandFactory =  try! RoGetActivationFactory("Microsoft.UI.Xaml.Input.StandardUICommand")
+
+    nonisolated override public init() {
+        super.init(composing: __IMPL_Microsoft_UI_Xaml_Input.StandardUICommandBridge.Composable.self) { baseInterface, innerInterface in 
+            try! Self._IStandardUICommandFactory.CreateInstance(baseInterface, &innerInterface)
+        }
+    }
+
+    nonisolated public init(_ kind: StandardUICommandKind) {
+        super.init(composing: __IMPL_Microsoft_UI_Xaml_Input.StandardUICommandBridge.Composable.self) { baseInterface, innerInterface in 
+            try! Self._IStandardUICommandFactory.CreateInstanceWithKind(kind, baseInterface, &innerInterface)
+        }
+    }
+
+    private static nonisolated let _IStandardUICommandStatics: __ABI_Microsoft_UI_Xaml_Input.IStandardUICommandStatics = try! RoGetActivationFactory("Microsoft.UI.Xaml.Input.StandardUICommand")
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.input.standarduicommand.kindproperty)
+    public class var kindProperty : WinUI.DependencyProperty! {
+        get { try! _IStandardUICommandStatics.get_KindProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.input.standarduicommand.kind)
+    public var kind : StandardUICommandKind {
+        get { try! _default.get_Kind() }
+        set { try! _default.put_Kind(newValue) }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - StandardUICommand Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Input {
+    public enum StandardUICommandBridge: ComposableBridge {
+        public typealias SwiftProjection = StandardUICommand
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CInput_CIStandardUICommand
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CInput_CIStandardUICommand>?) -> StandardUICommand? {
+            guard let abi = abi else { return nil }
+            return UnsealedWinRTClassWrapper<Composable>.unwrapFrom(base: abi)
+        }
+        public enum IStandardUICommand : ComposableImpl {
+            public typealias CABI = C_IInspectable
+            public typealias SwiftABI = WindowsFoundation.IInspectable
+            public typealias Class = StandardUICommand
+            public typealias SwiftProjection = WinRTClassWeakReference<Class>
+            public enum Default : AbiInterface {
+                public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CInput_CIStandardUICommand
+                public typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Input.IStandardUICommand
+            }
+        }
+        @_spi(WinRTInternal)
+        public typealias Composable = IStandardUICommand
+    }
+
+}
+@_spi(WinRTInternal)
+public class StandardUICommandMaker: MakeFromAbi {
+    public typealias SwiftType = StandardUICommand
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return StandardUICommand(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Input {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CInput_CIStandardUICommand: WindowsFoundation.IID = .init(
+        Data1: 0x5F395D50, Data2: 0x5449, Data3: 0x59AB, Data4: ( 0x9C,0xB2,0x4E,0x37,0x00,0x03,0x3F,0x03 ) // 5F395D50-5449-59AB-9CB2-4E3700033F03
+    ) 
+
+    public class IStandardUICommand: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CInput_CIStandardUICommand }
+
+        public func get_Kind() throws -> WinUI.StandardUICommandKind {
+            var value: __x_ABI_CMicrosoft_CUI_CXaml_CInput_CStandardUICommandKind = .init(0)
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CInput_CIStandardUICommand.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Kind(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_Kind(_ value: WinUI.StandardUICommandKind) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CInput_CIStandardUICommand.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_Kind(pThis, value))
+            }
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CInput_CIStandardUICommandFactory: WindowsFoundation.IID = .init(
+        Data1: 0x5800F099, Data2: 0x3746, Data3: 0x5BCF, Data4: ( 0xB1,0xCE,0xAF,0x3D,0x6B,0xF8,0xE8,0x3F ) // 5800F099-3746-5BCF-B1CE-AF3D6BF8E83F
+    ) 
+
+    public class IStandardUICommandFactory: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CInput_CIStandardUICommandFactory }
+
+        public func CreateInstance(_ baseInterface: UnsealedWinRTClassWrapper<__IMPL_Microsoft_UI_Xaml_Input.StandardUICommandBridge.Composable>?, _ innerInterface: inout WindowsFoundation.IInspectable?) throws -> IStandardUICommand {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                let _baseInterface = baseInterface?.toIInspectableABI { $0 }
+                let (_innerInterface) = try ComPtrs.initialize { _innerInterfaceAbi in
+                    _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CInput_CIStandardUICommandFactory.self) { pThis in
+                        try CHECKED(pThis.pointee.lpVtbl.pointee.CreateInstance(pThis, _baseInterface, &_innerInterfaceAbi, &valueAbi))
+                    }
+                }
+                innerInterface = WindowsFoundation.IInspectable(_innerInterface!)
+            }
+            return IStandardUICommand(value!)
+        }
+
+        public func CreateInstanceWithKind(_ kind: WinUI.StandardUICommandKind, _ baseInterface: UnsealedWinRTClassWrapper<__IMPL_Microsoft_UI_Xaml_Input.StandardUICommandBridge.Composable>?, _ innerInterface: inout WindowsFoundation.IInspectable?) throws -> IStandardUICommand {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                let _baseInterface = baseInterface?.toIInspectableABI { $0 }
+                let (_innerInterface) = try ComPtrs.initialize { _innerInterfaceAbi in
+                    _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CInput_CIStandardUICommandFactory.self) { pThis in
+                        try CHECKED(pThis.pointee.lpVtbl.pointee.CreateInstanceWithKind(pThis, kind, _baseInterface, &_innerInterfaceAbi, &valueAbi))
+                    }
+                }
+                innerInterface = WindowsFoundation.IInspectable(_innerInterface!)
+            }
+            return IStandardUICommand(value!)
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CInput_CIStandardUICommandStatics: WindowsFoundation.IID = .init(
+        Data1: 0xAB80C197, Data2: 0x85CC, Data3: 0x5D36, Data4: ( 0x81,0xAA,0x15,0x6C,0xD6,0x3B,0xE3,0x1A ) // AB80C197-85CC-5D36-81AA-156CD63BE31A
+    ) 
+
+    public class IStandardUICommandStatics: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CInput_CIStandardUICommandStatics }
+
+        public func get_KindProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CInput_CIStandardUICommandStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_KindProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+    }
+
+}
 // MARK: - TappedRoutedEventArgs
 
 /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.input.tappedroutedeventargs)
@@ -5878,6 +6436,447 @@ extension __ABI_Microsoft_UI_Xaml_Input {
                 try CHECKED(pThis.pointee.lpVtbl.pointee.GetPosition(pThis, RawPointer(relativeTo), &result))
             }
             return .from(abi: result)
+        }
+
+    }
+
+}
+// MARK: - XamlUICommand
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.input.xamluicommand)
+@MainActor
+open class XamlUICommand : WinUI.DependencyObject, @unchecked Sendable, ICommand {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Input.IXamlUICommand
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CInput_CIXamlUICommand
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override open func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi: fromAbi)
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init<Composable: ComposableImpl>(
+        composing: Composable.Type,
+        _ createCallback: (UnsealedWinRTClassWrapper<Composable>?, inout WindowsFoundation.IInspectable?) -> Composable.Default.SwiftABI)
+    {
+        super.init(composing: composing, createCallback)
+    }
+    nonisolated override open func queryInterface(_ iid: WindowsFoundation.IID) -> IUnknownRef? {
+        return super.queryInterface(iid)
+    }
+    private static nonisolated(unsafe) var _IXamlUICommandFactory : __ABI_Microsoft_UI_Xaml_Input.IXamlUICommandFactory =  try! RoGetActivationFactory("Microsoft.UI.Xaml.Input.XamlUICommand")
+
+    nonisolated override public init() {
+        super.init(composing: __IMPL_Microsoft_UI_Xaml_Input.XamlUICommandBridge.Composable.self) { baseInterface, innerInterface in 
+            try! Self._IXamlUICommandFactory.CreateInstance(baseInterface, &innerInterface)
+        }
+    }
+
+    private static nonisolated let _IXamlUICommandStatics: __ABI_Microsoft_UI_Xaml_Input.IXamlUICommandStatics = try! RoGetActivationFactory("Microsoft.UI.Xaml.Input.XamlUICommand")
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.input.xamluicommand.accesskeyproperty)
+    public class var accessKeyProperty : WinUI.DependencyProperty! {
+        get { try! _IXamlUICommandStatics.get_AccessKeyProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.input.xamluicommand.commandproperty)
+    public class var commandProperty : WinUI.DependencyProperty! {
+        get { try! _IXamlUICommandStatics.get_CommandProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.input.xamluicommand.descriptionproperty)
+    public class var descriptionProperty : WinUI.DependencyProperty! {
+        get { try! _IXamlUICommandStatics.get_DescriptionProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.input.xamluicommand.iconsourceproperty)
+    public class var iconSourceProperty : WinUI.DependencyProperty! {
+        get { try! _IXamlUICommandStatics.get_IconSourceProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.input.xamluicommand.keyboardacceleratorsproperty)
+    public class var keyboardAcceleratorsProperty : WinUI.DependencyProperty! {
+        get { try! _IXamlUICommandStatics.get_KeyboardAcceleratorsProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.input.xamluicommand.labelproperty)
+    public class var labelProperty : WinUI.DependencyProperty! {
+        get { try! _IXamlUICommandStatics.get_LabelProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.input.xamluicommand.notifycanexecutechanged)
+    public func notifyCanExecuteChanged() throws {
+        try _default.NotifyCanExecuteChanged()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.input.xamluicommand.accesskey)
+    public var accessKey : String {
+        get { try! _default.get_AccessKey() }
+        set { try! _default.put_AccessKey(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.input.xamluicommand.command)
+    public var command : AnyICommand! {
+        get { try! _default.get_Command() }
+        set { try! _default.put_Command(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.input.xamluicommand.description)
+    public var description : String {
+        get { try! _default.get_Description() }
+        set { try! _default.put_Description(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.input.xamluicommand.iconsource)
+    public var iconSource : WinUI.IconSource! {
+        get { try! _default.get_IconSource() }
+        set { try! _default.put_IconSource(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.input.xamluicommand.keyboardaccelerators)
+    public var keyboardAccelerators : WindowsFoundation.AnyIVector<KeyboardAccelerator?>! {
+        get { try! _default.get_KeyboardAccelerators() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.input.xamluicommand.label)
+    public var label : String {
+        get { try! _default.get_Label() }
+        set { try! _default.put_Label(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.input.xamluicommand.canexecuterequested)
+    public lazy var canExecuteRequested : Event<TypedEventHandler<XamlUICommand?, CanExecuteRequestedEventArgs?>> = {
+      .init(
+        add: { [weak self] handler in
+          try! MainActor.assumeIsolated {
+            guard let this = self?._default else { return .init() }
+            return try this.add_CanExecuteRequested(handler)
+          }
+        },
+        remove: { [weak self] token in
+          try? MainActor.assumeIsolated {
+            try self?._default.remove_CanExecuteRequested(token)
+          }
+        }
+      )
+    }()
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.input.xamluicommand.executerequested)
+    public lazy var executeRequested : Event<TypedEventHandler<XamlUICommand?, ExecuteRequestedEventArgs?>> = {
+      .init(
+        add: { [weak self] handler in
+          try! MainActor.assumeIsolated {
+            guard let this = self?._default else { return .init() }
+            return try this.add_ExecuteRequested(handler)
+          }
+        },
+        remove: { [weak self] token in
+          try? MainActor.assumeIsolated {
+            try self?._default.remove_ExecuteRequested(token)
+          }
+        }
+      )
+    }()
+
+    private nonisolated(unsafe) lazy var _ICommand: __ABI_Microsoft_UI_Xaml_Input.ICommand! = getInterfaceForCaching()
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.input.xamluicommand.canexecute)
+    public func canExecute(_ parameter: Any!) throws -> Bool {
+        try _ICommand.CanExecute(parameter)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.input.xamluicommand.execute)
+    public func execute(_ parameter: Any!) throws {
+        try _ICommand.Execute(parameter)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.input.xamluicommand.canexecutechanged)
+    public lazy var canExecuteChanged : Event<EventHandler<Any?>> = {
+      .init(
+        add: { [weak self] handler in
+          try! MainActor.assumeIsolated {
+            guard let this = self?._ICommand else { return .init() }
+            return try this.add_CanExecuteChanged(handler)
+          }
+        },
+        remove: { [weak self] token in
+          try? MainActor.assumeIsolated {
+            try self?._ICommand.remove_CanExecuteChanged(token)
+          }
+        }
+      )
+    }()
+
+    deinit {
+        _default = nil
+        _ICommand = nil
+    }
+}
+
+// MARK: - XamlUICommand Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Input {
+    public enum XamlUICommandBridge: ComposableBridge {
+        public typealias SwiftProjection = XamlUICommand
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CInput_CIXamlUICommand
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CInput_CIXamlUICommand>?) -> XamlUICommand? {
+            guard let abi = abi else { return nil }
+            return UnsealedWinRTClassWrapper<Composable>.unwrapFrom(base: abi)
+        }
+        public enum IXamlUICommand : ComposableImpl {
+            public typealias CABI = C_IInspectable
+            public typealias SwiftABI = WindowsFoundation.IInspectable
+            public typealias Class = XamlUICommand
+            public typealias SwiftProjection = WinRTClassWeakReference<Class>
+            public enum Default : AbiInterface {
+                public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CInput_CIXamlUICommand
+                public typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Input.IXamlUICommand
+            }
+        }
+        @_spi(WinRTInternal)
+        public typealias Composable = IXamlUICommand
+    }
+
+}
+@_spi(WinRTInternal)
+public class XamlUICommandMaker: MakeFromAbi {
+    public typealias SwiftType = XamlUICommand
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return XamlUICommand(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Input {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CInput_CIXamlUICommand: WindowsFoundation.IID = .init(
+        Data1: 0xA457F2CB, Data2: 0x51E0, Data3: 0x541C, Data4: ( 0x9C,0x42,0xDD,0x1D,0xCB,0xDF,0x58,0xFB ) // A457F2CB-51E0-541C-9C42-DD1DCBDF58FB
+    ) 
+
+    public class IXamlUICommand: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CInput_CIXamlUICommand }
+
+        public func get_Label() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CInput_CIXamlUICommand.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Label(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func put_Label(_ value: String) throws {
+            let _value = try! HString(value)
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CInput_CIXamlUICommand.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_Label(pThis, _value.get()))
+            }
+        }
+
+        public func get_IconSource() throws -> WinUI.IconSource? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CInput_CIXamlUICommand.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_IconSource(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml_Controls.IconSourceBridge.from(abi: value)
+        }
+
+        public func put_IconSource(_ value: WinUI.IconSource?) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CInput_CIXamlUICommand.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_IconSource(pThis, RawPointer(value)))
+            }
+        }
+
+        public func get_KeyboardAccelerators() throws -> WindowsFoundation.AnyIVector<WinUI.KeyboardAccelerator?>? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CInput_CIXamlUICommand.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_KeyboardAccelerators(pThis, &valueAbi))
+                }
+            }
+            return WinUI.__x_ABI_C__FIVector_1___x_ABI_CMicrosoft__CUI__CXaml__CInput__CKeyboardAcceleratorWrapper.unwrapFrom(abi: value)
+        }
+
+        public func get_AccessKey() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CInput_CIXamlUICommand.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_AccessKey(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func put_AccessKey(_ value: String) throws {
+            let _value = try! HString(value)
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CInput_CIXamlUICommand.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_AccessKey(pThis, _value.get()))
+            }
+        }
+
+        public func get_Description() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CInput_CIXamlUICommand.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Description(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func put_Description(_ value: String) throws {
+            let _value = try! HString(value)
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CInput_CIXamlUICommand.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_Description(pThis, _value.get()))
+            }
+        }
+
+        public func get_Command() throws -> WinUI.AnyICommand? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CInput_CIXamlUICommand.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_Command(pThis, &valueAbi))
+                }
+            }
+            return __ABI_Microsoft_UI_Xaml_Input.ICommandWrapper.unwrapFrom(abi: value)
+        }
+
+        public func put_Command(_ value: WinUI.AnyICommand?) throws {
+            let valueWrapper = __ABI_Microsoft_UI_Xaml_Input.ICommandWrapper(value)
+            let _value = try! valueWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CInput_CIXamlUICommand.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_Command(pThis, _value))
+            }
+        }
+
+        public func add_ExecuteRequested(_ handler: TypedEventHandler<WinUI.XamlUICommand?, WinUI.ExecuteRequestedEventArgs?>?) throws -> EventRegistrationToken {
+            var token: EventRegistrationToken = .init()
+            let handlerWrapper = WinUI.__x_ABI_C__FITypedEventHandler_2___x_ABI_CMicrosoft__CUI__CXaml__CInput__CXamlUICommand___x_ABI_CMicrosoft__CUI__CXaml__CInput__CExecuteRequestedEventArgsWrapper(handler)
+            let _handler = try! handlerWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CInput_CIXamlUICommand.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.add_ExecuteRequested(pThis, _handler, &token))
+            }
+            return token
+        }
+
+        public func remove_ExecuteRequested(_ token: EventRegistrationToken) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CInput_CIXamlUICommand.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.remove_ExecuteRequested(pThis, token))
+            }
+        }
+
+        public func add_CanExecuteRequested(_ handler: TypedEventHandler<WinUI.XamlUICommand?, WinUI.CanExecuteRequestedEventArgs?>?) throws -> EventRegistrationToken {
+            var token: EventRegistrationToken = .init()
+            let handlerWrapper = WinUI.__x_ABI_C__FITypedEventHandler_2___x_ABI_CMicrosoft__CUI__CXaml__CInput__CXamlUICommand___x_ABI_CMicrosoft__CUI__CXaml__CInput__CCanExecuteRequestedEventArgsWrapper(handler)
+            let _handler = try! handlerWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CInput_CIXamlUICommand.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.add_CanExecuteRequested(pThis, _handler, &token))
+            }
+            return token
+        }
+
+        public func remove_CanExecuteRequested(_ token: EventRegistrationToken) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CInput_CIXamlUICommand.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.remove_CanExecuteRequested(pThis, token))
+            }
+        }
+
+        public func NotifyCanExecuteChanged() throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CInput_CIXamlUICommand.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.NotifyCanExecuteChanged(pThis))
+            }
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CInput_CIXamlUICommandFactory: WindowsFoundation.IID = .init(
+        Data1: 0xF1F80A20, Data2: 0x0E31, Data3: 0x5505, Data4: ( 0x8B,0xC3,0xCD,0xD1,0xF0,0x94,0x7F,0x1D ) // F1F80A20-0E31-5505-8BC3-CDD1F0947F1D
+    ) 
+
+    public class IXamlUICommandFactory: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CInput_CIXamlUICommandFactory }
+
+        public func CreateInstance(_ baseInterface: UnsealedWinRTClassWrapper<__IMPL_Microsoft_UI_Xaml_Input.XamlUICommandBridge.Composable>?, _ innerInterface: inout WindowsFoundation.IInspectable?) throws -> IXamlUICommand {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                let _baseInterface = baseInterface?.toIInspectableABI { $0 }
+                let (_innerInterface) = try ComPtrs.initialize { _innerInterfaceAbi in
+                    _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CInput_CIXamlUICommandFactory.self) { pThis in
+                        try CHECKED(pThis.pointee.lpVtbl.pointee.CreateInstance(pThis, _baseInterface, &_innerInterfaceAbi, &valueAbi))
+                    }
+                }
+                innerInterface = WindowsFoundation.IInspectable(_innerInterface!)
+            }
+            return IXamlUICommand(value!)
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CInput_CIXamlUICommandStatics: WindowsFoundation.IID = .init(
+        Data1: 0x981DBDA6, Data2: 0xCDCB, Data3: 0x5E35, Data4: ( 0xB2,0x4B,0xC4,0xF6,0x0B,0xA1,0x48,0xD9 ) // 981DBDA6-CDCB-5E35-B24B-C4F60BA148D9
+    ) 
+
+    public class IXamlUICommandStatics: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CInput_CIXamlUICommandStatics }
+
+        public func get_LabelProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CInput_CIXamlUICommandStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_LabelProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_IconSourceProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CInput_CIXamlUICommandStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_IconSourceProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_KeyboardAcceleratorsProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CInput_CIXamlUICommandStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_KeyboardAcceleratorsProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_AccessKeyProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CInput_CIXamlUICommandStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_AccessKeyProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_DescriptionProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CInput_CIXamlUICommandStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_DescriptionProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_CommandProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CInput_CIXamlUICommandStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_CommandProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
         }
 
     }

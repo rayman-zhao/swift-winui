@@ -1321,6 +1321,39 @@ extension WinUI.StretchDirection {
 }
 extension WinUI.StretchDirection: @retroactive Hashable, @retroactive Codable, @retroactive @unchecked Sendable {}
 
+// MARK: - SwipeBehaviorOnInvoked
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.swipebehavioroninvoked)
+public typealias SwipeBehaviorOnInvoked = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CSwipeBehaviorOnInvoked
+
+extension WinUI.SwipeBehaviorOnInvoked {
+    public static var auto : WinUI.SwipeBehaviorOnInvoked {
+        __x_ABI_CMicrosoft_CUI_CXaml_CControls_CSwipeBehaviorOnInvoked_Auto
+    }
+    public static var close : WinUI.SwipeBehaviorOnInvoked {
+        __x_ABI_CMicrosoft_CUI_CXaml_CControls_CSwipeBehaviorOnInvoked_Close
+    }
+    public static var remainOpen : WinUI.SwipeBehaviorOnInvoked {
+        __x_ABI_CMicrosoft_CUI_CXaml_CControls_CSwipeBehaviorOnInvoked_RemainOpen
+    }
+}
+extension WinUI.SwipeBehaviorOnInvoked: @retroactive Hashable, @retroactive Codable, @retroactive @unchecked Sendable {}
+
+// MARK: - SwipeMode
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.swipemode)
+public typealias SwipeMode = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CSwipeMode
+
+extension WinUI.SwipeMode {
+    public static var reveal : WinUI.SwipeMode {
+        __x_ABI_CMicrosoft_CUI_CXaml_CControls_CSwipeMode_Reveal
+    }
+    public static var execute : WinUI.SwipeMode {
+        __x_ABI_CMicrosoft_CUI_CXaml_CControls_CSwipeMode_Execute
+    }
+}
+extension WinUI.SwipeMode: @retroactive Hashable, @retroactive Codable, @retroactive @unchecked Sendable {}
+
 // MARK: - Symbol
 
 /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.symbol)
@@ -7492,6 +7525,196 @@ extension __ABI_Microsoft_UI_Xaml_Controls {
         public func get_ShowAsMonochromeProperty() throws -> WinUI.DependencyProperty? {
             let (value) = try ComPtrs.initialize { valueAbi in
                 _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIBitmapIconStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_ShowAsMonochromeProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+    }
+
+}
+// MARK: - BitmapIconSource
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.bitmapiconsource)
+@MainActor
+open class BitmapIconSource : WinUI.IconSource, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IBitmapIconSource
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIBitmapIconSource
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override open func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi: fromAbi)
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init<Composable: ComposableImpl>(
+        composing: Composable.Type,
+        _ createCallback: (UnsealedWinRTClassWrapper<Composable>?, inout WindowsFoundation.IInspectable?) -> Composable.Default.SwiftABI)
+    {
+        super.init(composing: composing, createCallback)
+    }
+    nonisolated override open func queryInterface(_ iid: WindowsFoundation.IID) -> IUnknownRef? {
+        return super.queryInterface(iid)
+    }
+    private static nonisolated(unsafe) var _IBitmapIconSourceFactory : __ABI_Microsoft_UI_Xaml_Controls.IBitmapIconSourceFactory =  try! RoGetActivationFactory("Microsoft.UI.Xaml.Controls.BitmapIconSource")
+
+    nonisolated public init() {
+        super.init(composing: __IMPL_Microsoft_UI_Xaml_Controls.BitmapIconSourceBridge.Composable.self) { baseInterface, innerInterface in 
+            try! Self._IBitmapIconSourceFactory.CreateInstance(baseInterface, &innerInterface)
+        }
+    }
+
+    private static nonisolated let _IBitmapIconSourceStatics: __ABI_Microsoft_UI_Xaml_Controls.IBitmapIconSourceStatics = try! RoGetActivationFactory("Microsoft.UI.Xaml.Controls.BitmapIconSource")
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.bitmapiconsource.showasmonochromeproperty)
+    public class var showAsMonochromeProperty : WinUI.DependencyProperty! {
+        get { try! _IBitmapIconSourceStatics.get_ShowAsMonochromeProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.bitmapiconsource.urisourceproperty)
+    public class var uriSourceProperty : WinUI.DependencyProperty! {
+        get { try! _IBitmapIconSourceStatics.get_UriSourceProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.bitmapiconsource.showasmonochrome)
+    public var showAsMonochrome : Bool {
+        get { try! _default.get_ShowAsMonochrome() }
+        set { try! _default.put_ShowAsMonochrome(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.bitmapiconsource.urisource)
+    public var uriSource : WindowsFoundation.Uri! {
+        get { try! _default.get_UriSource() }
+        set { try! _default.put_UriSource(newValue) }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - BitmapIconSource Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Controls {
+    public enum BitmapIconSourceBridge: ComposableBridge {
+        public typealias SwiftProjection = BitmapIconSource
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIBitmapIconSource
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CControls_CIBitmapIconSource>?) -> BitmapIconSource? {
+            guard let abi = abi else { return nil }
+            return UnsealedWinRTClassWrapper<Composable>.unwrapFrom(base: abi)
+        }
+        public enum IIconSourceOverrides : ComposableImpl {
+            public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIIconSourceOverrides
+            public typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IIconSourceOverrides
+            public typealias Class = BitmapIconSource
+            public typealias SwiftProjection = WinRTClassWeakReference<Class>
+            public enum Default : AbiInterface {
+                public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIBitmapIconSource
+                public typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IBitmapIconSource
+            }
+        }
+        @_spi(WinRTInternal)
+        public typealias Composable = IIconSourceOverrides
+    }
+
+}
+@_spi(WinRTInternal)
+public class BitmapIconSourceMaker: MakeFromAbi {
+    public typealias SwiftType = BitmapIconSource
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return BitmapIconSource(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Controls {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIBitmapIconSource: WindowsFoundation.IID = .init(
+        Data1: 0xA6B6CCCC, Data2: 0xEA8F, Data3: 0x53CA, Data4: ( 0x83,0x1F,0x2A,0xBE,0x85,0xCD,0x6D,0x8C ) // A6B6CCCC-EA8F-53CA-831F-2ABE85CD6D8C
+    ) 
+
+    public class IBitmapIconSource: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIBitmapIconSource }
+
+        public func get_UriSource() throws -> WindowsFoundation.Uri? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIBitmapIconSource.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_UriSource(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Windows_Foundation.UriBridge.from(abi: value)
+        }
+
+        public func put_UriSource(_ value: WindowsFoundation.Uri?) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIBitmapIconSource.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_UriSource(pThis, RawPointer(value)))
+            }
+        }
+
+        public func get_ShowAsMonochrome() throws -> Bool {
+            var value: boolean = 0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIBitmapIconSource.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_ShowAsMonochrome(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func put_ShowAsMonochrome(_ value: Bool) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIBitmapIconSource.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_ShowAsMonochrome(pThis, .init(from: value)))
+            }
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIBitmapIconSourceFactory: WindowsFoundation.IID = .init(
+        Data1: 0x7D484C14, Data2: 0xF5F6, Data3: 0x5E39, Data4: ( 0xB4,0xE4,0xB6,0x10,0x8D,0x2E,0xE0,0x95 ) // 7D484C14-F5F6-5E39-B4E4-B6108D2EE095
+    ) 
+
+    public class IBitmapIconSourceFactory: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIBitmapIconSourceFactory }
+
+        public func CreateInstance(_ baseInterface: UnsealedWinRTClassWrapper<__IMPL_Microsoft_UI_Xaml_Controls.BitmapIconSourceBridge.Composable>?, _ innerInterface: inout WindowsFoundation.IInspectable?) throws -> IBitmapIconSource {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                let _baseInterface = baseInterface?.toIInspectableABI { $0 }
+                let (_innerInterface) = try ComPtrs.initialize { _innerInterfaceAbi in
+                    _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIBitmapIconSourceFactory.self) { pThis in
+                        try CHECKED(pThis.pointee.lpVtbl.pointee.CreateInstance(pThis, _baseInterface, &_innerInterfaceAbi, &valueAbi))
+                    }
+                }
+                innerInterface = WindowsFoundation.IInspectable(_innerInterface!)
+            }
+            return IBitmapIconSource(value!)
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIBitmapIconSourceStatics: WindowsFoundation.IID = .init(
+        Data1: 0xF4BA77BD, Data2: 0xE13F, Data3: 0x583B, Data4: ( 0xB9,0xF6,0x86,0x2E,0x73,0x75,0x35,0x17 ) // F4BA77BD-E13F-583B-B9F6-862E73753517
+    ) 
+
+    public class IBitmapIconSourceStatics: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIBitmapIconSourceStatics }
+
+        public func get_UriSourceProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIBitmapIconSourceStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_UriSourceProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_ShowAsMonochromeProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIBitmapIconSourceStatics.self) { pThis in
                     try CHECKED(pThis.pointee.lpVtbl.pointee.get_ShowAsMonochromeProperty(pThis, &valueAbi))
                 }
             }
@@ -15986,6 +16209,176 @@ extension __ABI_Microsoft_UI_Xaml_Controls {
                 }
             }
             return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+    }
+
+}
+// MARK: - CommandBarFlyout
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.commandbarflyout)
+@MainActor
+open class CommandBarFlyout : WinUI.FlyoutBase, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.ICommandBarFlyout
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CICommandBarFlyout
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override open func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi: fromAbi)
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init<Composable: ComposableImpl>(
+        composing: Composable.Type,
+        _ createCallback: (UnsealedWinRTClassWrapper<Composable>?, inout WindowsFoundation.IInspectable?) -> Composable.Default.SwiftABI)
+    {
+        super.init(composing: composing, createCallback)
+    }
+    nonisolated override open func queryInterface(_ iid: WindowsFoundation.IID) -> IUnknownRef? {
+        return super.queryInterface(iid)
+    }
+    private static nonisolated(unsafe) var _ICommandBarFlyoutFactory : __ABI_Microsoft_UI_Xaml_Controls.ICommandBarFlyoutFactory =  try! RoGetActivationFactory("Microsoft.UI.Xaml.Controls.CommandBarFlyout")
+
+    nonisolated override public init() {
+        super.init(composing: __IMPL_Microsoft_UI_Xaml_Controls.CommandBarFlyoutBridge.Composable.self) { baseInterface, innerInterface in 
+            try! Self._ICommandBarFlyoutFactory.CreateInstance(baseInterface, &innerInterface)
+        }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.commandbarflyout.primarycommands)
+    public var primaryCommands : WindowsFoundation.AnyIObservableVector<AnyICommandBarElement?>! {
+        get { try! _default.get_PrimaryCommands() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.commandbarflyout.secondarycommands)
+    public var secondaryCommands : WindowsFoundation.AnyIObservableVector<AnyICommandBarElement?>! {
+        get { try! _default.get_SecondaryCommands() }
+    }
+
+    private nonisolated(unsafe) lazy var _ICommandBarFlyout2: __ABI_Microsoft_UI_Xaml_Controls.ICommandBarFlyout2! = getInterfaceForCaching()
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.commandbarflyout.alwaysexpanded)
+    public var alwaysExpanded : Bool {
+        get { try! _ICommandBarFlyout2.get_AlwaysExpanded() }
+        set { try! _ICommandBarFlyout2.put_AlwaysExpanded(newValue) }
+    }
+
+    deinit {
+        _default = nil
+        _ICommandBarFlyout2 = nil
+    }
+}
+
+// MARK: - CommandBarFlyout Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Controls {
+    public enum CommandBarFlyoutBridge: ComposableBridge {
+        public typealias SwiftProjection = CommandBarFlyout
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CICommandBarFlyout
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CControls_CICommandBarFlyout>?) -> CommandBarFlyout? {
+            guard let abi = abi else { return nil }
+            return UnsealedWinRTClassWrapper<Composable>.unwrapFrom(base: abi)
+        }
+        public enum IFlyoutBaseOverrides : ComposableImpl {
+            public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CPrimitives_CIFlyoutBaseOverrides
+            public typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls_Primitives.IFlyoutBaseOverrides
+            public typealias Class = CommandBarFlyout
+            public typealias SwiftProjection = WinRTClassWeakReference<Class>
+            public enum Default : AbiInterface {
+                public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CICommandBarFlyout
+                public typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.ICommandBarFlyout
+            }
+        }
+        @_spi(WinRTInternal)
+        public typealias Composable = IFlyoutBaseOverrides
+    }
+
+}
+@_spi(WinRTInternal)
+public class CommandBarFlyoutMaker: MakeFromAbi {
+    public typealias SwiftType = CommandBarFlyout
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return CommandBarFlyout(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Controls {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CICommandBarFlyout: WindowsFoundation.IID = .init(
+        Data1: 0x18E2CC40, Data2: 0x09CB, Data3: 0x5F20, Data4: ( 0xA7,0x15,0xF0,0xB2,0x03,0x9C,0x5E,0x18 ) // 18E2CC40-09CB-5F20-A715-F0B2039C5E18
+    ) 
+
+    public class ICommandBarFlyout: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CICommandBarFlyout }
+
+        public func get_PrimaryCommands() throws -> WindowsFoundation.AnyIObservableVector<WinUI.AnyICommandBarElement?>? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CICommandBarFlyout.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_PrimaryCommands(pThis, &valueAbi))
+                }
+            }
+            return WinUI.__x_ABI_C__FIObservableVector_1___x_ABI_CMicrosoft__CUI__CXaml__CControls__CICommandBarElementWrapper.unwrapFrom(abi: value)
+        }
+
+        public func get_SecondaryCommands() throws -> WindowsFoundation.AnyIObservableVector<WinUI.AnyICommandBarElement?>? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CICommandBarFlyout.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_SecondaryCommands(pThis, &valueAbi))
+                }
+            }
+            return WinUI.__x_ABI_C__FIObservableVector_1___x_ABI_CMicrosoft__CUI__CXaml__CControls__CICommandBarElementWrapper.unwrapFrom(abi: value)
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CICommandBarFlyout2: WindowsFoundation.IID = .init(
+        Data1: 0x5F81EC9E, Data2: 0xA9D2, Data3: 0x5F04, Data4: ( 0xB5,0xB1,0x01,0x3D,0xAE,0xF0,0x26,0xDD ) // 5F81EC9E-A9D2-5F04-B5B1-013DAEF026DD
+    ) 
+
+    public class ICommandBarFlyout2: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CICommandBarFlyout2 }
+
+        public func get_AlwaysExpanded() throws -> Bool {
+            var value: boolean = 0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CICommandBarFlyout2.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_AlwaysExpanded(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func put_AlwaysExpanded(_ value: Bool) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CICommandBarFlyout2.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_AlwaysExpanded(pThis, .init(from: value)))
+            }
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CICommandBarFlyoutFactory: WindowsFoundation.IID = .init(
+        Data1: 0xA194DBE6, Data2: 0x4311, Data3: 0x5BD2, Data4: ( 0xA8,0xEB,0xB4,0x9C,0x47,0x33,0xA3,0x3C ) // A194DBE6-4311-5BD2-A8EB-B49C4733A33C
+    ) 
+
+    public class ICommandBarFlyoutFactory: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CICommandBarFlyoutFactory }
+
+        public func CreateInstance(_ baseInterface: UnsealedWinRTClassWrapper<__IMPL_Microsoft_UI_Xaml_Controls.CommandBarFlyoutBridge.Composable>?, _ innerInterface: inout WindowsFoundation.IInspectable?) throws -> ICommandBarFlyout {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                let _baseInterface = baseInterface?.toIInspectableABI { $0 }
+                let (_innerInterface) = try ComPtrs.initialize { _innerInterfaceAbi in
+                    _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CICommandBarFlyoutFactory.self) { pThis in
+                        try CHECKED(pThis.pointee.lpVtbl.pointee.CreateInstance(pThis, _baseInterface, &_innerInterfaceAbi, &valueAbi))
+                    }
+                }
+                innerInterface = WindowsFoundation.IInspectable(_innerInterface!)
+            }
+            return ICommandBarFlyout(value!)
         }
 
     }
@@ -46157,6 +46550,162 @@ extension __ABI_Microsoft_UI_Xaml_Controls {
     }
 
 }
+// MARK: - PathIcon
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.pathicon)
+@MainActor
+open class PathIcon : WinUI.IconElement, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IPathIcon
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIPathIcon
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override open func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi: fromAbi)
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init<Composable: ComposableImpl>(
+        composing: Composable.Type,
+        _ createCallback: (UnsealedWinRTClassWrapper<Composable>?, inout WindowsFoundation.IInspectable?) -> Composable.Default.SwiftABI)
+    {
+        super.init(composing: composing, createCallback)
+    }
+    nonisolated override open func queryInterface(_ iid: WindowsFoundation.IID) -> IUnknownRef? {
+        return super.queryInterface(iid)
+    }
+    private static nonisolated(unsafe) var _IPathIconFactory : __ABI_Microsoft_UI_Xaml_Controls.IPathIconFactory =  try! RoGetActivationFactory("Microsoft.UI.Xaml.Controls.PathIcon")
+
+    nonisolated public init() {
+        super.init(composing: __IMPL_Microsoft_UI_Xaml_Controls.PathIconBridge.Composable.self) { baseInterface, innerInterface in 
+            try! Self._IPathIconFactory.CreateInstance(baseInterface, &innerInterface)
+        }
+    }
+
+    private static nonisolated let _IPathIconStatics: __ABI_Microsoft_UI_Xaml_Controls.IPathIconStatics = try! RoGetActivationFactory("Microsoft.UI.Xaml.Controls.PathIcon")
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.pathicon.dataproperty)
+    public class var dataProperty : WinUI.DependencyProperty! {
+        get { try! _IPathIconStatics.get_DataProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.pathicon.data)
+    public var data : WinUI.Geometry! {
+        get { try! _default.get_Data() }
+        set { try! _default.put_Data(newValue) }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - PathIcon Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Controls {
+    public enum PathIconBridge: ComposableBridge {
+        public typealias SwiftProjection = PathIcon
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIPathIcon
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CControls_CIPathIcon>?) -> PathIcon? {
+            guard let abi = abi else { return nil }
+            return UnsealedWinRTClassWrapper<Composable>.unwrapFrom(base: abi)
+        }
+        public enum IFrameworkElementOverrides : ComposableImpl {
+            public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CIFrameworkElementOverrides
+            public typealias SwiftABI = __ABI_Microsoft_UI_Xaml.IFrameworkElementOverrides
+            public typealias Class = PathIcon
+            public typealias SwiftProjection = WinRTClassWeakReference<Class>
+            public enum Default : AbiInterface {
+                public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIPathIcon
+                public typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IPathIcon
+            }
+        }
+        @_spi(WinRTInternal)
+        public typealias Composable = IFrameworkElementOverrides
+    }
+
+}
+@_spi(WinRTInternal)
+public class PathIconMaker: MakeFromAbi {
+    public typealias SwiftType = PathIcon
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return PathIcon(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Controls {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIPathIcon: WindowsFoundation.IID = .init(
+        Data1: 0x5C8229DB, Data2: 0x51CD, Data3: 0x5A3B, Data4: ( 0x88,0xEF,0x1D,0x9A,0x8A,0xC9,0x76,0x83 ) // 5C8229DB-51CD-5A3B-88EF-1D9A8AC97683
+    ) 
+
+    public class IPathIcon: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIPathIcon }
+
+        public func get_Data() throws -> WinUI.Geometry? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIPathIcon.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_Data(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml_Media.GeometryBridge.from(abi: value)
+        }
+
+        public func put_Data(_ value: WinUI.Geometry?) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIPathIcon.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_Data(pThis, RawPointer(value)))
+            }
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIPathIconFactory: WindowsFoundation.IID = .init(
+        Data1: 0x8E88F087, Data2: 0xF2CD, Data3: 0x581C, Data4: ( 0x91,0xCA,0xA9,0x93,0x35,0xCA,0x95,0x99 ) // 8E88F087-F2CD-581C-91CA-A99335CA9599
+    ) 
+
+    public class IPathIconFactory: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIPathIconFactory }
+
+        public func CreateInstance(_ baseInterface: UnsealedWinRTClassWrapper<__IMPL_Microsoft_UI_Xaml_Controls.PathIconBridge.Composable>?, _ innerInterface: inout WindowsFoundation.IInspectable?) throws -> IPathIcon {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                let _baseInterface = baseInterface?.toIInspectableABI { $0 }
+                let (_innerInterface) = try ComPtrs.initialize { _innerInterfaceAbi in
+                    _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIPathIconFactory.self) { pThis in
+                        try CHECKED(pThis.pointee.lpVtbl.pointee.CreateInstance(pThis, _baseInterface, &_innerInterfaceAbi, &valueAbi))
+                    }
+                }
+                innerInterface = WindowsFoundation.IInspectable(_innerInterface!)
+            }
+            return IPathIcon(value!)
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIPathIconStatics: WindowsFoundation.IID = .init(
+        Data1: 0x72BBA29A, Data2: 0x0595, Data3: 0x5F6D, Data4: ( 0xA8,0xDF,0x2A,0x05,0x80,0xA2,0xCD,0x78 ) // 72BBA29A-0595-5F6D-A8DF-2A0580A2CD78
+    ) 
+
+    public class IPathIconStatics: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIPathIconStatics }
+
+        public func get_DataProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIPathIconStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_DataProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+    }
+
+}
 // MARK: - PersonPicture
 
 /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.personpicture)
@@ -62514,6 +63063,211 @@ extension __ABI_Microsoft_UI_Xaml_Controls {
     }
 
 }
+// MARK: - SplitMenuFlyoutItem
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.splitmenuflyoutitem)
+@MainActor
+open class SplitMenuFlyoutItem : WinUI.MenuFlyoutItem, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.ISplitMenuFlyoutItem
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CISplitMenuFlyoutItem
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override open func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi: fromAbi)
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init<Composable: ComposableImpl>(
+        composing: Composable.Type,
+        _ createCallback: (UnsealedWinRTClassWrapper<Composable>?, inout WindowsFoundation.IInspectable?) -> Composable.Default.SwiftABI)
+    {
+        super.init(composing: composing, createCallback)
+    }
+    nonisolated override open func queryInterface(_ iid: WindowsFoundation.IID) -> IUnknownRef? {
+        return super.queryInterface(iid)
+    }
+    private static nonisolated(unsafe) var _ISplitMenuFlyoutItemFactory : __ABI_Microsoft_UI_Xaml_Controls.ISplitMenuFlyoutItemFactory =  try! RoGetActivationFactory("Microsoft.UI.Xaml.Controls.SplitMenuFlyoutItem")
+
+    nonisolated override public init() {
+        super.init(composing: __IMPL_Microsoft_UI_Xaml_Controls.SplitMenuFlyoutItemBridge.Composable.self) { baseInterface, innerInterface in 
+            try! Self._ISplitMenuFlyoutItemFactory.CreateInstance(baseInterface, &innerInterface)
+        }
+    }
+
+    private static nonisolated let _ISplitMenuFlyoutItemStatics: __ABI_Microsoft_UI_Xaml_Controls.ISplitMenuFlyoutItemStatics = try! RoGetActivationFactory("Microsoft.UI.Xaml.Controls.SplitMenuFlyoutItem")
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.splitmenuflyoutitem.submenuitemstyleproperty)
+    public class var subMenuItemStyleProperty : WinUI.DependencyProperty! {
+        get { try! _ISplitMenuFlyoutItemStatics.get_SubMenuItemStyleProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.splitmenuflyoutitem.submenupresenterstyleproperty)
+    public class var subMenuPresenterStyleProperty : WinUI.DependencyProperty! {
+        get { try! _ISplitMenuFlyoutItemStatics.get_SubMenuPresenterStyleProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.splitmenuflyoutitem.items)
+    public var items : WindowsFoundation.AnyIVector<MenuFlyoutItemBase?>! {
+        get { try! _default.get_Items() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.splitmenuflyoutitem.submenuitemstyle)
+    public var subMenuItemStyle : WinUI.Style! {
+        get { try! _default.get_SubMenuItemStyle() }
+        set { try! _default.put_SubMenuItemStyle(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.splitmenuflyoutitem.submenupresenterstyle)
+    public var subMenuPresenterStyle : WinUI.Style! {
+        get { try! _default.get_SubMenuPresenterStyle() }
+        set { try! _default.put_SubMenuPresenterStyle(newValue) }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - SplitMenuFlyoutItem Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Controls {
+    public enum SplitMenuFlyoutItemBridge: ComposableBridge {
+        public typealias SwiftProjection = SplitMenuFlyoutItem
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CISplitMenuFlyoutItem
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CControls_CISplitMenuFlyoutItem>?) -> SplitMenuFlyoutItem? {
+            guard let abi = abi else { return nil }
+            return UnsealedWinRTClassWrapper<Composable>.unwrapFrom(base: abi)
+        }
+        public enum IControlOverrides : ComposableImpl {
+            public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIControlOverrides
+            public typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IControlOverrides
+            public typealias Class = SplitMenuFlyoutItem
+            public typealias SwiftProjection = WinRTClassWeakReference<Class>
+            public enum Default : AbiInterface {
+                public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CISplitMenuFlyoutItem
+                public typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.ISplitMenuFlyoutItem
+            }
+        }
+        @_spi(WinRTInternal)
+        public typealias Composable = IControlOverrides
+    }
+
+}
+@_spi(WinRTInternal)
+public class SplitMenuFlyoutItemMaker: MakeFromAbi {
+    public typealias SwiftType = SplitMenuFlyoutItem
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return SplitMenuFlyoutItem(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Controls {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CISplitMenuFlyoutItem: WindowsFoundation.IID = .init(
+        Data1: 0x37A1A0B1, Data2: 0x4661, Data3: 0x5E17, Data4: ( 0xB4,0x56,0x4F,0xEE,0xD3,0x97,0xC2,0x3D ) // 37A1A0B1-4661-5E17-B456-4FEED397C23D
+    ) 
+
+    public class ISplitMenuFlyoutItem: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CISplitMenuFlyoutItem }
+
+        public func get_Items() throws -> WindowsFoundation.AnyIVector<WinUI.MenuFlyoutItemBase?>? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CISplitMenuFlyoutItem.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_Items(pThis, &valueAbi))
+                }
+            }
+            return WinUI.__x_ABI_C__FIVector_1___x_ABI_CMicrosoft__CUI__CXaml__CControls__CMenuFlyoutItemBaseWrapper.unwrapFrom(abi: value)
+        }
+
+        public func get_SubMenuPresenterStyle() throws -> WinUI.Style? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CISplitMenuFlyoutItem.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_SubMenuPresenterStyle(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.StyleBridge.from(abi: value)
+        }
+
+        public func put_SubMenuPresenterStyle(_ value: WinUI.Style?) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CISplitMenuFlyoutItem.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_SubMenuPresenterStyle(pThis, RawPointer(value)))
+            }
+        }
+
+        public func get_SubMenuItemStyle() throws -> WinUI.Style? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CISplitMenuFlyoutItem.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_SubMenuItemStyle(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.StyleBridge.from(abi: value)
+        }
+
+        public func put_SubMenuItemStyle(_ value: WinUI.Style?) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CISplitMenuFlyoutItem.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_SubMenuItemStyle(pThis, RawPointer(value)))
+            }
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CISplitMenuFlyoutItemFactory: WindowsFoundation.IID = .init(
+        Data1: 0x3441A0BA, Data2: 0x13D5, Data3: 0x51B0, Data4: ( 0xB0,0x03,0x56,0x0F,0x7D,0x8E,0x64,0x65 ) // 3441A0BA-13D5-51B0-B003-560F7D8E6465
+    ) 
+
+    public class ISplitMenuFlyoutItemFactory: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CISplitMenuFlyoutItemFactory }
+
+        public func CreateInstance(_ baseInterface: UnsealedWinRTClassWrapper<__IMPL_Microsoft_UI_Xaml_Controls.SplitMenuFlyoutItemBridge.Composable>?, _ innerInterface: inout WindowsFoundation.IInspectable?) throws -> ISplitMenuFlyoutItem {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                let _baseInterface = baseInterface?.toIInspectableABI { $0 }
+                let (_innerInterface) = try ComPtrs.initialize { _innerInterfaceAbi in
+                    _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CISplitMenuFlyoutItemFactory.self) { pThis in
+                        try CHECKED(pThis.pointee.lpVtbl.pointee.CreateInstance(pThis, _baseInterface, &_innerInterfaceAbi, &valueAbi))
+                    }
+                }
+                innerInterface = WindowsFoundation.IInspectable(_innerInterface!)
+            }
+            return ISplitMenuFlyoutItem(value!)
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CISplitMenuFlyoutItemStatics: WindowsFoundation.IID = .init(
+        Data1: 0x4913A209, Data2: 0x8726, Data3: 0x5568, Data4: ( 0x8C,0x32,0x79,0x42,0x77,0x20,0x0B,0xD2 ) // 4913A209-8726-5568-8C32-794277200BD2
+    ) 
+
+    public class ISplitMenuFlyoutItemStatics: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CISplitMenuFlyoutItemStatics }
+
+        public func get_SubMenuPresenterStyleProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CISplitMenuFlyoutItemStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_SubMenuPresenterStyleProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_SubMenuItemStyleProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CISplitMenuFlyoutItemStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_SubMenuItemStyleProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+    }
+
+}
 // MARK: - SplitView
 
 /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.splitview)
@@ -64260,6 +65014,1012 @@ extension __ABI_Microsoft_UI_Xaml_Controls {
     }
 
 }
+// MARK: - SwipeControl
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.swipecontrol)
+@MainActor
+open class SwipeControl : WinUI.ContentControl, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.ISwipeControl
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CISwipeControl
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override open func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi: fromAbi)
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init<Composable: ComposableImpl>(
+        composing: Composable.Type,
+        _ createCallback: (UnsealedWinRTClassWrapper<Composable>?, inout WindowsFoundation.IInspectable?) -> Composable.Default.SwiftABI)
+    {
+        super.init(composing: composing, createCallback)
+    }
+    nonisolated override open func queryInterface(_ iid: WindowsFoundation.IID) -> IUnknownRef? {
+        return super.queryInterface(iid)
+    }
+    private static nonisolated(unsafe) var _ISwipeControlFactory : __ABI_Microsoft_UI_Xaml_Controls.ISwipeControlFactory =  try! RoGetActivationFactory("Microsoft.UI.Xaml.Controls.SwipeControl")
+
+    nonisolated override public init() {
+        super.init(composing: __IMPL_Microsoft_UI_Xaml_Controls.SwipeControlBridge.Composable.self) { baseInterface, innerInterface in 
+            try! Self._ISwipeControlFactory.CreateInstance(baseInterface, &innerInterface)
+        }
+    }
+
+    private static nonisolated let _ISwipeControlStatics: __ABI_Microsoft_UI_Xaml_Controls.ISwipeControlStatics = try! RoGetActivationFactory("Microsoft.UI.Xaml.Controls.SwipeControl")
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.swipecontrol.bottomitemsproperty)
+    public class var bottomItemsProperty : WinUI.DependencyProperty! {
+        get { try! _ISwipeControlStatics.get_BottomItemsProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.swipecontrol.leftitemsproperty)
+    public class var leftItemsProperty : WinUI.DependencyProperty! {
+        get { try! _ISwipeControlStatics.get_LeftItemsProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.swipecontrol.rightitemsproperty)
+    public class var rightItemsProperty : WinUI.DependencyProperty! {
+        get { try! _ISwipeControlStatics.get_RightItemsProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.swipecontrol.topitemsproperty)
+    public class var topItemsProperty : WinUI.DependencyProperty! {
+        get { try! _ISwipeControlStatics.get_TopItemsProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.swipecontrol.close)
+    public func close() throws {
+        try _default.Close()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.swipecontrol.bottomitems)
+    public var bottomItems : SwipeItems! {
+        get { try! _default.get_BottomItems() }
+        set { try! _default.put_BottomItems(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.swipecontrol.leftitems)
+    public var leftItems : SwipeItems! {
+        get { try! _default.get_LeftItems() }
+        set { try! _default.put_LeftItems(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.swipecontrol.rightitems)
+    public var rightItems : SwipeItems! {
+        get { try! _default.get_RightItems() }
+        set { try! _default.put_RightItems(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.swipecontrol.topitems)
+    public var topItems : SwipeItems! {
+        get { try! _default.get_TopItems() }
+        set { try! _default.put_TopItems(newValue) }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - SwipeControl Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Controls {
+    public enum SwipeControlBridge: ComposableBridge {
+        public typealias SwiftProjection = SwipeControl
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CISwipeControl
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CControls_CISwipeControl>?) -> SwipeControl? {
+            guard let abi = abi else { return nil }
+            return UnsealedWinRTClassWrapper<Composable>.unwrapFrom(base: abi)
+        }
+        public enum IContentControlOverrides : ComposableImpl {
+            public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIContentControlOverrides
+            public typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IContentControlOverrides
+            public typealias Class = SwipeControl
+            public typealias SwiftProjection = WinRTClassWeakReference<Class>
+            public enum Default : AbiInterface {
+                public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CISwipeControl
+                public typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.ISwipeControl
+            }
+        }
+        @_spi(WinRTInternal)
+        public typealias Composable = IContentControlOverrides
+    }
+
+}
+@_spi(WinRTInternal)
+public class SwipeControlMaker: MakeFromAbi {
+    public typealias SwiftType = SwipeControl
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return SwipeControl(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Controls {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CISwipeControl: WindowsFoundation.IID = .init(
+        Data1: 0x337800FE, Data2: 0xF51D, Data3: 0x5F6B, Data4: ( 0x9D,0x35,0xE7,0xF5,0xDE,0x10,0xA9,0x7C ) // 337800FE-F51D-5F6B-9D35-E7F5DE10A97C
+    ) 
+
+    public class ISwipeControl: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CISwipeControl }
+
+        public func get_LeftItems() throws -> WinUI.SwipeItems? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CISwipeControl.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_LeftItems(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml_Controls.SwipeItemsBridge.from(abi: value)
+        }
+
+        public func put_LeftItems(_ value: WinUI.SwipeItems?) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CISwipeControl.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_LeftItems(pThis, RawPointer(value)))
+            }
+        }
+
+        public func get_RightItems() throws -> WinUI.SwipeItems? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CISwipeControl.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_RightItems(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml_Controls.SwipeItemsBridge.from(abi: value)
+        }
+
+        public func put_RightItems(_ value: WinUI.SwipeItems?) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CISwipeControl.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_RightItems(pThis, RawPointer(value)))
+            }
+        }
+
+        public func get_TopItems() throws -> WinUI.SwipeItems? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CISwipeControl.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_TopItems(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml_Controls.SwipeItemsBridge.from(abi: value)
+        }
+
+        public func put_TopItems(_ value: WinUI.SwipeItems?) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CISwipeControl.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_TopItems(pThis, RawPointer(value)))
+            }
+        }
+
+        public func get_BottomItems() throws -> WinUI.SwipeItems? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CISwipeControl.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_BottomItems(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml_Controls.SwipeItemsBridge.from(abi: value)
+        }
+
+        public func put_BottomItems(_ value: WinUI.SwipeItems?) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CISwipeControl.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_BottomItems(pThis, RawPointer(value)))
+            }
+        }
+
+        public func Close() throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CISwipeControl.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.Close(pThis))
+            }
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CISwipeControlFactory: WindowsFoundation.IID = .init(
+        Data1: 0x6E9213F4, Data2: 0x30C1, Data3: 0x56CA, Data4: ( 0x99,0x05,0x46,0xAA,0x1A,0x83,0xDF,0xC1 ) // 6E9213F4-30C1-56CA-9905-46AA1A83DFC1
+    ) 
+
+    public class ISwipeControlFactory: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CISwipeControlFactory }
+
+        public func CreateInstance(_ baseInterface: UnsealedWinRTClassWrapper<__IMPL_Microsoft_UI_Xaml_Controls.SwipeControlBridge.Composable>?, _ innerInterface: inout WindowsFoundation.IInspectable?) throws -> ISwipeControl {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                let _baseInterface = baseInterface?.toIInspectableABI { $0 }
+                let (_innerInterface) = try ComPtrs.initialize { _innerInterfaceAbi in
+                    _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CISwipeControlFactory.self) { pThis in
+                        try CHECKED(pThis.pointee.lpVtbl.pointee.CreateInstance(pThis, _baseInterface, &_innerInterfaceAbi, &valueAbi))
+                    }
+                }
+                innerInterface = WindowsFoundation.IInspectable(_innerInterface!)
+            }
+            return ISwipeControl(value!)
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CISwipeControlStatics: WindowsFoundation.IID = .init(
+        Data1: 0xFB216C88, Data2: 0xC1B1, Data3: 0x56AC, Data4: ( 0xA5,0xDD,0x67,0x06,0x4D,0x1E,0x47,0xBC ) // FB216C88-C1B1-56AC-A5DD-67064D1E47BC
+    ) 
+
+    public class ISwipeControlStatics: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CISwipeControlStatics }
+
+        public func get_LeftItemsProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CISwipeControlStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_LeftItemsProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_RightItemsProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CISwipeControlStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_RightItemsProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_TopItemsProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CISwipeControlStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_TopItemsProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_BottomItemsProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CISwipeControlStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_BottomItemsProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+    }
+
+}
+// MARK: - SwipeItem
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.swipeitem)
+@MainActor
+open class SwipeItem : WinUI.DependencyObject, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.ISwipeItem
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CISwipeItem
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override open func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi: fromAbi)
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init<Composable: ComposableImpl>(
+        composing: Composable.Type,
+        _ createCallback: (UnsealedWinRTClassWrapper<Composable>?, inout WindowsFoundation.IInspectable?) -> Composable.Default.SwiftABI)
+    {
+        super.init(composing: composing, createCallback)
+    }
+    nonisolated override open func queryInterface(_ iid: WindowsFoundation.IID) -> IUnknownRef? {
+        return super.queryInterface(iid)
+    }
+    private static nonisolated(unsafe) var _ISwipeItemFactory : __ABI_Microsoft_UI_Xaml_Controls.ISwipeItemFactory =  try! RoGetActivationFactory("Microsoft.UI.Xaml.Controls.SwipeItem")
+
+    nonisolated override public init() {
+        super.init(composing: __IMPL_Microsoft_UI_Xaml_Controls.SwipeItemBridge.Composable.self) { baseInterface, innerInterface in 
+            try! Self._ISwipeItemFactory.CreateInstance(baseInterface, &innerInterface)
+        }
+    }
+
+    private static nonisolated let _ISwipeItemStatics: __ABI_Microsoft_UI_Xaml_Controls.ISwipeItemStatics = try! RoGetActivationFactory("Microsoft.UI.Xaml.Controls.SwipeItem")
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.swipeitem.backgroundproperty)
+    public class var backgroundProperty : WinUI.DependencyProperty! {
+        get { try! _ISwipeItemStatics.get_BackgroundProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.swipeitem.behavioroninvokedproperty)
+    public class var behaviorOnInvokedProperty : WinUI.DependencyProperty! {
+        get { try! _ISwipeItemStatics.get_BehaviorOnInvokedProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.swipeitem.commandparameterproperty)
+    public class var commandParameterProperty : WinUI.DependencyProperty! {
+        get { try! _ISwipeItemStatics.get_CommandParameterProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.swipeitem.commandproperty)
+    public class var commandProperty : WinUI.DependencyProperty! {
+        get { try! _ISwipeItemStatics.get_CommandProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.swipeitem.foregroundproperty)
+    public class var foregroundProperty : WinUI.DependencyProperty! {
+        get { try! _ISwipeItemStatics.get_ForegroundProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.swipeitem.iconsourceproperty)
+    public class var iconSourceProperty : WinUI.DependencyProperty! {
+        get { try! _ISwipeItemStatics.get_IconSourceProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.swipeitem.textproperty)
+    public class var textProperty : WinUI.DependencyProperty! {
+        get { try! _ISwipeItemStatics.get_TextProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.swipeitem.background)
+    public var background : WinUI.Brush! {
+        get { try! _default.get_Background() }
+        set { try! _default.put_Background(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.swipeitem.behavioroninvoked)
+    public var behaviorOnInvoked : SwipeBehaviorOnInvoked {
+        get { try! _default.get_BehaviorOnInvoked() }
+        set { try! _default.put_BehaviorOnInvoked(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.swipeitem.command)
+    public var command : WinUI.AnyICommand! {
+        get { try! _default.get_Command() }
+        set { try! _default.put_Command(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.swipeitem.commandparameter)
+    public var commandParameter : Any! {
+        get { try! _default.get_CommandParameter() }
+        set { try! _default.put_CommandParameter(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.swipeitem.foreground)
+    public var foreground : WinUI.Brush! {
+        get { try! _default.get_Foreground() }
+        set { try! _default.put_Foreground(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.swipeitem.iconsource)
+    public var iconSource : IconSource! {
+        get { try! _default.get_IconSource() }
+        set { try! _default.put_IconSource(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.swipeitem.text)
+    public var text : String {
+        get { try! _default.get_Text() }
+        set { try! _default.put_Text(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.swipeitem.invoked)
+    public lazy var invoked : Event<TypedEventHandler<SwipeItem?, SwipeItemInvokedEventArgs?>> = {
+      .init(
+        add: { [weak self] handler in
+          try! MainActor.assumeIsolated {
+            guard let this = self?._default else { return .init() }
+            return try this.add_Invoked(handler)
+          }
+        },
+        remove: { [weak self] token in
+          try? MainActor.assumeIsolated {
+            try self?._default.remove_Invoked(token)
+          }
+        }
+      )
+    }()
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - SwipeItem Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Controls {
+    public enum SwipeItemBridge: ComposableBridge {
+        public typealias SwiftProjection = SwipeItem
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CISwipeItem
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CControls_CISwipeItem>?) -> SwipeItem? {
+            guard let abi = abi else { return nil }
+            return UnsealedWinRTClassWrapper<Composable>.unwrapFrom(base: abi)
+        }
+        public enum ISwipeItem : ComposableImpl {
+            public typealias CABI = C_IInspectable
+            public typealias SwiftABI = WindowsFoundation.IInspectable
+            public typealias Class = SwipeItem
+            public typealias SwiftProjection = WinRTClassWeakReference<Class>
+            public enum Default : AbiInterface {
+                public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CISwipeItem
+                public typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.ISwipeItem
+            }
+        }
+        @_spi(WinRTInternal)
+        public typealias Composable = ISwipeItem
+    }
+
+}
+@_spi(WinRTInternal)
+public class SwipeItemMaker: MakeFromAbi {
+    public typealias SwiftType = SwipeItem
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return SwipeItem(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Controls {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CISwipeItem: WindowsFoundation.IID = .init(
+        Data1: 0x5E8D4950, Data2: 0xB826, Data3: 0x510A, Data4: ( 0xB3,0x09,0x77,0xAF,0xCD,0xC6,0x5B,0x1F ) // 5E8D4950-B826-510A-B309-77AFCDC65B1F
+    ) 
+
+    public class ISwipeItem: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CISwipeItem }
+
+        public func get_Text() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CISwipeItem.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Text(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func put_Text(_ value: String) throws {
+            let _value = try! HString(value)
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CISwipeItem.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_Text(pThis, _value.get()))
+            }
+        }
+
+        public func get_IconSource() throws -> WinUI.IconSource? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CISwipeItem.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_IconSource(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml_Controls.IconSourceBridge.from(abi: value)
+        }
+
+        public func put_IconSource(_ value: WinUI.IconSource?) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CISwipeItem.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_IconSource(pThis, RawPointer(value)))
+            }
+        }
+
+        public func get_Background() throws -> WinUI.Brush? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CISwipeItem.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_Background(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml_Media.BrushBridge.from(abi: value)
+        }
+
+        public func put_Background(_ value: WinUI.Brush?) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CISwipeItem.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_Background(pThis, RawPointer(value)))
+            }
+        }
+
+        public func get_Foreground() throws -> WinUI.Brush? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CISwipeItem.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_Foreground(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml_Media.BrushBridge.from(abi: value)
+        }
+
+        public func put_Foreground(_ value: WinUI.Brush?) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CISwipeItem.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_Foreground(pThis, RawPointer(value)))
+            }
+        }
+
+        public func get_Command() throws -> WinUI.AnyICommand? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CISwipeItem.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_Command(pThis, &valueAbi))
+                }
+            }
+            return __ABI_Microsoft_UI_Xaml_Input.ICommandWrapper.unwrapFrom(abi: value)
+        }
+
+        public func put_Command(_ value: WinUI.AnyICommand?) throws {
+            let valueWrapper = __ABI_Microsoft_UI_Xaml_Input.ICommandWrapper(value)
+            let _value = try! valueWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CISwipeItem.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_Command(pThis, _value))
+            }
+        }
+
+        public func get_CommandParameter() throws -> Any? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CISwipeItem.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_CommandParameter(pThis, &valueAbi))
+                }
+            }
+            return __ABI_.AnyWrapper.unwrapFrom(abi: value)
+        }
+
+        public func put_CommandParameter(_ value: Any?) throws {
+            let valueWrapper = __ABI_.AnyWrapper(value)
+            let _value = try! valueWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CISwipeItem.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_CommandParameter(pThis, _value))
+            }
+        }
+
+        public func get_BehaviorOnInvoked() throws -> WinUI.SwipeBehaviorOnInvoked {
+            var value: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CSwipeBehaviorOnInvoked = .init(0)
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CISwipeItem.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_BehaviorOnInvoked(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_BehaviorOnInvoked(_ value: WinUI.SwipeBehaviorOnInvoked) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CISwipeItem.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_BehaviorOnInvoked(pThis, value))
+            }
+        }
+
+        public func add_Invoked(_ handler: TypedEventHandler<WinUI.SwipeItem?, WinUI.SwipeItemInvokedEventArgs?>?) throws -> EventRegistrationToken {
+            var token: EventRegistrationToken = .init()
+            let handlerWrapper = WinUI.__x_ABI_C__FITypedEventHandler_2___x_ABI_CMicrosoft__CUI__CXaml__CControls__CSwipeItem___x_ABI_CMicrosoft__CUI__CXaml__CControls__CSwipeItemInvokedEventArgsWrapper(handler)
+            let _handler = try! handlerWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CISwipeItem.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.add_Invoked(pThis, _handler, &token))
+            }
+            return token
+        }
+
+        public func remove_Invoked(_ token: EventRegistrationToken) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CISwipeItem.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.remove_Invoked(pThis, token))
+            }
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CISwipeItemFactory: WindowsFoundation.IID = .init(
+        Data1: 0x011513E1, Data2: 0x1ADC, Data3: 0x5A69, Data4: ( 0xA7,0x4F,0x62,0x3F,0xCC,0x18,0xA5,0x1C ) // 011513E1-1ADC-5A69-A74F-623FCC18A51C
+    ) 
+
+    public class ISwipeItemFactory: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CISwipeItemFactory }
+
+        public func CreateInstance(_ baseInterface: UnsealedWinRTClassWrapper<__IMPL_Microsoft_UI_Xaml_Controls.SwipeItemBridge.Composable>?, _ innerInterface: inout WindowsFoundation.IInspectable?) throws -> ISwipeItem {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                let _baseInterface = baseInterface?.toIInspectableABI { $0 }
+                let (_innerInterface) = try ComPtrs.initialize { _innerInterfaceAbi in
+                    _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CISwipeItemFactory.self) { pThis in
+                        try CHECKED(pThis.pointee.lpVtbl.pointee.CreateInstance(pThis, _baseInterface, &_innerInterfaceAbi, &valueAbi))
+                    }
+                }
+                innerInterface = WindowsFoundation.IInspectable(_innerInterface!)
+            }
+            return ISwipeItem(value!)
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CISwipeItemStatics: WindowsFoundation.IID = .init(
+        Data1: 0x7898CF24, Data2: 0x7A54, Data3: 0x586A, Data4: ( 0x82,0xD5,0xBB,0xD5,0x4E,0x59,0x65,0x10 ) // 7898CF24-7A54-586A-82D5-BBD54E596510
+    ) 
+
+    public class ISwipeItemStatics: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CISwipeItemStatics }
+
+        public func get_IconSourceProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CISwipeItemStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_IconSourceProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_TextProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CISwipeItemStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_TextProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_BackgroundProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CISwipeItemStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_BackgroundProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_ForegroundProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CISwipeItemStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_ForegroundProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_CommandProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CISwipeItemStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_CommandProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_CommandParameterProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CISwipeItemStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_CommandParameterProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_BehaviorOnInvokedProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CISwipeItemStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_BehaviorOnInvokedProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+    }
+
+}
+// MARK: - SwipeItemInvokedEventArgs
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.swipeiteminvokedeventargs)
+@MainActor
+public final class SwipeItemInvokedEventArgs : WinRTClass, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.ISwipeItemInvokedEventArgs
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CISwipeItemInvokedEventArgs
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.swipeiteminvokedeventargs.swipecontrol)
+    public var swipeControl : SwipeControl! {
+        get { try! _default.get_SwipeControl() }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - SwipeItemInvokedEventArgs Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Controls {
+    public enum SwipeItemInvokedEventArgsBridge: AbiBridge {
+        public typealias SwiftProjection = SwipeItemInvokedEventArgs
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CISwipeItemInvokedEventArgs
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CControls_CISwipeItemInvokedEventArgs>?) -> SwipeItemInvokedEventArgs? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class SwipeItemInvokedEventArgsMaker: MakeFromAbi {
+    public typealias SwiftType = SwipeItemInvokedEventArgs
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return SwipeItemInvokedEventArgs(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Controls {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CISwipeItemInvokedEventArgs: WindowsFoundation.IID = .init(
+        Data1: 0x7BF51C95, Data2: 0x53A2, Data3: 0x5A0D, Data4: ( 0xBB,0x32,0x2B,0x4B,0x1F,0x7D,0x2F,0x20 ) // 7BF51C95-53A2-5A0D-BB32-2B4B1F7D2F20
+    ) 
+
+    public class ISwipeItemInvokedEventArgs: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CISwipeItemInvokedEventArgs }
+
+        public func get_SwipeControl() throws -> WinUI.SwipeControl? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CISwipeItemInvokedEventArgs.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_SwipeControl(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml_Controls.SwipeControlBridge.from(abi: value)
+        }
+
+    }
+
+}
+// MARK: - SwipeItems
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.swipeitems)
+@MainActor
+open class SwipeItems : WinUI.DependencyObject, @unchecked Sendable, IVector, IIterable {
+    public typealias T = SwipeItem?
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.ISwipeItems
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CISwipeItems
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override open func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi: fromAbi)
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init<Composable: ComposableImpl>(
+        composing: Composable.Type,
+        _ createCallback: (UnsealedWinRTClassWrapper<Composable>?, inout WindowsFoundation.IInspectable?) -> Composable.Default.SwiftABI)
+    {
+        super.init(composing: composing, createCallback)
+    }
+    nonisolated override open func queryInterface(_ iid: WindowsFoundation.IID) -> IUnknownRef? {
+        return super.queryInterface(iid)
+    }
+    private static nonisolated(unsafe) var _ISwipeItemsFactory : __ABI_Microsoft_UI_Xaml_Controls.ISwipeItemsFactory =  try! RoGetActivationFactory("Microsoft.UI.Xaml.Controls.SwipeItems")
+
+    nonisolated override public init() {
+        super.init(composing: __IMPL_Microsoft_UI_Xaml_Controls.SwipeItemsBridge.Composable.self) { baseInterface, innerInterface in 
+            try! Self._ISwipeItemsFactory.CreateInstance(baseInterface, &innerInterface)
+        }
+    }
+
+    private static nonisolated let _ISwipeItemsStatics: __ABI_Microsoft_UI_Xaml_Controls.ISwipeItemsStatics = try! RoGetActivationFactory("Microsoft.UI.Xaml.Controls.SwipeItems")
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.swipeitems.modeproperty)
+    public class var modeProperty : WinUI.DependencyProperty! {
+        get { try! _ISwipeItemsStatics.get_ModeProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.swipeitems.mode)
+    public var mode : SwipeMode {
+        get { try! _default.get_Mode() }
+        set { try! _default.put_Mode(newValue) }
+    }
+
+    // MARK: Collection
+    public typealias Element = T
+    public nonisolated var startIndex: Int { 0 }
+    public nonisolated var endIndex: Int { Int(size) }
+    public nonisolated func index(after i: Int) -> Int {
+        i+1
+    }
+
+    public nonisolated func index(of: Element) -> Int? {
+        var index: UInt32 = 0
+        let result = indexOf(of, &index)
+        guard result else { return nil }
+        return Int(index)
+    }
+    public nonisolated var count: Int { Int(size) }
+
+
+    public nonisolated subscript(position: Int) -> Element {
+        get {
+            getAt(UInt32(position))
+        }
+        set(newValue) {
+            setAt(UInt32(position), newValue)
+        }
+    }
+
+    public nonisolated func removeLast() {
+        removeAtEnd()
+    }
+
+    // MARK: WinRT
+    private nonisolated(unsafe) lazy var _IVector: IVectorSwipeItem! = getInterfaceForCaching()
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.swipeitems.getat)
+    public nonisolated func getAt(_ index: UInt32) -> SwipeItem? {
+        try! _IVector.GetAt(index)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.swipeitems.getview)
+    public nonisolated func getView() -> WindowsFoundation.AnyIVectorView<SwipeItem?>? {
+        try! _IVector.GetView()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.swipeitems.indexof)
+    public nonisolated func indexOf(_ value: SwipeItem?, _ index: inout UInt32) -> Bool {
+        try! _IVector.IndexOf(value, &index)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.swipeitems.setat)
+    public nonisolated func setAt(_ index: UInt32, _ value: SwipeItem?) {
+        try! _IVector.SetAt(index, value)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.swipeitems.insertat)
+    public nonisolated func insertAt(_ index: UInt32, _ value: SwipeItem?) {
+        try! _IVector.InsertAt(index, value)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.swipeitems.removeat)
+    public nonisolated func removeAt(_ index: UInt32) {
+        try! _IVector.RemoveAt(index)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.swipeitems.append)
+    public nonisolated func append(_ value: SwipeItem?) {
+        try! _IVector.Append(value)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.swipeitems.removeatend)
+    public nonisolated func removeAtEnd() {
+        try! _IVector.RemoveAtEnd()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.swipeitems.clear)
+    public nonisolated func clear() {
+        try! _IVector.Clear()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.swipeitems.getmany)
+    public nonisolated func getMany(_ startIndex: UInt32, _ items: inout [SwipeItem?]) -> UInt32 {
+        try! _IVector.GetMany(startIndex, &items)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.swipeitems.replaceall)
+    public nonisolated func replaceAll(_ items: [SwipeItem?]) {
+        try! _IVector.ReplaceAll(items)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.swipeitems.size)
+    public nonisolated var size : UInt32 {
+        get { try! _IVector.get_Size() }
+    }
+
+    private nonisolated(unsafe) lazy var _IIterable: IIterableSwipeItem! = getInterfaceForCaching()
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.swipeitems.first)
+    public nonisolated func first() -> WindowsFoundation.AnyIIterator<SwipeItem?>? {
+        try! _IIterable.First()
+    }
+
+    deinit {
+        _default = nil
+        _IVector = nil
+        _IIterable = nil
+    }
+}
+
+// MARK: - SwipeItems Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Controls {
+    public enum SwipeItemsBridge: ComposableBridge {
+        public typealias SwiftProjection = SwipeItems
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CISwipeItems
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CControls_CISwipeItems>?) -> SwipeItems? {
+            guard let abi = abi else { return nil }
+            return UnsealedWinRTClassWrapper<Composable>.unwrapFrom(base: abi)
+        }
+        public enum ISwipeItems : ComposableImpl {
+            public typealias CABI = C_IInspectable
+            public typealias SwiftABI = WindowsFoundation.IInspectable
+            public typealias Class = SwipeItems
+            public typealias SwiftProjection = WinRTClassWeakReference<Class>
+            public enum Default : AbiInterface {
+                public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CISwipeItems
+                public typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.ISwipeItems
+            }
+        }
+        @_spi(WinRTInternal)
+        public typealias Composable = ISwipeItems
+    }
+
+}
+@_spi(WinRTInternal)
+public class SwipeItemsMaker: MakeFromAbi {
+    public typealias SwiftType = SwipeItems
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return SwipeItems(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Controls {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CISwipeItems: WindowsFoundation.IID = .init(
+        Data1: 0x40D3022B, Data2: 0xC82B, Data3: 0x5565, Data4: ( 0xA4,0xE4,0xAD,0x9D,0x7A,0x66,0xB1,0xA9 ) // 40D3022B-C82B-5565-A4E4-AD9D7A66B1A9
+    ) 
+
+    public class ISwipeItems: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CISwipeItems }
+
+        public func get_Mode() throws -> WinUI.SwipeMode {
+            var value: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CSwipeMode = .init(0)
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CISwipeItems.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Mode(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_Mode(_ value: WinUI.SwipeMode) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CISwipeItems.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_Mode(pThis, value))
+            }
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CISwipeItemsFactory: WindowsFoundation.IID = .init(
+        Data1: 0x9A5D7D77, Data2: 0x39BD, Data3: 0x5B81, Data4: ( 0xAB,0x4E,0xF4,0x4A,0xCA,0x6E,0xDE,0x3F ) // 9A5D7D77-39BD-5B81-AB4E-F44ACA6EDE3F
+    ) 
+
+    public class ISwipeItemsFactory: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CISwipeItemsFactory }
+
+        public func CreateInstance(_ baseInterface: UnsealedWinRTClassWrapper<__IMPL_Microsoft_UI_Xaml_Controls.SwipeItemsBridge.Composable>?, _ innerInterface: inout WindowsFoundation.IInspectable?) throws -> ISwipeItems {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                let _baseInterface = baseInterface?.toIInspectableABI { $0 }
+                let (_innerInterface) = try ComPtrs.initialize { _innerInterfaceAbi in
+                    _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CISwipeItemsFactory.self) { pThis in
+                        try CHECKED(pThis.pointee.lpVtbl.pointee.CreateInstance(pThis, _baseInterface, &_innerInterfaceAbi, &valueAbi))
+                    }
+                }
+                innerInterface = WindowsFoundation.IInspectable(_innerInterface!)
+            }
+            return ISwipeItems(value!)
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CISwipeItemsStatics: WindowsFoundation.IID = .init(
+        Data1: 0xDB32C3B0, Data2: 0xA93F, Data3: 0x5797, Data4: ( 0xA1,0x8D,0xD9,0x46,0xB0,0x61,0x59,0x06 ) // DB32C3B0-A93F-5797-A18D-D946B0615906
+    ) 
+
+    public class ISwipeItemsStatics: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CISwipeItemsStatics }
+
+        public func get_ModeProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CISwipeItemsStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_ModeProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+    }
+
+}
 // MARK: - SymbolIcon
 
 /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.symbolicon)
@@ -64382,6 +66142,161 @@ extension __ABI_Microsoft_UI_Xaml_Controls {
         public func get_SymbolProperty() throws -> WinUI.DependencyProperty? {
             let (value) = try ComPtrs.initialize { valueAbi in
                 _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CISymbolIconStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_SymbolProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+    }
+
+}
+// MARK: - SymbolIconSource
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.symboliconsource)
+@MainActor
+open class SymbolIconSource : WinUI.IconSource, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.ISymbolIconSource
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CISymbolIconSource
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override open func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi: fromAbi)
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init<Composable: ComposableImpl>(
+        composing: Composable.Type,
+        _ createCallback: (UnsealedWinRTClassWrapper<Composable>?, inout WindowsFoundation.IInspectable?) -> Composable.Default.SwiftABI)
+    {
+        super.init(composing: composing, createCallback)
+    }
+    nonisolated override open func queryInterface(_ iid: WindowsFoundation.IID) -> IUnknownRef? {
+        return super.queryInterface(iid)
+    }
+    private static nonisolated(unsafe) var _ISymbolIconSourceFactory : __ABI_Microsoft_UI_Xaml_Controls.ISymbolIconSourceFactory =  try! RoGetActivationFactory("Microsoft.UI.Xaml.Controls.SymbolIconSource")
+
+    nonisolated public init() {
+        super.init(composing: __IMPL_Microsoft_UI_Xaml_Controls.SymbolIconSourceBridge.Composable.self) { baseInterface, innerInterface in 
+            try! Self._ISymbolIconSourceFactory.CreateInstance(baseInterface, &innerInterface)
+        }
+    }
+
+    private static nonisolated let _ISymbolIconSourceStatics: __ABI_Microsoft_UI_Xaml_Controls.ISymbolIconSourceStatics = try! RoGetActivationFactory("Microsoft.UI.Xaml.Controls.SymbolIconSource")
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.symboliconsource.symbolproperty)
+    public class var symbolProperty : WinUI.DependencyProperty! {
+        get { try! _ISymbolIconSourceStatics.get_SymbolProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.symboliconsource.symbol)
+    public var symbol : Symbol {
+        get { try! _default.get_Symbol() }
+        set { try! _default.put_Symbol(newValue) }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - SymbolIconSource Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Controls {
+    public enum SymbolIconSourceBridge: ComposableBridge {
+        public typealias SwiftProjection = SymbolIconSource
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CISymbolIconSource
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CControls_CISymbolIconSource>?) -> SymbolIconSource? {
+            guard let abi = abi else { return nil }
+            return UnsealedWinRTClassWrapper<Composable>.unwrapFrom(base: abi)
+        }
+        public enum IIconSourceOverrides : ComposableImpl {
+            public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIIconSourceOverrides
+            public typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IIconSourceOverrides
+            public typealias Class = SymbolIconSource
+            public typealias SwiftProjection = WinRTClassWeakReference<Class>
+            public enum Default : AbiInterface {
+                public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CISymbolIconSource
+                public typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.ISymbolIconSource
+            }
+        }
+        @_spi(WinRTInternal)
+        public typealias Composable = IIconSourceOverrides
+    }
+
+}
+@_spi(WinRTInternal)
+public class SymbolIconSourceMaker: MakeFromAbi {
+    public typealias SwiftType = SymbolIconSource
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return SymbolIconSource(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Controls {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CISymbolIconSource: WindowsFoundation.IID = .init(
+        Data1: 0x45120D6B, Data2: 0xE868, Data3: 0x59F2, Data4: ( 0xA3,0x0A,0xB1,0x91,0x5C,0xE3,0x74,0xBD ) // 45120D6B-E868-59F2-A30A-B1915CE374BD
+    ) 
+
+    public class ISymbolIconSource: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CISymbolIconSource }
+
+        public func get_Symbol() throws -> WinUI.Symbol {
+            var value: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CSymbol = .init(0)
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CISymbolIconSource.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Symbol(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_Symbol(_ value: WinUI.Symbol) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CISymbolIconSource.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_Symbol(pThis, value))
+            }
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CISymbolIconSourceFactory: WindowsFoundation.IID = .init(
+        Data1: 0xAFBF55FA, Data2: 0xFF79, Data3: 0x552A, Data4: ( 0xA3,0xA1,0x48,0xE2,0xEF,0x17,0x15,0x2A ) // AFBF55FA-FF79-552A-A3A1-48E2EF17152A
+    ) 
+
+    public class ISymbolIconSourceFactory: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CISymbolIconSourceFactory }
+
+        public func CreateInstance(_ baseInterface: UnsealedWinRTClassWrapper<__IMPL_Microsoft_UI_Xaml_Controls.SymbolIconSourceBridge.Composable>?, _ innerInterface: inout WindowsFoundation.IInspectable?) throws -> ISymbolIconSource {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                let _baseInterface = baseInterface?.toIInspectableABI { $0 }
+                let (_innerInterface) = try ComPtrs.initialize { _innerInterfaceAbi in
+                    _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CISymbolIconSourceFactory.self) { pThis in
+                        try CHECKED(pThis.pointee.lpVtbl.pointee.CreateInstance(pThis, _baseInterface, &_innerInterfaceAbi, &valueAbi))
+                    }
+                }
+                innerInterface = WindowsFoundation.IInspectable(_innerInterface!)
+            }
+            return ISymbolIconSource(value!)
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CISymbolIconSourceStatics: WindowsFoundation.IID = .init(
+        Data1: 0xFDB6B1C7, Data2: 0x33D9, Data3: 0x56D0, Data4: ( 0x98,0xE5,0x87,0x76,0xAA,0x1B,0xB7,0x9A ) // FDB6B1C7-33D9-56D0-98E5-8776AA1BB79A
+    ) 
+
+    public class ISymbolIconSourceStatics: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CISymbolIconSourceStatics }
+
+        public func get_SymbolProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CISymbolIconSourceStatics.self) { pThis in
                     try CHECKED(pThis.pointee.lpVtbl.pointee.get_SymbolProperty(pThis, &valueAbi))
                 }
             }
