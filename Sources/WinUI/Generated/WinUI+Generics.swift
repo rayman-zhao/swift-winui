@@ -47724,6 +47724,59 @@ internal class __x_ABI_C__FITypedEventHandler_2___x_ABI_CMicrosoft__CUI__CXaml__
         return handler
     }
 }
+private var IID___x_ABI_C__FITypedEventHandler_2___x_ABI_CMicrosoft__CUI__CXaml__CControls__CPrimitives__CColorSpectrum___x_ABI_CMicrosoft__CUI__CXaml__CControls__CColorChangedEventArgs: WindowsFoundation.IID {
+    .init(Data1: 0x0d0cd229, Data2: 0xeaa3, Data3: 0x57d4, Data4: ( 0x8c,0xef,0xa2,0x02,0x6b,0x77,0x97,0x91 ))// 0d0cd229-eaa3-57d4-8cef-a2026b779791
+}
+
+internal extension WinRTDelegateBridge where CABI == __x_ABI_C__FITypedEventHandler_2___x_ABI_CMicrosoft__CUI__CXaml__CControls__CPrimitives__CColorSpectrum___x_ABI_CMicrosoft__CUI__CXaml__CControls__CColorChangedEventArgs {
+    static func makeAbi() -> CABI {
+        let vtblPtr = withUnsafeMutablePointer(to: &WinUI.__x_ABI_C__FITypedEventHandler_2___x_ABI_CMicrosoft__CUI__CXaml__CControls__CPrimitives__CColorSpectrum___x_ABI_CMicrosoft__CUI__CXaml__CControls__CColorChangedEventArgsVTable) { $0 }
+        return .init(lpVtbl:vtblPtr)
+    }
+}
+
+internal nonisolated(unsafe) var __x_ABI_C__FITypedEventHandler_2___x_ABI_CMicrosoft__CUI__CXaml__CControls__CPrimitives__CColorSpectrum___x_ABI_CMicrosoft__CUI__CXaml__CControls__CColorChangedEventArgsVTable: __x_ABI_C__FITypedEventHandler_2___x_ABI_CMicrosoft__CUI__CXaml__CControls__CPrimitives__CColorSpectrum___x_ABI_CMicrosoft__CUI__CXaml__CControls__CColorChangedEventArgsVtbl = .init(
+    QueryInterface: { __x_ABI_C__FITypedEventHandler_2___x_ABI_CMicrosoft__CUI__CXaml__CControls__CPrimitives__CColorSpectrum___x_ABI_CMicrosoft__CUI__CXaml__CControls__CColorChangedEventArgsWrapper.queryInterface($0, $1, $2) },
+    AddRef: { __x_ABI_C__FITypedEventHandler_2___x_ABI_CMicrosoft__CUI__CXaml__CControls__CPrimitives__CColorSpectrum___x_ABI_CMicrosoft__CUI__CXaml__CControls__CColorChangedEventArgsWrapper.addRef($0) },
+    Release: { __x_ABI_C__FITypedEventHandler_2___x_ABI_CMicrosoft__CUI__CXaml__CControls__CPrimitives__CColorSpectrum___x_ABI_CMicrosoft__CUI__CXaml__CControls__CColorChangedEventArgsWrapper.release($0) },
+    Invoke: {
+        do {
+            guard let __unwrapped__instance = __x_ABI_C__FITypedEventHandler_2___x_ABI_CMicrosoft__CUI__CXaml__CControls__CPrimitives__CColorSpectrum___x_ABI_CMicrosoft__CUI__CXaml__CControls__CColorChangedEventArgsWrapper.tryUnwrapFrom(raw: $0) else { return E_INVALIDARG }
+            let sender: WinUI.ColorSpectrum? = __IMPL_Microsoft_UI_Xaml_Controls_Primitives.ColorSpectrumBridge.from(abi: ComPtr($1))
+            let args: WinUI.ColorChangedEventArgs? = __IMPL_Microsoft_UI_Xaml_Controls.ColorChangedEventArgsBridge.from(abi: ComPtr($2))
+            try MainActor.assumeIsolated {
+                try __unwrapped__instance(sender, args)
+            }
+            return S_OK
+        } catch { return failWith(error: error) }
+    }
+)
+typealias __x_ABI_C__FITypedEventHandler_2___x_ABI_CMicrosoft__CUI__CXaml__CControls__CPrimitives__CColorSpectrum___x_ABI_CMicrosoft__CUI__CXaml__CControls__CColorChangedEventArgsWrapper = InterfaceWrapperBase<WinUI.__x_ABI_C__FITypedEventHandler_2___x_ABI_CMicrosoft__CUI__CXaml__CControls__CPrimitives__CColorSpectrum___x_ABI_CMicrosoft__CUI__CXaml__CControls__CColorChangedEventArgsBridge>
+public class TypedEventHandlerColorSpectrum_ColorChangedEventArgs: WindowsFoundation.IUnknown, @unchecked Sendable {
+    override public class var IID: WindowsFoundation.IID { IID___x_ABI_C__FITypedEventHandler_2___x_ABI_CMicrosoft__CUI__CXaml__CControls__CPrimitives__CColorSpectrum___x_ABI_CMicrosoft__CUI__CXaml__CControls__CColorChangedEventArgs }
+
+    open func Invoke(_ sender: WinUI.ColorSpectrum?, _ args: WinUI.ColorChangedEventArgs?) throws {
+        _ = try perform(as: __x_ABI_C__FITypedEventHandler_2___x_ABI_CMicrosoft__CUI__CXaml__CControls__CPrimitives__CColorSpectrum___x_ABI_CMicrosoft__CUI__CXaml__CControls__CColorChangedEventArgs.self) { pThis in
+            try CHECKED(pThis.pointee.lpVtbl.pointee.Invoke(pThis, RawPointer(sender), RawPointer(args)))
+        }
+    }
+
+}
+
+internal class __x_ABI_C__FITypedEventHandler_2___x_ABI_CMicrosoft__CUI__CXaml__CControls__CPrimitives__CColorSpectrum___x_ABI_CMicrosoft__CUI__CXaml__CControls__CColorChangedEventArgsBridge : WinRTDelegateBridge {
+    internal typealias Handler = TypedEventHandler<ColorSpectrum?, ColorChangedEventArgs?>
+    internal typealias CABI = __x_ABI_C__FITypedEventHandler_2___x_ABI_CMicrosoft__CUI__CXaml__CControls__CPrimitives__CColorSpectrum___x_ABI_CMicrosoft__CUI__CXaml__CControls__CColorChangedEventArgs
+    internal typealias SwiftABI = WinUI.TypedEventHandlerColorSpectrum_ColorChangedEventArgs
+
+    internal static func from(abi: consuming ComPtr<CABI>?) -> Handler? {
+        guard let abi = abi else { return nil }
+        let _default = SwiftABI(abi)
+        let handler: Handler = { (sender, args) in
+            try _default.Invoke(sender, args)
+        }
+        return handler
+    }
+}
 private var IID___x_ABI_C__FITypedEventHandler_2___x_ABI_CMicrosoft__CUI__CXaml__CControls__CPrimitives__CFlyoutBase___x_ABI_CMicrosoft__CUI__CXaml__CControls__CPrimitives__CFlyoutBaseClosingEventArgs: WindowsFoundation.IID {
     .init(Data1: 0x4451ca06, Data2: 0x3e60, Data3: 0x5c62, Data4: ( 0x87,0x49,0x26,0x60,0x90,0x7f,0xb8,0x6c ))// 4451ca06-3e60-5c62-8749-2660907fb86c
 }

@@ -166,6 +166,27 @@ extension WinUI.ClickMode {
 }
 extension WinUI.ClickMode: @retroactive Hashable, @retroactive Codable, @retroactive @unchecked Sendable {}
 
+// MARK: - ColorPickerHsvChannel
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.colorpickerhsvchannel)
+public typealias ColorPickerHsvChannel = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CColorPickerHsvChannel
+
+extension WinUI.ColorPickerHsvChannel {
+    public static var hue : WinUI.ColorPickerHsvChannel {
+        __x_ABI_CMicrosoft_CUI_CXaml_CControls_CColorPickerHsvChannel_Hue
+    }
+    public static var saturation : WinUI.ColorPickerHsvChannel {
+        __x_ABI_CMicrosoft_CUI_CXaml_CControls_CColorPickerHsvChannel_Saturation
+    }
+    public static var value : WinUI.ColorPickerHsvChannel {
+        __x_ABI_CMicrosoft_CUI_CXaml_CControls_CColorPickerHsvChannel_Value
+    }
+    public static var alpha : WinUI.ColorPickerHsvChannel {
+        __x_ABI_CMicrosoft_CUI_CXaml_CControls_CColorPickerHsvChannel_Alpha
+    }
+}
+extension WinUI.ColorPickerHsvChannel: @retroactive Hashable, @retroactive Codable, @retroactive @unchecked Sendable {}
+
 // MARK: - ColorSpectrumComponents
 
 /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.colorspectrumcomponents)
@@ -43334,6 +43355,466 @@ extension __ABI_Microsoft_UI_Xaml_Controls {
     }
 
 }
+// MARK: - NonVirtualizingLayout
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.nonvirtualizinglayout)
+@MainActor
+open class NonVirtualizingLayout : WinUI.Layout, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.INonVirtualizingLayout
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CINonVirtualizingLayout
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override open func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi: fromAbi)
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init<Composable: ComposableImpl>(
+        composing: Composable.Type,
+        _ createCallback: (UnsealedWinRTClassWrapper<Composable>?, inout WindowsFoundation.IInspectable?) -> Composable.Default.SwiftABI)
+    {
+        super.init(composing: composing, createCallback)
+    }
+    nonisolated override open func queryInterface(_ iid: WindowsFoundation.IID) -> IUnknownRef? {
+        switch iid {
+            case __ABI_Microsoft_UI_Xaml_Controls.INonVirtualizingLayoutOverridesWrapper.IID:
+                let wrapper = __ABI_Microsoft_UI_Xaml_Controls.INonVirtualizingLayoutOverridesWrapper(self)
+                return wrapper!.queryInterface(iid)
+            default: return super.queryInterface(iid)
+        }
+    }
+    private static nonisolated(unsafe) var _INonVirtualizingLayoutFactory : __ABI_Microsoft_UI_Xaml_Controls.INonVirtualizingLayoutFactory =  try! RoGetActivationFactory("Microsoft.UI.Xaml.Controls.NonVirtualizingLayout")
+
+    nonisolated public init() {
+        super.init(composing: __IMPL_Microsoft_UI_Xaml_Controls.NonVirtualizingLayoutBridge.Composable.self) { baseInterface, innerInterface in 
+            try! Self._INonVirtualizingLayoutFactory.CreateInstance(baseInterface, &innerInterface)
+        }
+    }
+
+    private nonisolated(unsafe) lazy var _INonVirtualizingLayoutOverrides: __ABI_Microsoft_UI_Xaml_Controls.INonVirtualizingLayoutOverrides! = getInterfaceForCaching()
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.nonvirtualizinglayout.initializeforcontextcore)
+    open func initializeForContextCore(_ context: NonVirtualizingLayoutContext!) throws {
+        try _INonVirtualizingLayoutOverrides.InitializeForContextCore(context)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.nonvirtualizinglayout.uninitializeforcontextcore)
+    open func uninitializeForContextCore(_ context: NonVirtualizingLayoutContext!) throws {
+        try _INonVirtualizingLayoutOverrides.UninitializeForContextCore(context)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.nonvirtualizinglayout.measureoverride)
+    open func measureOverride(_ context: NonVirtualizingLayoutContext!, _ availableSize: WindowsFoundation.Size) throws -> WindowsFoundation.Size {
+        try _INonVirtualizingLayoutOverrides.MeasureOverride(context, availableSize)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.nonvirtualizinglayout.arrangeoverride)
+    open func arrangeOverride(_ context: NonVirtualizingLayoutContext!, _ finalSize: WindowsFoundation.Size) throws -> WindowsFoundation.Size {
+        try _INonVirtualizingLayoutOverrides.ArrangeOverride(context, finalSize)
+    }
+
+    deinit {
+        _default = nil
+        _INonVirtualizingLayoutOverrides = nil
+    }
+}
+
+// MARK: - NonVirtualizingLayout Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Controls {
+    public enum NonVirtualizingLayoutBridge: ComposableBridge {
+        public typealias SwiftProjection = NonVirtualizingLayout
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CINonVirtualizingLayout
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CControls_CINonVirtualizingLayout>?) -> NonVirtualizingLayout? {
+            guard let abi = abi else { return nil }
+            return UnsealedWinRTClassWrapper<Composable>.unwrapFrom(base: abi)
+        }
+        public enum INonVirtualizingLayoutOverrides : ComposableImpl {
+            public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CINonVirtualizingLayoutOverrides
+            public typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.INonVirtualizingLayoutOverrides
+            public typealias Class = NonVirtualizingLayout
+            public typealias SwiftProjection = WinRTClassWeakReference<Class>
+            public enum Default : AbiInterface {
+                public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CINonVirtualizingLayout
+                public typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.INonVirtualizingLayout
+            }
+        }
+        @_spi(WinRTInternal)
+        public typealias Composable = INonVirtualizingLayoutOverrides
+    }
+
+}
+@_spi(WinRTInternal)
+public class NonVirtualizingLayoutMaker: MakeFromAbi {
+    public typealias SwiftType = NonVirtualizingLayout
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return NonVirtualizingLayout(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Controls {
+    internal typealias INonVirtualizingLayoutOverridesWrapper = UnsealedWinRTClassWrapper<__IMPL_Microsoft_UI_Xaml_Controls.NonVirtualizingLayoutBridge.INonVirtualizingLayoutOverrides>
+    internal static nonisolated(unsafe) var INonVirtualizingLayoutOverridesVTable: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CINonVirtualizingLayoutOverridesVtbl = .init(
+        QueryInterface: { INonVirtualizingLayoutOverridesWrapper.queryInterface($0, $1, $2) },
+        AddRef: { INonVirtualizingLayoutOverridesWrapper.addRef($0) },
+        Release: { INonVirtualizingLayoutOverridesWrapper.release($0) },
+        GetIids: {
+            let size = MemoryLayout<WindowsFoundation.IID>.size
+            let iids = CoTaskMemAlloc(UInt64(size) * 4).assumingMemoryBound(to: WindowsFoundation.IID.self)
+            iids[0] = IUnknown.IID
+            iids[1] = IInspectable.IID
+            iids[2] = __ABI_Microsoft_UI_Xaml_Controls.INonVirtualizingLayoutOverridesWrapper.IID
+            iids[3] = __ABI_Microsoft_UI_Xaml_Controls.ILayoutOverridesWrapper.IID
+            $1!.pointee = 4
+            $2!.pointee = iids
+            return S_OK
+        },
+
+        GetRuntimeClassName: {
+            guard let instance = INonVirtualizingLayoutOverridesWrapper.tryUnwrapFrom(raw: $0) else { return E_INVALIDARG }
+            let hstring = instance.GetRuntimeClassName().detach()
+            $1!.pointee = hstring
+            return S_OK
+        },
+
+        GetTrustLevel: {
+            _ = $0
+            $1!.pointee = TrustLevel(rawValue: 0)
+            return S_OK
+        },
+
+        InitializeForContextCore: {
+            do {
+                guard let __unwrapped__instance = INonVirtualizingLayoutOverridesWrapper.tryUnwrapFrom(raw: $0) else { return E_INVALIDARG }
+                let context: WinUI.NonVirtualizingLayoutContext? = __IMPL_Microsoft_UI_Xaml_Controls.NonVirtualizingLayoutContextBridge.from(abi: ComPtr($1))
+                try MainActor.assumeIsolated {
+                    try __unwrapped__instance.initializeForContextCore(context)
+                }
+                return S_OK
+            } catch { return failWith(error: error) }
+        },
+
+        UninitializeForContextCore: {
+            do {
+                guard let __unwrapped__instance = INonVirtualizingLayoutOverridesWrapper.tryUnwrapFrom(raw: $0) else { return E_INVALIDARG }
+                let context: WinUI.NonVirtualizingLayoutContext? = __IMPL_Microsoft_UI_Xaml_Controls.NonVirtualizingLayoutContextBridge.from(abi: ComPtr($1))
+                try MainActor.assumeIsolated {
+                    try __unwrapped__instance.uninitializeForContextCore(context)
+                }
+                return S_OK
+            } catch { return failWith(error: error) }
+        },
+
+        MeasureOverride: {
+            do {
+                guard let __unwrapped__instance = INonVirtualizingLayoutOverridesWrapper.tryUnwrapFrom(raw: $0) else { return E_INVALIDARG }
+                let context: WinUI.NonVirtualizingLayoutContext? = __IMPL_Microsoft_UI_Xaml_Controls.NonVirtualizingLayoutContextBridge.from(abi: ComPtr($1))
+                let availableSize: WindowsFoundation.Size = .from(abi: $2)
+                let result = try MainActor.assumeIsolated {
+                    try __unwrapped__instance.measureOverride(context, availableSize)
+                }
+                $3?.initialize(to: .from(swift: result))
+                return S_OK
+            } catch { return failWith(error: error) }
+        },
+
+        ArrangeOverride: {
+            do {
+                guard let __unwrapped__instance = INonVirtualizingLayoutOverridesWrapper.tryUnwrapFrom(raw: $0) else { return E_INVALIDARG }
+                let context: WinUI.NonVirtualizingLayoutContext? = __IMPL_Microsoft_UI_Xaml_Controls.NonVirtualizingLayoutContextBridge.from(abi: ComPtr($1))
+                let finalSize: WindowsFoundation.Size = .from(abi: $2)
+                let result = try MainActor.assumeIsolated {
+                    try __unwrapped__instance.arrangeOverride(context, finalSize)
+                }
+                $3?.initialize(to: .from(swift: result))
+                return S_OK
+            } catch { return failWith(error: error) }
+        }
+    )
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CINonVirtualizingLayout: WindowsFoundation.IID = .init(
+        Data1: 0x0C24DEFD, Data2: 0xF68F, Data3: 0x51D9, Data4: ( 0x99,0x8E,0x4C,0xBA,0xD4,0x8B,0xE0,0x12 ) // 0C24DEFD-F68F-51D9-998E-4CBAD48BE012
+    ) 
+
+    public class INonVirtualizingLayout: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CINonVirtualizingLayout }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CINonVirtualizingLayoutOverrides: WindowsFoundation.IID = .init(
+        Data1: 0x3C28B831, Data2: 0x35C1, Data3: 0x5182, Data4: ( 0xA8,0x43,0xA4,0x3F,0x33,0x9B,0x66,0x87 ) // 3C28B831-35C1-5182-A843-A43F339B6687
+    ) 
+
+    public class INonVirtualizingLayoutOverrides: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CINonVirtualizingLayoutOverrides }
+
+        public func InitializeForContextCore(_ context: WinUI.NonVirtualizingLayoutContext?) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CINonVirtualizingLayoutOverrides.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.InitializeForContextCore(pThis, RawPointer(context)))
+            }
+        }
+
+        public func UninitializeForContextCore(_ context: WinUI.NonVirtualizingLayoutContext?) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CINonVirtualizingLayoutOverrides.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.UninitializeForContextCore(pThis, RawPointer(context)))
+            }
+        }
+
+        public func MeasureOverride(_ context: WinUI.NonVirtualizingLayoutContext?, _ availableSize: WindowsFoundation.Size) throws -> WindowsFoundation.Size {
+            var result: __x_ABI_CWindows_CFoundation_CSize = .init()
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CINonVirtualizingLayoutOverrides.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.MeasureOverride(pThis, RawPointer(context), .from(swift: availableSize), &result))
+            }
+            return .from(abi: result)
+        }
+
+        public func ArrangeOverride(_ context: WinUI.NonVirtualizingLayoutContext?, _ finalSize: WindowsFoundation.Size) throws -> WindowsFoundation.Size {
+            var result: __x_ABI_CWindows_CFoundation_CSize = .init()
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CINonVirtualizingLayoutOverrides.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.ArrangeOverride(pThis, RawPointer(context), .from(swift: finalSize), &result))
+            }
+            return .from(abi: result)
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CINonVirtualizingLayoutFactory: WindowsFoundation.IID = .init(
+        Data1: 0xA16D2D12, Data2: 0xDBAC, Data3: 0x5CE0, Data4: ( 0xAE,0xF5,0x09,0x17,0x1A,0x4D,0x35,0x71 ) // A16D2D12-DBAC-5CE0-AEF5-09171A4D3571
+    ) 
+
+    public class INonVirtualizingLayoutFactory: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CINonVirtualizingLayoutFactory }
+
+        public func CreateInstance(_ baseInterface: UnsealedWinRTClassWrapper<__IMPL_Microsoft_UI_Xaml_Controls.NonVirtualizingLayoutBridge.Composable>?, _ innerInterface: inout WindowsFoundation.IInspectable?) throws -> INonVirtualizingLayout {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                let _baseInterface = baseInterface?.toIInspectableABI { $0 }
+                let (_innerInterface) = try ComPtrs.initialize { _innerInterfaceAbi in
+                    _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CINonVirtualizingLayoutFactory.self) { pThis in
+                        try CHECKED(pThis.pointee.lpVtbl.pointee.CreateInstance(pThis, _baseInterface, &_innerInterfaceAbi, &valueAbi))
+                    }
+                }
+                innerInterface = WindowsFoundation.IInspectable(_innerInterface!)
+            }
+            return INonVirtualizingLayout(value!)
+        }
+
+    }
+
+}
+extension ComposableImpl where CABI == __x_ABI_CMicrosoft_CUI_CXaml_CControls_CINonVirtualizingLayoutOverrides {
+    public static func makeAbi() -> CABI {
+        let vtblPtr = withUnsafeMutablePointer(to: &__ABI_Microsoft_UI_Xaml_Controls.INonVirtualizingLayoutOverridesVTable) { $0 }
+        return .init(lpVtbl: vtblPtr)
+    }
+}
+// MARK: - NonVirtualizingLayoutContext
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.nonvirtualizinglayoutcontext)
+@MainActor
+open class NonVirtualizingLayoutContext : WinUI.LayoutContext, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.INonVirtualizingLayoutContext
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CINonVirtualizingLayoutContext
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override open func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi: fromAbi)
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init<Composable: ComposableImpl>(
+        composing: Composable.Type,
+        _ createCallback: (UnsealedWinRTClassWrapper<Composable>?, inout WindowsFoundation.IInspectable?) -> Composable.Default.SwiftABI)
+    {
+        super.init(composing: composing, createCallback)
+    }
+    nonisolated override open func queryInterface(_ iid: WindowsFoundation.IID) -> IUnknownRef? {
+        switch iid {
+            case __ABI_Microsoft_UI_Xaml_Controls.INonVirtualizingLayoutContextOverridesWrapper.IID:
+                let wrapper = __ABI_Microsoft_UI_Xaml_Controls.INonVirtualizingLayoutContextOverridesWrapper(self)
+                return wrapper!.queryInterface(iid)
+            default: return super.queryInterface(iid)
+        }
+    }
+    private static nonisolated(unsafe) var _INonVirtualizingLayoutContextFactory : __ABI_Microsoft_UI_Xaml_Controls.INonVirtualizingLayoutContextFactory =  try! RoGetActivationFactory("Microsoft.UI.Xaml.Controls.NonVirtualizingLayoutContext")
+
+    nonisolated public init() {
+        super.init(composing: __IMPL_Microsoft_UI_Xaml_Controls.NonVirtualizingLayoutContextBridge.Composable.self) { baseInterface, innerInterface in 
+            try! Self._INonVirtualizingLayoutContextFactory.CreateInstance(baseInterface, &innerInterface)
+        }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.nonvirtualizinglayoutcontext.children)
+    public var children : WindowsFoundation.AnyIVectorView<WinUI.UIElement?>! {
+        get { try! _default.get_Children() }
+    }
+
+    private nonisolated(unsafe) lazy var _INonVirtualizingLayoutContextOverrides: __ABI_Microsoft_UI_Xaml_Controls.INonVirtualizingLayoutContextOverrides! = getInterfaceForCaching()
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.nonvirtualizinglayoutcontext.childrencore)
+    open var childrenCore : WindowsFoundation.AnyIVectorView<WinUI.UIElement?>! {
+        get { try! _INonVirtualizingLayoutContextOverrides.get_ChildrenCore() }
+    }
+
+    deinit {
+        _default = nil
+        _INonVirtualizingLayoutContextOverrides = nil
+    }
+}
+
+// MARK: - NonVirtualizingLayoutContext Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Controls {
+    public enum NonVirtualizingLayoutContextBridge: ComposableBridge {
+        public typealias SwiftProjection = NonVirtualizingLayoutContext
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CINonVirtualizingLayoutContext
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CControls_CINonVirtualizingLayoutContext>?) -> NonVirtualizingLayoutContext? {
+            guard let abi = abi else { return nil }
+            return UnsealedWinRTClassWrapper<Composable>.unwrapFrom(base: abi)
+        }
+        public enum INonVirtualizingLayoutContextOverrides : ComposableImpl {
+            public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CINonVirtualizingLayoutContextOverrides
+            public typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.INonVirtualizingLayoutContextOverrides
+            public typealias Class = NonVirtualizingLayoutContext
+            public typealias SwiftProjection = WinRTClassWeakReference<Class>
+            public enum Default : AbiInterface {
+                public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CINonVirtualizingLayoutContext
+                public typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.INonVirtualizingLayoutContext
+            }
+        }
+        @_spi(WinRTInternal)
+        public typealias Composable = INonVirtualizingLayoutContextOverrides
+    }
+
+}
+@_spi(WinRTInternal)
+public class NonVirtualizingLayoutContextMaker: MakeFromAbi {
+    public typealias SwiftType = NonVirtualizingLayoutContext
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return NonVirtualizingLayoutContext(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Controls {
+    internal typealias INonVirtualizingLayoutContextOverridesWrapper = UnsealedWinRTClassWrapper<__IMPL_Microsoft_UI_Xaml_Controls.NonVirtualizingLayoutContextBridge.INonVirtualizingLayoutContextOverrides>
+    internal static nonisolated(unsafe) var INonVirtualizingLayoutContextOverridesVTable: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CINonVirtualizingLayoutContextOverridesVtbl = .init(
+        QueryInterface: { INonVirtualizingLayoutContextOverridesWrapper.queryInterface($0, $1, $2) },
+        AddRef: { INonVirtualizingLayoutContextOverridesWrapper.addRef($0) },
+        Release: { INonVirtualizingLayoutContextOverridesWrapper.release($0) },
+        GetIids: {
+            let size = MemoryLayout<WindowsFoundation.IID>.size
+            let iids = CoTaskMemAlloc(UInt64(size) * 4).assumingMemoryBound(to: WindowsFoundation.IID.self)
+            iids[0] = IUnknown.IID
+            iids[1] = IInspectable.IID
+            iids[2] = __ABI_Microsoft_UI_Xaml_Controls.INonVirtualizingLayoutContextOverridesWrapper.IID
+            iids[3] = __ABI_Microsoft_UI_Xaml_Controls.ILayoutContextOverridesWrapper.IID
+            $1!.pointee = 4
+            $2!.pointee = iids
+            return S_OK
+        },
+
+        GetRuntimeClassName: {
+            guard let instance = INonVirtualizingLayoutContextOverridesWrapper.tryUnwrapFrom(raw: $0) else { return E_INVALIDARG }
+            let hstring = instance.GetRuntimeClassName().detach()
+            $1!.pointee = hstring
+            return S_OK
+        },
+
+        GetTrustLevel: {
+            _ = $0
+            $1!.pointee = TrustLevel(rawValue: 0)
+            return S_OK
+        },
+
+        get_ChildrenCore: {
+            guard let __unwrapped__instance = INonVirtualizingLayoutContextOverridesWrapper.tryUnwrapFrom(raw: $0) else { return E_INVALIDARG }
+            let value = MainActor.assumeIsolated {
+                __unwrapped__instance.childrenCore
+            }
+            let valueWrapper = WinUI.__x_ABI_C__FIVectorView_1___x_ABI_CMicrosoft__CUI__CXaml__CUIElementWrapper(value)
+            valueWrapper?.copyTo($1)
+            return S_OK
+        }
+    )
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CINonVirtualizingLayoutContext: WindowsFoundation.IID = .init(
+        Data1: 0x1E378538, Data2: 0xF33C, Data3: 0x5410, Data4: ( 0x82,0xCC,0xCA,0x6F,0x06,0xD5,0xE2,0x59 ) // 1E378538-F33C-5410-82CC-CA6F06D5E259
+    ) 
+
+    public class INonVirtualizingLayoutContext: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CINonVirtualizingLayoutContext }
+
+        public func get_Children() throws -> WindowsFoundation.AnyIVectorView<WinUI.UIElement?>? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CINonVirtualizingLayoutContext.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_Children(pThis, &valueAbi))
+                }
+            }
+            return WinUI.__x_ABI_C__FIVectorView_1___x_ABI_CMicrosoft__CUI__CXaml__CUIElementWrapper.unwrapFrom(abi: value)
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CINonVirtualizingLayoutContextOverrides: WindowsFoundation.IID = .init(
+        Data1: 0x995CF544, Data2: 0x5D3F, Data3: 0x5F44, Data4: ( 0xB5,0x37,0xFD,0x13,0x65,0x0C,0x74,0x5C ) // 995CF544-5D3F-5F44-B537-FD13650C745C
+    ) 
+
+    public class INonVirtualizingLayoutContextOverrides: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CINonVirtualizingLayoutContextOverrides }
+
+        public func get_ChildrenCore() throws -> WindowsFoundation.AnyIVectorView<WinUI.UIElement?>? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CINonVirtualizingLayoutContextOverrides.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_ChildrenCore(pThis, &valueAbi))
+                }
+            }
+            return WinUI.__x_ABI_C__FIVectorView_1___x_ABI_CMicrosoft__CUI__CXaml__CUIElementWrapper.unwrapFrom(abi: value)
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CINonVirtualizingLayoutContextFactory: WindowsFoundation.IID = .init(
+        Data1: 0xDABAC020, Data2: 0x189C, Data3: 0x5BBF, Data4: ( 0xA4,0xDC,0x97,0xDA,0x11,0x99,0xF5,0x77 ) // DABAC020-189C-5BBF-A4DC-97DA1199F577
+    ) 
+
+    public class INonVirtualizingLayoutContextFactory: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CINonVirtualizingLayoutContextFactory }
+
+        public func CreateInstance(_ baseInterface: UnsealedWinRTClassWrapper<__IMPL_Microsoft_UI_Xaml_Controls.NonVirtualizingLayoutContextBridge.Composable>?, _ innerInterface: inout WindowsFoundation.IInspectable?) throws -> INonVirtualizingLayoutContext {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                let _baseInterface = baseInterface?.toIInspectableABI { $0 }
+                let (_innerInterface) = try ComPtrs.initialize { _innerInterfaceAbi in
+                    _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CINonVirtualizingLayoutContextFactory.self) { pThis in
+                        try CHECKED(pThis.pointee.lpVtbl.pointee.CreateInstance(pThis, _baseInterface, &_innerInterfaceAbi, &valueAbi))
+                    }
+                }
+                innerInterface = WindowsFoundation.IInspectable(_innerInterface!)
+            }
+            return INonVirtualizingLayoutContext(value!)
+        }
+
+    }
+
+}
+extension ComposableImpl where CABI == __x_ABI_CMicrosoft_CUI_CXaml_CControls_CINonVirtualizingLayoutContextOverrides {
+    public static func makeAbi() -> CABI {
+        let vtblPtr = withUnsafeMutablePointer(to: &__ABI_Microsoft_UI_Xaml_Controls.INonVirtualizingLayoutContextOverridesVTable) { $0 }
+        return .init(lpVtbl: vtblPtr)
+    }
+}
 // MARK: - NumberBox
 
 /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.numberbox)
@@ -78482,6 +78963,277 @@ extension ComposableImpl where CABI == __x_ABI_CMicrosoft_CUI_CXaml_CControls_CI
 extension ComposableImpl where CABI == __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIVirtualizingLayoutContextOverrides2 {
     public static func makeAbi() -> CABI {
         let vtblPtr = withUnsafeMutablePointer(to: &__ABI_Microsoft_UI_Xaml_Controls.IVirtualizingLayoutContextOverrides2VTable) { $0 }
+        return .init(lpVtbl: vtblPtr)
+    }
+}
+// MARK: - VirtualizingPanel
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.virtualizingpanel)
+@MainActor
+open class VirtualizingPanel : WinUI.Panel, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IVirtualizingPanel
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIVirtualizingPanel
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override open func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi: fromAbi)
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init<Composable: ComposableImpl>(
+        composing: Composable.Type,
+        _ createCallback: (UnsealedWinRTClassWrapper<Composable>?, inout WindowsFoundation.IInspectable?) -> Composable.Default.SwiftABI)
+    {
+        super.init(composing: composing, createCallback)
+    }
+    nonisolated override open func queryInterface(_ iid: WindowsFoundation.IID) -> IUnknownRef? {
+        switch iid {
+            case __ABI_Microsoft_UI_Xaml_Controls.IVirtualizingPanelOverridesWrapper.IID:
+                let wrapper = __ABI_Microsoft_UI_Xaml_Controls.IVirtualizingPanelOverridesWrapper(self)
+                return wrapper!.queryInterface(iid)
+            default: return super.queryInterface(iid)
+        }
+    }
+    private static nonisolated(unsafe) var _IVirtualizingPanelFactory : __ABI_Microsoft_UI_Xaml_Controls.IVirtualizingPanelFactory =  try! RoGetActivationFactory("Microsoft.UI.Xaml.Controls.VirtualizingPanel")
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.virtualizingpanel.itemcontainergenerator)
+    public var itemContainerGenerator : ItemContainerGenerator! {
+        get { try! _default.get_ItemContainerGenerator() }
+    }
+
+    private nonisolated(unsafe) lazy var _IVirtualizingPanelProtected: __ABI_Microsoft_UI_Xaml_Controls.IVirtualizingPanelProtected! = getInterfaceForCaching()
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.virtualizingpanel.addinternalchild)
+    public func addInternalChild(_ child: WinUI.UIElement!) throws {
+        try _IVirtualizingPanelProtected.AddInternalChild(child)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.virtualizingpanel.insertinternalchild)
+    public func insertInternalChild(_ index: Int32, _ child: WinUI.UIElement!) throws {
+        try _IVirtualizingPanelProtected.InsertInternalChild(index, child)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.virtualizingpanel.removeinternalchildrange)
+    public func removeInternalChildRange(_ index: Int32, _ range: Int32) throws {
+        try _IVirtualizingPanelProtected.RemoveInternalChildRange(index, range)
+    }
+
+    private nonisolated(unsafe) lazy var _IVirtualizingPanelOverrides: __ABI_Microsoft_UI_Xaml_Controls.IVirtualizingPanelOverrides! = getInterfaceForCaching()
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.virtualizingpanel.onitemschanged)
+    open func onItemsChanged(_ sender: Any!, _ args: WinUI.ItemsChangedEventArgs!) throws {
+        try _IVirtualizingPanelOverrides.OnItemsChanged(sender, args)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.virtualizingpanel.onclearchildren)
+    open func onClearChildren() throws {
+        try _IVirtualizingPanelOverrides.OnClearChildren()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.virtualizingpanel.bringindexintoview)
+    open func bringIndexIntoView(_ index: Int32) throws {
+        try _IVirtualizingPanelOverrides.BringIndexIntoView(index)
+    }
+
+    deinit {
+        _default = nil
+        _IVirtualizingPanelProtected = nil
+        _IVirtualizingPanelOverrides = nil
+    }
+}
+
+// MARK: - VirtualizingPanel Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Controls {
+    public enum VirtualizingPanelBridge: ComposableBridge {
+        public typealias SwiftProjection = VirtualizingPanel
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIVirtualizingPanel
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CControls_CIVirtualizingPanel>?) -> VirtualizingPanel? {
+            guard let abi = abi else { return nil }
+            return UnsealedWinRTClassWrapper<Composable>.unwrapFrom(base: abi)
+        }
+        public enum IVirtualizingPanelOverrides : ComposableImpl {
+            public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIVirtualizingPanelOverrides
+            public typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IVirtualizingPanelOverrides
+            public typealias Class = VirtualizingPanel
+            public typealias SwiftProjection = WinRTClassWeakReference<Class>
+            public enum Default : AbiInterface {
+                public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIVirtualizingPanel
+                public typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IVirtualizingPanel
+            }
+        }
+        @_spi(WinRTInternal)
+        public typealias Composable = IVirtualizingPanelOverrides
+    }
+
+}
+@_spi(WinRTInternal)
+public class VirtualizingPanelMaker: MakeFromAbi {
+    public typealias SwiftType = VirtualizingPanel
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return VirtualizingPanel(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Controls {
+    internal typealias IVirtualizingPanelOverridesWrapper = UnsealedWinRTClassWrapper<__IMPL_Microsoft_UI_Xaml_Controls.VirtualizingPanelBridge.IVirtualizingPanelOverrides>
+    internal static nonisolated(unsafe) var IVirtualizingPanelOverridesVTable: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIVirtualizingPanelOverridesVtbl = .init(
+        QueryInterface: { IVirtualizingPanelOverridesWrapper.queryInterface($0, $1, $2) },
+        AddRef: { IVirtualizingPanelOverridesWrapper.addRef($0) },
+        Release: { IVirtualizingPanelOverridesWrapper.release($0) },
+        GetIids: {
+            let size = MemoryLayout<WindowsFoundation.IID>.size
+            let iids = CoTaskMemAlloc(UInt64(size) * 5).assumingMemoryBound(to: WindowsFoundation.IID.self)
+            iids[0] = IUnknown.IID
+            iids[1] = IInspectable.IID
+            iids[2] = __ABI_Microsoft_UI_Xaml_Controls.IVirtualizingPanelOverridesWrapper.IID
+            iids[3] = __ABI_Microsoft_UI_Xaml.IUIElementOverridesWrapper.IID
+            iids[4] = __ABI_Microsoft_UI_Xaml.IFrameworkElementOverridesWrapper.IID
+            $1!.pointee = 5
+            $2!.pointee = iids
+            return S_OK
+        },
+
+        GetRuntimeClassName: {
+            guard let instance = IVirtualizingPanelOverridesWrapper.tryUnwrapFrom(raw: $0) else { return E_INVALIDARG }
+            let hstring = instance.GetRuntimeClassName().detach()
+            $1!.pointee = hstring
+            return S_OK
+        },
+
+        GetTrustLevel: {
+            _ = $0
+            $1!.pointee = TrustLevel(rawValue: 0)
+            return S_OK
+        },
+
+        OnItemsChanged: {
+            do {
+                guard let __unwrapped__instance = IVirtualizingPanelOverridesWrapper.tryUnwrapFrom(raw: $0) else { return E_INVALIDARG }
+                nonisolated(unsafe) let sender: Any? = __ABI_.AnyWrapper.unwrapFrom(abi: ComPtr($1))
+                let args: WinUI.ItemsChangedEventArgs? = __IMPL_Microsoft_UI_Xaml_Controls_Primitives.ItemsChangedEventArgsBridge.from(abi: ComPtr($2))
+                try MainActor.assumeIsolated {
+                    try __unwrapped__instance.onItemsChanged(sender, args)
+                }
+                return S_OK
+            } catch { return failWith(error: error) }
+        },
+
+        OnClearChildren: {
+            do {
+                guard let __unwrapped__instance = IVirtualizingPanelOverridesWrapper.tryUnwrapFrom(raw: $0) else { return E_INVALIDARG }
+                try MainActor.assumeIsolated {
+                    try __unwrapped__instance.onClearChildren()
+                }
+                return S_OK
+            } catch { return failWith(error: error) }
+        },
+
+        BringIndexIntoView: {
+            do {
+                guard let __unwrapped__instance = IVirtualizingPanelOverridesWrapper.tryUnwrapFrom(raw: $0) else { return E_INVALIDARG }
+                let index: Int32 = $1
+                try MainActor.assumeIsolated {
+                    try __unwrapped__instance.bringIndexIntoView(index)
+                }
+                return S_OK
+            } catch { return failWith(error: error) }
+        }
+    )
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIVirtualizingPanel: WindowsFoundation.IID = .init(
+        Data1: 0x2B216A2D, Data2: 0x5079, Data3: 0x51BA, Data4: ( 0x83,0x8A,0x90,0x86,0x90,0x36,0x36,0xB4 ) // 2B216A2D-5079-51BA-838A-9086903636B4
+    ) 
+
+    public class IVirtualizingPanel: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIVirtualizingPanel }
+
+        public func get_ItemContainerGenerator() throws -> WinUI.ItemContainerGenerator? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIVirtualizingPanel.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_ItemContainerGenerator(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml_Controls.ItemContainerGeneratorBridge.from(abi: value)
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIVirtualizingPanelProtected: WindowsFoundation.IID = .init(
+        Data1: 0xBC4579F5, Data2: 0xFDC8, Data3: 0x5DA2, Data4: ( 0xA9,0x8A,0xF4,0x4C,0x13,0xC0,0x73,0xD3 ) // BC4579F5-FDC8-5DA2-A98A-F44C13C073D3
+    ) 
+
+    public class IVirtualizingPanelProtected: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIVirtualizingPanelProtected }
+
+        public func AddInternalChild(_ child: WinUI.UIElement?) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIVirtualizingPanelProtected.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.AddInternalChild(pThis, RawPointer(child)))
+            }
+        }
+
+        public func InsertInternalChild(_ index: Int32, _ child: WinUI.UIElement?) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIVirtualizingPanelProtected.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.InsertInternalChild(pThis, index, RawPointer(child)))
+            }
+        }
+
+        public func RemoveInternalChildRange(_ index: Int32, _ range: Int32) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIVirtualizingPanelProtected.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.RemoveInternalChildRange(pThis, index, range))
+            }
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIVirtualizingPanelOverrides: WindowsFoundation.IID = .init(
+        Data1: 0x3FFE2108, Data2: 0x0382, Data3: 0x50C8, Data4: ( 0xB2,0x95,0x21,0xBD,0x8B,0xEE,0x04,0xD7 ) // 3FFE2108-0382-50C8-B295-21BD8BEE04D7
+    ) 
+
+    public class IVirtualizingPanelOverrides: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIVirtualizingPanelOverrides }
+
+        public func OnItemsChanged(_ sender: Any?, _ args: WinUI.ItemsChangedEventArgs?) throws {
+            let senderWrapper = __ABI_.AnyWrapper(sender)
+            let _sender = try! senderWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIVirtualizingPanelOverrides.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.OnItemsChanged(pThis, _sender, RawPointer(args)))
+            }
+        }
+
+        public func OnClearChildren() throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIVirtualizingPanelOverrides.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.OnClearChildren(pThis))
+            }
+        }
+
+        public func BringIndexIntoView(_ index: Int32) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIVirtualizingPanelOverrides.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.BringIndexIntoView(pThis, index))
+            }
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIVirtualizingPanelFactory: WindowsFoundation.IID = .init(
+        Data1: 0x32E8C71B, Data2: 0xB58C, Data3: 0x5F19, Data4: ( 0x9B,0xD5,0xEE,0xCA,0x58,0x60,0xF3,0x87 ) // 32E8C71B-B58C-5F19-9BD5-EECA5860F387
+    ) 
+
+    public class IVirtualizingPanelFactory: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIVirtualizingPanelFactory }
+
+    }
+
+}
+extension ComposableImpl where CABI == __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIVirtualizingPanelOverrides {
+    public static func makeAbi() -> CABI {
+        let vtblPtr = withUnsafeMutablePointer(to: &__ABI_Microsoft_UI_Xaml_Controls.IVirtualizingPanelOverridesVTable) { $0 }
         return .init(lpVtbl: vtblPtr)
     }
 }
