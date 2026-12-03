@@ -159,6 +159,554 @@ public extension WinRTDelegateBridge where CABI == __x_ABI_CMicrosoft_CUI_CXaml_
     }
 }
 
+// MARK: - ICustomProperty
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.icustomproperty)
+@MainActor public protocol ICustomProperty : WinRTInterface {
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.icustomproperty.getvalue)
+    func getValue(_ target: Any!) throws -> Any!
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.icustomproperty.setvalue)
+    func setValue(_ target: Any!, _ value: Any!) throws
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.icustomproperty.getindexedvalue)
+    func getIndexedValue(_ target: Any!, _ index: Any!) throws -> Any!
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.icustomproperty.setindexedvalue)
+    func setIndexedValue(_ target: Any!, _ value: Any!, _ index: Any!) throws
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.icustomproperty.canread)
+    var canRead: Bool { get }
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.icustomproperty.canwrite)
+    var canWrite: Bool { get }
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.icustomproperty.name)
+    var name: String { get }
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.icustomproperty.type)
+    var type: WinUI.TypeName { get }
+}
+
+extension ICustomProperty {
+    public nonisolated func queryInterface(_ iid: WindowsFoundation.IID) -> IUnknownRef? {
+        switch iid {
+            case __ABI_Microsoft_UI_Xaml_Data.ICustomPropertyWrapper.IID:
+                let wrapper = __ABI_Microsoft_UI_Xaml_Data.ICustomPropertyWrapper(self)
+                return wrapper!.queryInterface(iid)
+            default: return nil
+        }
+    }
+}
+public typealias AnyICustomProperty = any ICustomProperty
+
+// MARK: - ICustomProperty Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Data {
+    public enum ICustomPropertyBridge : AbiInterfaceBridge {
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CData_CICustomProperty
+        public typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Data.ICustomProperty
+        public typealias SwiftProjection = AnyICustomProperty
+        public static func from(abi: consuming ComPtr<CABI>?) -> SwiftProjection? {
+            guard let abi = abi else { return nil }
+            return ICustomPropertyImpl(abi)
+        }
+
+        public static func makeAbi() -> CABI {
+            let vtblPtr = withUnsafeMutablePointer(to: &__ABI_Microsoft_UI_Xaml_Data.ICustomPropertyVTable) { $0 }
+            return .init(lpVtbl: vtblPtr)
+        }
+    }
+
+    fileprivate class ICustomPropertyImpl: ICustomProperty, WinRTAbiImpl, @unchecked Sendable {
+        fileprivate typealias Bridge = ICustomPropertyBridge
+        fileprivate let _default: Bridge.SwiftABI
+        fileprivate nonisolated var thisPtr: WindowsFoundation.IInspectable { _default }
+        nonisolated fileprivate init(_ fromAbi: consuming ComPtr<Bridge.CABI>) {
+            _default = Bridge.SwiftABI(fromAbi)
+        }
+
+        /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.icustomproperty.getvalue)
+        fileprivate func getValue(_ target: Any!) throws -> Any! {
+            try _default.GetValue(target)
+        }
+
+        /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.icustomproperty.setvalue)
+        fileprivate func setValue(_ target: Any!, _ value: Any!) throws {
+            try _default.SetValue(target, value)
+        }
+
+        /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.icustomproperty.getindexedvalue)
+        fileprivate func getIndexedValue(_ target: Any!, _ index: Any!) throws -> Any! {
+            try _default.GetIndexedValue(target, index)
+        }
+
+        /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.icustomproperty.setindexedvalue)
+        fileprivate func setIndexedValue(_ target: Any!, _ value: Any!, _ index: Any!) throws {
+            try _default.SetIndexedValue(target, value, index)
+        }
+
+        /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.icustomproperty.canread)
+        fileprivate var canRead : Bool {
+            get { try! _default.get_CanRead() }
+        }
+
+        /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.icustomproperty.canwrite)
+        fileprivate var canWrite : Bool {
+            get { try! _default.get_CanWrite() }
+        }
+
+        /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.icustomproperty.name)
+        fileprivate var name : String {
+            get { try! _default.get_Name() }
+        }
+
+        /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.icustomproperty.type)
+        fileprivate var type : WinUI.TypeName {
+            get { try! _default.get_Type() }
+        }
+
+    }
+
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Data {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CData_CICustomProperty: WindowsFoundation.IID = .init(
+        Data1: 0x30DA92C0, Data2: 0x23E8, Data3: 0x42A0, Data4: ( 0xAE,0x7C,0x73,0x4A,0x0E,0x5D,0x27,0x82 ) // 30DA92C0-23E8-42A0-AE7C-734A0E5D2782
+    ) 
+
+    public class ICustomProperty: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CData_CICustomProperty }
+
+        open func get_Type() throws -> WinUI.TypeName {
+            var value: __x_ABI_CWindows_CUI_CXaml_CInterop_CTypeName = .init()
+            defer {
+                WinUI.TypeName.release(abi: value)
+            }
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CData_CICustomProperty.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Type(pThis, &value))
+            }
+            return .from(abi: value)
+        }
+
+        open func get_Name() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CData_CICustomProperty.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Name(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        open func GetValue(_ target: Any?) throws -> Any? {
+            let (result) = try ComPtrs.initialize { resultAbi in
+                let targetWrapper = __ABI_.AnyWrapper(target)
+                let _target = try! targetWrapper?.toABI { $0 }
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CData_CICustomProperty.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.GetValue(pThis, _target, &resultAbi))
+                }
+            }
+            return __ABI_.AnyWrapper.unwrapFrom(abi: result)
+        }
+
+        open func SetValue(_ target: Any?, _ value: Any?) throws {
+            let targetWrapper = __ABI_.AnyWrapper(target)
+            let _target = try! targetWrapper?.toABI { $0 }
+            let valueWrapper = __ABI_.AnyWrapper(value)
+            let _value = try! valueWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CData_CICustomProperty.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.SetValue(pThis, _target, _value))
+            }
+        }
+
+        open func GetIndexedValue(_ target: Any?, _ index: Any?) throws -> Any? {
+            let (result) = try ComPtrs.initialize { resultAbi in
+                let targetWrapper = __ABI_.AnyWrapper(target)
+                let _target = try! targetWrapper?.toABI { $0 }
+                let indexWrapper = __ABI_.AnyWrapper(index)
+                let _index = try! indexWrapper?.toABI { $0 }
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CData_CICustomProperty.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.GetIndexedValue(pThis, _target, _index, &resultAbi))
+                }
+            }
+            return __ABI_.AnyWrapper.unwrapFrom(abi: result)
+        }
+
+        open func SetIndexedValue(_ target: Any?, _ value: Any?, _ index: Any?) throws {
+            let targetWrapper = __ABI_.AnyWrapper(target)
+            let _target = try! targetWrapper?.toABI { $0 }
+            let valueWrapper = __ABI_.AnyWrapper(value)
+            let _value = try! valueWrapper?.toABI { $0 }
+            let indexWrapper = __ABI_.AnyWrapper(index)
+            let _index = try! indexWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CData_CICustomProperty.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.SetIndexedValue(pThis, _target, _value, _index))
+            }
+        }
+
+        open func get_CanWrite() throws -> Bool {
+            var value: boolean = 0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CData_CICustomProperty.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_CanWrite(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        open func get_CanRead() throws -> Bool {
+            var value: boolean = 0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CData_CICustomProperty.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_CanRead(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+    }
+
+    internal static nonisolated(unsafe) var ICustomPropertyVTable: __x_ABI_CMicrosoft_CUI_CXaml_CData_CICustomPropertyVtbl = .init(
+        QueryInterface: { ICustomPropertyWrapper.queryInterface($0, $1, $2) },
+        AddRef: { ICustomPropertyWrapper.addRef($0) },
+        Release: { ICustomPropertyWrapper.release($0) },
+        GetIids: {
+            let size = MemoryLayout<WindowsFoundation.IID>.size
+            let iids = CoTaskMemAlloc(UInt64(size) * 3).assumingMemoryBound(to: WindowsFoundation.IID.self)
+            iids[0] = IUnknown.IID
+            iids[1] = IInspectable.IID
+            iids[2] = __ABI_Microsoft_UI_Xaml_Data.ICustomPropertyWrapper.IID
+            $1!.pointee = 3
+            $2!.pointee = iids
+            return S_OK
+        },
+
+        GetRuntimeClassName: {
+            _ = $0
+            let hstring = try! HString("Microsoft.UI.Xaml.Data.ICustomProperty").detach()
+            $1!.pointee = hstring
+            return S_OK
+        },
+
+        GetTrustLevel: {
+            _ = $0
+            $1!.pointee = TrustLevel(rawValue: 0)
+            return S_OK
+        },
+
+        get_Type: {
+            guard let __unwrapped__instance = ICustomPropertyWrapper.tryUnwrapFrom(raw: $0) else { return E_INVALIDARG }
+            let value = MainActor.assumeIsolated {
+                __unwrapped__instance.type
+            }
+            let _value = __ABI_Windows_UI_Xaml_Interop._ABI_TypeName(from: value)
+            	$1?.initialize(to: _value.detach())
+            return S_OK
+        },
+
+        get_Name: {
+            guard let __unwrapped__instance = ICustomPropertyWrapper.tryUnwrapFrom(raw: $0) else { return E_INVALIDARG }
+            let value = MainActor.assumeIsolated {
+                __unwrapped__instance.name
+            }
+            $1?.initialize(to: try! HString(value).detach())
+            return S_OK
+        },
+
+        GetValue: {
+            do {
+                guard let __unwrapped__instance = ICustomPropertyWrapper.tryUnwrapFrom(raw: $0) else { return E_INVALIDARG }
+                nonisolated(unsafe) let target: Any? = __ABI_.AnyWrapper.unwrapFrom(abi: ComPtr($1))
+                let __resultBox = AnyResultBox()
+                try MainActor.assumeIsolated {
+                    __resultBox.value = try __unwrapped__instance.getValue(target)
+                }
+                let result: Any! = __resultBox.value
+                let resultWrapper = __ABI_.AnyWrapper(result)
+                resultWrapper?.copyTo($2)
+                return S_OK
+            } catch { return failWith(error: error) }
+        },
+
+        SetValue: {
+            do {
+                guard let __unwrapped__instance = ICustomPropertyWrapper.tryUnwrapFrom(raw: $0) else { return E_INVALIDARG }
+                nonisolated(unsafe) let target: Any? = __ABI_.AnyWrapper.unwrapFrom(abi: ComPtr($1))
+                nonisolated(unsafe) let value: Any? = __ABI_.AnyWrapper.unwrapFrom(abi: ComPtr($2))
+                try MainActor.assumeIsolated {
+                    try __unwrapped__instance.setValue(target, value)
+                }
+                return S_OK
+            } catch { return failWith(error: error) }
+        },
+
+        GetIndexedValue: {
+            do {
+                guard let __unwrapped__instance = ICustomPropertyWrapper.tryUnwrapFrom(raw: $0) else { return E_INVALIDARG }
+                nonisolated(unsafe) let target: Any? = __ABI_.AnyWrapper.unwrapFrom(abi: ComPtr($1))
+                nonisolated(unsafe) let index: Any? = __ABI_.AnyWrapper.unwrapFrom(abi: ComPtr($2))
+                let __resultBox = AnyResultBox()
+                try MainActor.assumeIsolated {
+                    __resultBox.value = try __unwrapped__instance.getIndexedValue(target, index)
+                }
+                let result: Any! = __resultBox.value
+                let resultWrapper = __ABI_.AnyWrapper(result)
+                resultWrapper?.copyTo($3)
+                return S_OK
+            } catch { return failWith(error: error) }
+        },
+
+        SetIndexedValue: {
+            do {
+                guard let __unwrapped__instance = ICustomPropertyWrapper.tryUnwrapFrom(raw: $0) else { return E_INVALIDARG }
+                nonisolated(unsafe) let target: Any? = __ABI_.AnyWrapper.unwrapFrom(abi: ComPtr($1))
+                nonisolated(unsafe) let value: Any? = __ABI_.AnyWrapper.unwrapFrom(abi: ComPtr($2))
+                nonisolated(unsafe) let index: Any? = __ABI_.AnyWrapper.unwrapFrom(abi: ComPtr($3))
+                try MainActor.assumeIsolated {
+                    try __unwrapped__instance.setIndexedValue(target, value, index)
+                }
+                return S_OK
+            } catch { return failWith(error: error) }
+        },
+
+        get_CanWrite: {
+            guard let __unwrapped__instance = ICustomPropertyWrapper.tryUnwrapFrom(raw: $0) else { return E_INVALIDARG }
+            let value = MainActor.assumeIsolated {
+                __unwrapped__instance.canWrite
+            }
+            $1?.initialize(to: .init(from: value))
+            return S_OK
+        },
+
+        get_CanRead: {
+            guard let __unwrapped__instance = ICustomPropertyWrapper.tryUnwrapFrom(raw: $0) else { return E_INVALIDARG }
+            let value = MainActor.assumeIsolated {
+                __unwrapped__instance.canRead
+            }
+            $1?.initialize(to: .init(from: value))
+            return S_OK
+        }
+    )
+
+    public typealias ICustomPropertyWrapper = InterfaceWrapperBase<__IMPL_Microsoft_UI_Xaml_Data.ICustomPropertyBridge>
+}
+@_spi(WinRTInternal)
+public class ICustomPropertyMaker: MakeFromAbi {
+    public typealias SwiftType = AnyICustomProperty
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        let swiftAbi: __ABI_Microsoft_UI_Xaml_Data.ICustomProperty = try! abi.QueryInterface()
+        return __IMPL_Microsoft_UI_Xaml_Data.ICustomPropertyBridge.from(abi: RawPointer(swiftAbi))!
+    }
+}
+// MARK: - ICustomPropertyProvider
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.icustompropertyprovider)
+@MainActor public protocol ICustomPropertyProvider : WinRTInterface {
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.icustompropertyprovider.getcustomproperty)
+    func getCustomProperty(_ name: String) throws -> WinUI.AnyICustomProperty!
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.icustompropertyprovider.getindexedproperty)
+    func getIndexedProperty(_ name: String, _ type: WinUI.TypeName) throws -> WinUI.AnyICustomProperty!
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.icustompropertyprovider.getstringrepresentation)
+    func getStringRepresentation() throws -> String
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.icustompropertyprovider.type)
+    var type: WinUI.TypeName { get }
+}
+
+extension ICustomPropertyProvider {
+    public nonisolated func queryInterface(_ iid: WindowsFoundation.IID) -> IUnknownRef? {
+        switch iid {
+            case __ABI_Microsoft_UI_Xaml_Data.ICustomPropertyProviderWrapper.IID:
+                let wrapper = __ABI_Microsoft_UI_Xaml_Data.ICustomPropertyProviderWrapper(self)
+                return wrapper!.queryInterface(iid)
+            default: return nil
+        }
+    }
+}
+public typealias AnyICustomPropertyProvider = any ICustomPropertyProvider
+
+// MARK: - ICustomPropertyProvider Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Data {
+    public enum ICustomPropertyProviderBridge : AbiInterfaceBridge {
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CData_CICustomPropertyProvider
+        public typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Data.ICustomPropertyProvider
+        public typealias SwiftProjection = AnyICustomPropertyProvider
+        public static func from(abi: consuming ComPtr<CABI>?) -> SwiftProjection? {
+            guard let abi = abi else { return nil }
+            return ICustomPropertyProviderImpl(abi)
+        }
+
+        public static func makeAbi() -> CABI {
+            let vtblPtr = withUnsafeMutablePointer(to: &__ABI_Microsoft_UI_Xaml_Data.ICustomPropertyProviderVTable) { $0 }
+            return .init(lpVtbl: vtblPtr)
+        }
+    }
+
+    fileprivate class ICustomPropertyProviderImpl: ICustomPropertyProvider, WinRTAbiImpl, @unchecked Sendable {
+        fileprivate typealias Bridge = ICustomPropertyProviderBridge
+        fileprivate let _default: Bridge.SwiftABI
+        fileprivate nonisolated var thisPtr: WindowsFoundation.IInspectable { _default }
+        nonisolated fileprivate init(_ fromAbi: consuming ComPtr<Bridge.CABI>) {
+            _default = Bridge.SwiftABI(fromAbi)
+        }
+
+        /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.icustompropertyprovider.getcustomproperty)
+        fileprivate func getCustomProperty(_ name: String) throws -> AnyICustomProperty! {
+            try _default.GetCustomProperty(name)
+        }
+
+        /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.icustompropertyprovider.getindexedproperty)
+        fileprivate func getIndexedProperty(_ name: String, _ type: WinUI.TypeName) throws -> AnyICustomProperty! {
+            try _default.GetIndexedProperty(name, type)
+        }
+
+        /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.icustompropertyprovider.getstringrepresentation)
+        fileprivate func getStringRepresentation() throws -> String {
+            try _default.GetStringRepresentation()
+        }
+
+        /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.icustompropertyprovider.type)
+        fileprivate var type : WinUI.TypeName {
+            get { try! _default.get_Type() }
+        }
+
+    }
+
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Data {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CData_CICustomPropertyProvider: WindowsFoundation.IID = .init(
+        Data1: 0x7C925755, Data2: 0x3E48, Data3: 0x42B4, Data4: ( 0x86,0x77,0x76,0x37,0x22,0x67,0x03,0x3F ) // 7C925755-3E48-42B4-8677-76372267033F
+    ) 
+
+    public class ICustomPropertyProvider: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CData_CICustomPropertyProvider }
+
+        open func GetCustomProperty(_ name: String) throws -> WinUI.AnyICustomProperty? {
+            let (result) = try ComPtrs.initialize { resultAbi in
+                let _name = try! HString(name)
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CData_CICustomPropertyProvider.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.GetCustomProperty(pThis, _name.get(), &resultAbi))
+                }
+            }
+            return __ABI_Microsoft_UI_Xaml_Data.ICustomPropertyWrapper.unwrapFrom(abi: result)
+        }
+
+        open func GetIndexedProperty(_ name: String, _ type: WinUI.TypeName) throws -> WinUI.AnyICustomProperty? {
+            let (result) = try ComPtrs.initialize { resultAbi in
+                let _name = try! HString(name)
+                let _type = __ABI_Windows_UI_Xaml_Interop._ABI_TypeName(from: type)
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CData_CICustomPropertyProvider.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.GetIndexedProperty(pThis, _name.get(), _type.val, &resultAbi))
+                }
+            }
+            return __ABI_Microsoft_UI_Xaml_Data.ICustomPropertyWrapper.unwrapFrom(abi: result)
+        }
+
+        open func GetStringRepresentation() throws -> String {
+            var result: HSTRING?
+            defer {
+                WindowsDeleteString(result)
+            }
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CData_CICustomPropertyProvider.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.GetStringRepresentation(pThis, &result))
+            }
+            return .init(from: result)
+        }
+
+        open func get_Type() throws -> WinUI.TypeName {
+            var value: __x_ABI_CWindows_CUI_CXaml_CInterop_CTypeName = .init()
+            defer {
+                WinUI.TypeName.release(abi: value)
+            }
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CData_CICustomPropertyProvider.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Type(pThis, &value))
+            }
+            return .from(abi: value)
+        }
+
+    }
+
+    internal static nonisolated(unsafe) var ICustomPropertyProviderVTable: __x_ABI_CMicrosoft_CUI_CXaml_CData_CICustomPropertyProviderVtbl = .init(
+        QueryInterface: { ICustomPropertyProviderWrapper.queryInterface($0, $1, $2) },
+        AddRef: { ICustomPropertyProviderWrapper.addRef($0) },
+        Release: { ICustomPropertyProviderWrapper.release($0) },
+        GetIids: {
+            let size = MemoryLayout<WindowsFoundation.IID>.size
+            let iids = CoTaskMemAlloc(UInt64(size) * 3).assumingMemoryBound(to: WindowsFoundation.IID.self)
+            iids[0] = IUnknown.IID
+            iids[1] = IInspectable.IID
+            iids[2] = __ABI_Microsoft_UI_Xaml_Data.ICustomPropertyProviderWrapper.IID
+            $1!.pointee = 3
+            $2!.pointee = iids
+            return S_OK
+        },
+
+        GetRuntimeClassName: {
+            _ = $0
+            let hstring = try! HString("Microsoft.UI.Xaml.Data.ICustomPropertyProvider").detach()
+            $1!.pointee = hstring
+            return S_OK
+        },
+
+        GetTrustLevel: {
+            _ = $0
+            $1!.pointee = TrustLevel(rawValue: 0)
+            return S_OK
+        },
+
+        GetCustomProperty: {
+            do {
+                guard let __unwrapped__instance = ICustomPropertyProviderWrapper.tryUnwrapFrom(raw: $0) else { return E_INVALIDARG }
+                let name: String = .init(from: $1)
+                let result = try MainActor.assumeIsolated {
+                    try __unwrapped__instance.getCustomProperty(name)
+                }
+                let resultWrapper = __ABI_Microsoft_UI_Xaml_Data.ICustomPropertyWrapper(result)
+                resultWrapper?.copyTo($2)
+                return S_OK
+            } catch { return failWith(error: error) }
+        },
+
+        GetIndexedProperty: {
+            do {
+                guard let __unwrapped__instance = ICustomPropertyProviderWrapper.tryUnwrapFrom(raw: $0) else { return E_INVALIDARG }
+                let name: String = .init(from: $1)
+                let type: WinUI.TypeName = .from(abi: $2)
+                let result = try MainActor.assumeIsolated {
+                    try __unwrapped__instance.getIndexedProperty(name, type)
+                }
+                let resultWrapper = __ABI_Microsoft_UI_Xaml_Data.ICustomPropertyWrapper(result)
+                resultWrapper?.copyTo($3)
+                return S_OK
+            } catch { return failWith(error: error) }
+        },
+
+        GetStringRepresentation: {
+            do {
+                guard let __unwrapped__instance = ICustomPropertyProviderWrapper.tryUnwrapFrom(raw: $0) else { return E_INVALIDARG }
+                let result = try MainActor.assumeIsolated {
+                    try __unwrapped__instance.getStringRepresentation()
+                }
+                $1?.initialize(to: try! HString(result).detach())
+                return S_OK
+            } catch { return failWith(error: error) }
+        },
+
+        get_Type: {
+            guard let __unwrapped__instance = ICustomPropertyProviderWrapper.tryUnwrapFrom(raw: $0) else { return E_INVALIDARG }
+            let value = MainActor.assumeIsolated {
+                __unwrapped__instance.type
+            }
+            let _value = __ABI_Windows_UI_Xaml_Interop._ABI_TypeName(from: value)
+            	$1?.initialize(to: _value.detach())
+            return S_OK
+        }
+    )
+
+    public typealias ICustomPropertyProviderWrapper = InterfaceWrapperBase<__IMPL_Microsoft_UI_Xaml_Data.ICustomPropertyProviderBridge>
+}
+@_spi(WinRTInternal)
+public class ICustomPropertyProviderMaker: MakeFromAbi {
+    public typealias SwiftType = AnyICustomPropertyProvider
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        let swiftAbi: __ABI_Microsoft_UI_Xaml_Data.ICustomPropertyProvider = try! abi.QueryInterface()
+        return __IMPL_Microsoft_UI_Xaml_Data.ICustomPropertyProviderBridge.from(abi: RawPointer(swiftAbi))!
+    }
+}
 // MARK: - INotifyPropertyChanged
 
 /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.inotifypropertychanged)

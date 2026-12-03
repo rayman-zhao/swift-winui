@@ -586,6 +586,63 @@ extension WinUI.LightDismissOverlayMode {
 }
 extension WinUI.LightDismissOverlayMode: @retroactive Hashable, @retroactive Codable, @retroactive @unchecked Sendable {}
 
+// MARK: - LinedFlowLayoutItemsJustification
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.linedflowlayoutitemsjustification)
+public typealias LinedFlowLayoutItemsJustification = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CLinedFlowLayoutItemsJustification
+
+extension WinUI.LinedFlowLayoutItemsJustification {
+    public static var start : WinUI.LinedFlowLayoutItemsJustification {
+        __x_ABI_CMicrosoft_CUI_CXaml_CControls_CLinedFlowLayoutItemsJustification_Start
+    }
+    public static var center : WinUI.LinedFlowLayoutItemsJustification {
+        __x_ABI_CMicrosoft_CUI_CXaml_CControls_CLinedFlowLayoutItemsJustification_Center
+    }
+    public static var end : WinUI.LinedFlowLayoutItemsJustification {
+        __x_ABI_CMicrosoft_CUI_CXaml_CControls_CLinedFlowLayoutItemsJustification_End
+    }
+    public static var spaceAround : WinUI.LinedFlowLayoutItemsJustification {
+        __x_ABI_CMicrosoft_CUI_CXaml_CControls_CLinedFlowLayoutItemsJustification_SpaceAround
+    }
+    public static var spaceBetween : WinUI.LinedFlowLayoutItemsJustification {
+        __x_ABI_CMicrosoft_CUI_CXaml_CControls_CLinedFlowLayoutItemsJustification_SpaceBetween
+    }
+    public static var spaceEvenly : WinUI.LinedFlowLayoutItemsJustification {
+        __x_ABI_CMicrosoft_CUI_CXaml_CControls_CLinedFlowLayoutItemsJustification_SpaceEvenly
+    }
+}
+extension WinUI.LinedFlowLayoutItemsJustification: @retroactive Hashable, @retroactive Codable, @retroactive @unchecked Sendable {}
+
+// MARK: - LinedFlowLayoutItemsStretch
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.linedflowlayoutitemsstretch)
+public typealias LinedFlowLayoutItemsStretch = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CLinedFlowLayoutItemsStretch
+
+extension WinUI.LinedFlowLayoutItemsStretch {
+    public static var none : WinUI.LinedFlowLayoutItemsStretch {
+        __x_ABI_CMicrosoft_CUI_CXaml_CControls_CLinedFlowLayoutItemsStretch_None
+    }
+    public static var fill : WinUI.LinedFlowLayoutItemsStretch {
+        __x_ABI_CMicrosoft_CUI_CXaml_CControls_CLinedFlowLayoutItemsStretch_Fill
+    }
+}
+extension WinUI.LinedFlowLayoutItemsStretch: @retroactive Hashable, @retroactive Codable, @retroactive @unchecked Sendable {}
+
+// MARK: - ListPickerFlyoutSelectionMode
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.listpickerflyoutselectionmode)
+public typealias ListPickerFlyoutSelectionMode = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CListPickerFlyoutSelectionMode
+
+extension WinUI.ListPickerFlyoutSelectionMode {
+    public static var single : WinUI.ListPickerFlyoutSelectionMode {
+        __x_ABI_CMicrosoft_CUI_CXaml_CControls_CListPickerFlyoutSelectionMode_Single
+    }
+    public static var multiple : WinUI.ListPickerFlyoutSelectionMode {
+        __x_ABI_CMicrosoft_CUI_CXaml_CControls_CListPickerFlyoutSelectionMode_Multiple
+    }
+}
+extension WinUI.ListPickerFlyoutSelectionMode: @retroactive Hashable, @retroactive Codable, @retroactive @unchecked Sendable {}
+
 // MARK: - ListViewReorderMode
 
 /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.listviewreordermode)
@@ -796,6 +853,21 @@ extension WinUI.PanelScrollingDirection {
 }
 extension WinUI.PanelScrollingDirection: @retroactive Hashable, @retroactive Codable, @retroactive @unchecked Sendable {}
 
+// MARK: - ParallaxSourceOffsetKind
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.parallaxsourceoffsetkind)
+public typealias ParallaxSourceOffsetKind = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CParallaxSourceOffsetKind
+
+extension WinUI.ParallaxSourceOffsetKind {
+    public static var absolute : WinUI.ParallaxSourceOffsetKind {
+        __x_ABI_CMicrosoft_CUI_CXaml_CControls_CParallaxSourceOffsetKind_Absolute
+    }
+    public static var relative : WinUI.ParallaxSourceOffsetKind {
+        __x_ABI_CMicrosoft_CUI_CXaml_CControls_CParallaxSourceOffsetKind_Relative
+    }
+}
+extension WinUI.ParallaxSourceOffsetKind: @retroactive Hashable, @retroactive Codable, @retroactive @unchecked Sendable {}
+
 // MARK: - PasswordRevealMode
 
 /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.passwordrevealmode)
@@ -882,6 +954,21 @@ extension WinUI.PivotSlideInAnimationGroup {
     }
 }
 extension WinUI.PivotSlideInAnimationGroup: @retroactive Hashable, @retroactive Codable, @retroactive @unchecked Sendable {}
+
+// MARK: - PlayerAnimationOptimization
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.playeranimationoptimization)
+public typealias PlayerAnimationOptimization = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CPlayerAnimationOptimization
+
+extension WinUI.PlayerAnimationOptimization {
+    public static var latency : WinUI.PlayerAnimationOptimization {
+        __x_ABI_CMicrosoft_CUI_CXaml_CControls_CPlayerAnimationOptimization_Latency
+    }
+    public static var resources : WinUI.PlayerAnimationOptimization {
+        __x_ABI_CMicrosoft_CUI_CXaml_CControls_CPlayerAnimationOptimization_Resources
+    }
+}
+extension WinUI.PlayerAnimationOptimization: @retroactive Hashable, @retroactive Codable, @retroactive @unchecked Sendable {}
 
 // MARK: - RefreshPullDirection
 
@@ -2113,6 +2200,75 @@ extension WinUI.TreeViewSelectionMode {
 }
 extension WinUI.TreeViewSelectionMode: @retroactive Hashable, @retroactive Codable, @retroactive @unchecked Sendable {}
 
+// MARK: - TwoPaneViewMode
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.twopaneviewmode)
+public typealias TwoPaneViewMode = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CTwoPaneViewMode
+
+extension WinUI.TwoPaneViewMode {
+    public static var singlePane : WinUI.TwoPaneViewMode {
+        __x_ABI_CMicrosoft_CUI_CXaml_CControls_CTwoPaneViewMode_SinglePane
+    }
+    public static var wide : WinUI.TwoPaneViewMode {
+        __x_ABI_CMicrosoft_CUI_CXaml_CControls_CTwoPaneViewMode_Wide
+    }
+    public static var tall : WinUI.TwoPaneViewMode {
+        __x_ABI_CMicrosoft_CUI_CXaml_CControls_CTwoPaneViewMode_Tall
+    }
+}
+extension WinUI.TwoPaneViewMode: @retroactive Hashable, @retroactive Codable, @retroactive @unchecked Sendable {}
+
+// MARK: - TwoPaneViewPriority
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.twopaneviewpriority)
+public typealias TwoPaneViewPriority = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CTwoPaneViewPriority
+
+extension WinUI.TwoPaneViewPriority {
+    public static var pane1 : WinUI.TwoPaneViewPriority {
+        __x_ABI_CMicrosoft_CUI_CXaml_CControls_CTwoPaneViewPriority_Pane1
+    }
+    public static var pane2 : WinUI.TwoPaneViewPriority {
+        __x_ABI_CMicrosoft_CUI_CXaml_CControls_CTwoPaneViewPriority_Pane2
+    }
+}
+extension WinUI.TwoPaneViewPriority: @retroactive Hashable, @retroactive Codable, @retroactive @unchecked Sendable {}
+
+// MARK: - TwoPaneViewTallModeConfiguration
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.twopaneviewtallmodeconfiguration)
+public typealias TwoPaneViewTallModeConfiguration = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CTwoPaneViewTallModeConfiguration
+
+extension WinUI.TwoPaneViewTallModeConfiguration {
+    public static var singlePane : WinUI.TwoPaneViewTallModeConfiguration {
+        __x_ABI_CMicrosoft_CUI_CXaml_CControls_CTwoPaneViewTallModeConfiguration_SinglePane
+    }
+    public static var topBottom : WinUI.TwoPaneViewTallModeConfiguration {
+        __x_ABI_CMicrosoft_CUI_CXaml_CControls_CTwoPaneViewTallModeConfiguration_TopBottom
+    }
+    public static var bottomTop : WinUI.TwoPaneViewTallModeConfiguration {
+        __x_ABI_CMicrosoft_CUI_CXaml_CControls_CTwoPaneViewTallModeConfiguration_BottomTop
+    }
+}
+extension WinUI.TwoPaneViewTallModeConfiguration: @retroactive Hashable, @retroactive Codable, @retroactive @unchecked Sendable {}
+
+// MARK: - TwoPaneViewWideModeConfiguration
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.twopaneviewwidemodeconfiguration)
+public typealias TwoPaneViewWideModeConfiguration = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CTwoPaneViewWideModeConfiguration
+
+extension WinUI.TwoPaneViewWideModeConfiguration {
+    public static var singlePane : WinUI.TwoPaneViewWideModeConfiguration {
+        __x_ABI_CMicrosoft_CUI_CXaml_CControls_CTwoPaneViewWideModeConfiguration_SinglePane
+    }
+    public static var leftRight : WinUI.TwoPaneViewWideModeConfiguration {
+        __x_ABI_CMicrosoft_CUI_CXaml_CControls_CTwoPaneViewWideModeConfiguration_LeftRight
+    }
+    public static var rightLeft : WinUI.TwoPaneViewWideModeConfiguration {
+        __x_ABI_CMicrosoft_CUI_CXaml_CControls_CTwoPaneViewWideModeConfiguration_RightLeft
+    }
+}
+extension WinUI.TwoPaneViewWideModeConfiguration: @retroactive Hashable, @retroactive Codable, @retroactive @unchecked Sendable {}
+
 // MARK: - UniformGridLayoutItemsJustification
 
 /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.uniformgridlayoutitemsjustification)
@@ -2157,6 +2313,21 @@ extension WinUI.UniformGridLayoutItemsStretch {
     }
 }
 extension WinUI.UniformGridLayoutItemsStretch: @retroactive Hashable, @retroactive Codable, @retroactive @unchecked Sendable {}
+
+// MARK: - VirtualizationMode
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.virtualizationmode)
+public typealias VirtualizationMode = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CVirtualizationMode
+
+extension WinUI.VirtualizationMode {
+    public static var standard : WinUI.VirtualizationMode {
+        __x_ABI_CMicrosoft_CUI_CXaml_CControls_CVirtualizationMode_Standard
+    }
+    public static var recycling : WinUI.VirtualizationMode {
+        __x_ABI_CMicrosoft_CUI_CXaml_CControls_CVirtualizationMode_Recycling
+    }
+}
+extension WinUI.VirtualizationMode: @retroactive Hashable, @retroactive Codable, @retroactive @unchecked Sendable {}
 
 // MARK: - ZoomMode
 
@@ -2235,6 +2406,74 @@ extension __ABI_Microsoft_UI_Xaml_Controls {
 public extension WinRTDelegateBridge where CABI == __x_ABI_CMicrosoft_CUI_CXaml_CControls_CICalendarViewDayItemChangingEventHandler {
     static func makeAbi() -> CABI {
         let vtblPtr = withUnsafeMutablePointer(to: &__ABI_Microsoft_UI_Xaml_Controls.CalendarViewDayItemChangingEventHandlerVTable) { $0 }
+        return .init(lpVtbl:vtblPtr)
+    }
+}
+
+// MARK: - CleanUpVirtualizedItemEventHandler
+
+public typealias CleanUpVirtualizedItemEventHandler = @MainActor (Any?, CleanUpVirtualizedItemEventArgs?) throws -> ()
+
+// MARK: - CleanUpVirtualizedItemEventHandler Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Controls {
+    public class CleanUpVirtualizedItemEventHandlerBridge : WinRTDelegateBridge {
+        public typealias Handler = CleanUpVirtualizedItemEventHandler
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CICleanUpVirtualizedItemEventHandler
+        public typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.CleanUpVirtualizedItemEventHandler
+
+        public static func from(abi: consuming ComPtr<CABI>?) -> Handler? {
+            guard let abi = abi else { return nil }
+            let _default = SwiftABI(abi)
+            let handler: Handler = { (sender, e) in
+                try _default.Invoke(sender, e)
+            }
+            return handler
+        }
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Controls {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CICleanUpVirtualizedItemEventHandler: WindowsFoundation.IID = .init(
+        Data1: 0xDA6960DE, Data2: 0x89FF, Data3: 0x575F, Data4: ( 0x93,0x2F,0x02,0x3F,0x6F,0xC1,0xF9,0x92 ) // DA6960DE-89FF-575F-932F-023F6FC1F992
+    ) 
+
+    public class CleanUpVirtualizedItemEventHandler: WindowsFoundation.IUnknown, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CICleanUpVirtualizedItemEventHandler }
+
+        open func Invoke(_ sender: Any?, _ e: WinUI.CleanUpVirtualizedItemEventArgs?) throws {
+            let senderWrapper = __ABI_.AnyWrapper(sender)
+            let _sender = try! senderWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CICleanUpVirtualizedItemEventHandler.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.Invoke(pThis, _sender, RawPointer(e)))
+            }
+        }
+
+    }
+
+
+    typealias CleanUpVirtualizedItemEventHandlerWrapper = InterfaceWrapperBase<__IMPL_Microsoft_UI_Xaml_Controls.CleanUpVirtualizedItemEventHandlerBridge>
+    internal static nonisolated(unsafe) var CleanUpVirtualizedItemEventHandlerVTable: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CICleanUpVirtualizedItemEventHandlerVtbl = .init(
+        QueryInterface: { CleanUpVirtualizedItemEventHandlerWrapper.queryInterface($0, $1, $2) },
+        AddRef: { CleanUpVirtualizedItemEventHandlerWrapper.addRef($0) },
+        Release: { CleanUpVirtualizedItemEventHandlerWrapper.release($0) },
+        Invoke: {
+            do {
+                guard let __unwrapped__instance = CleanUpVirtualizedItemEventHandlerWrapper.tryUnwrapFrom(raw: $0) else { return E_INVALIDARG }
+                nonisolated(unsafe) let sender: Any? = __ABI_.AnyWrapper.unwrapFrom(abi: ComPtr($1))
+                let e: WinUI.CleanUpVirtualizedItemEventArgs? = __IMPL_Microsoft_UI_Xaml_Controls.CleanUpVirtualizedItemEventArgsBridge.from(abi: ComPtr($2))
+                try MainActor.assumeIsolated {
+                    try __unwrapped__instance(sender, e)
+                }
+                return S_OK
+            } catch { return failWith(error: error) }
+        }
+    )
+}
+public extension WinRTDelegateBridge where CABI == __x_ABI_CMicrosoft_CUI_CXaml_CControls_CICleanUpVirtualizedItemEventHandler {
+    static func makeAbi() -> CABI {
+        let vtblPtr = withUnsafeMutablePointer(to: &__ABI_Microsoft_UI_Xaml_Controls.CleanUpVirtualizedItemEventHandlerVTable) { $0 }
         return .init(lpVtbl:vtblPtr)
     }
 }
@@ -2375,6 +2614,74 @@ public extension WinRTDelegateBridge where CABI == __x_ABI_CMicrosoft_CUI_CXaml_
     }
 }
 
+// MARK: - HubSectionHeaderClickEventHandler
+
+public typealias HubSectionHeaderClickEventHandler = @MainActor (Any?, HubSectionHeaderClickEventArgs?) throws -> ()
+
+// MARK: - HubSectionHeaderClickEventHandler Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Controls {
+    public class HubSectionHeaderClickEventHandlerBridge : WinRTDelegateBridge {
+        public typealias Handler = HubSectionHeaderClickEventHandler
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIHubSectionHeaderClickEventHandler
+        public typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.HubSectionHeaderClickEventHandler
+
+        public static func from(abi: consuming ComPtr<CABI>?) -> Handler? {
+            guard let abi = abi else { return nil }
+            let _default = SwiftABI(abi)
+            let handler: Handler = { (sender, e) in
+                try _default.Invoke(sender, e)
+            }
+            return handler
+        }
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Controls {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIHubSectionHeaderClickEventHandler: WindowsFoundation.IID = .init(
+        Data1: 0xF69971DA, Data2: 0x162F, Data3: 0x51EC, Data4: ( 0x9F,0xD9,0x37,0xF9,0xB5,0x7A,0x68,0xF9 ) // F69971DA-162F-51EC-9FD9-37F9B57A68F9
+    ) 
+
+    public class HubSectionHeaderClickEventHandler: WindowsFoundation.IUnknown, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIHubSectionHeaderClickEventHandler }
+
+        open func Invoke(_ sender: Any?, _ e: WinUI.HubSectionHeaderClickEventArgs?) throws {
+            let senderWrapper = __ABI_.AnyWrapper(sender)
+            let _sender = try! senderWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIHubSectionHeaderClickEventHandler.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.Invoke(pThis, _sender, RawPointer(e)))
+            }
+        }
+
+    }
+
+
+    typealias HubSectionHeaderClickEventHandlerWrapper = InterfaceWrapperBase<__IMPL_Microsoft_UI_Xaml_Controls.HubSectionHeaderClickEventHandlerBridge>
+    internal static nonisolated(unsafe) var HubSectionHeaderClickEventHandlerVTable: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIHubSectionHeaderClickEventHandlerVtbl = .init(
+        QueryInterface: { HubSectionHeaderClickEventHandlerWrapper.queryInterface($0, $1, $2) },
+        AddRef: { HubSectionHeaderClickEventHandlerWrapper.addRef($0) },
+        Release: { HubSectionHeaderClickEventHandlerWrapper.release($0) },
+        Invoke: {
+            do {
+                guard let __unwrapped__instance = HubSectionHeaderClickEventHandlerWrapper.tryUnwrapFrom(raw: $0) else { return E_INVALIDARG }
+                nonisolated(unsafe) let sender: Any? = __ABI_.AnyWrapper.unwrapFrom(abi: ComPtr($1))
+                let e: WinUI.HubSectionHeaderClickEventArgs? = __IMPL_Microsoft_UI_Xaml_Controls.HubSectionHeaderClickEventArgsBridge.from(abi: ComPtr($2))
+                try MainActor.assumeIsolated {
+                    try __unwrapped__instance(sender, e)
+                }
+                return S_OK
+            } catch { return failWith(error: error) }
+        }
+    )
+}
+public extension WinRTDelegateBridge where CABI == __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIHubSectionHeaderClickEventHandler {
+    static func makeAbi() -> CABI {
+        let vtblPtr = withUnsafeMutablePointer(to: &__ABI_Microsoft_UI_Xaml_Controls.HubSectionHeaderClickEventHandlerVTable) { $0 }
+        return .init(lpVtbl:vtblPtr)
+    }
+}
+
 // MARK: - ItemClickEventHandler
 
 public typealias ItemClickEventHandler = @MainActor (Any?, ItemClickEventArgs?) throws -> ()
@@ -2439,6 +2746,218 @@ extension __ABI_Microsoft_UI_Xaml_Controls {
 public extension WinRTDelegateBridge where CABI == __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIItemClickEventHandler {
     static func makeAbi() -> CABI {
         let vtblPtr = withUnsafeMutablePointer(to: &__ABI_Microsoft_UI_Xaml_Controls.ItemClickEventHandlerVTable) { $0 }
+        return .init(lpVtbl:vtblPtr)
+    }
+}
+
+// MARK: - ListViewItemToKeyHandler
+
+public typealias ListViewItemToKeyHandler = @MainActor (Any?) throws -> String
+
+// MARK: - ListViewItemToKeyHandler Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Controls {
+    public class ListViewItemToKeyHandlerBridge : WinRTDelegateBridge {
+        public typealias Handler = ListViewItemToKeyHandler
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIListViewItemToKeyHandler
+        public typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.ListViewItemToKeyHandler
+
+        public static func from(abi: consuming ComPtr<CABI>?) -> Handler? {
+            guard let abi = abi else { return nil }
+            let _default = SwiftABI(abi)
+            let handler: Handler = { (item) in
+                try _default.Invoke(item)
+            }
+            return handler
+        }
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Controls {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIListViewItemToKeyHandler: WindowsFoundation.IID = .init(
+        Data1: 0x2A47F009, Data2: 0x91FC, Data3: 0x54CE, Data4: ( 0x98,0x61,0x34,0x4E,0x80,0xF7,0xE9,0xD7 ) // 2A47F009-91FC-54CE-9861-344E80F7E9D7
+    ) 
+
+    public class ListViewItemToKeyHandler: WindowsFoundation.IUnknown, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIListViewItemToKeyHandler }
+
+        open func Invoke(_ item: Any?) throws -> String {
+            var result: HSTRING?
+            defer {
+                WindowsDeleteString(result)
+            }
+            let itemWrapper = __ABI_.AnyWrapper(item)
+            let _item = try! itemWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIListViewItemToKeyHandler.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.Invoke(pThis, _item, &result))
+            }
+            return .init(from: result)
+        }
+
+    }
+
+
+    typealias ListViewItemToKeyHandlerWrapper = InterfaceWrapperBase<__IMPL_Microsoft_UI_Xaml_Controls.ListViewItemToKeyHandlerBridge>
+    internal static nonisolated(unsafe) var ListViewItemToKeyHandlerVTable: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIListViewItemToKeyHandlerVtbl = .init(
+        QueryInterface: { ListViewItemToKeyHandlerWrapper.queryInterface($0, $1, $2) },
+        AddRef: { ListViewItemToKeyHandlerWrapper.addRef($0) },
+        Release: { ListViewItemToKeyHandlerWrapper.release($0) },
+        Invoke: {
+            do {
+                guard let __unwrapped__instance = ListViewItemToKeyHandlerWrapper.tryUnwrapFrom(raw: $0) else { return E_INVALIDARG }
+                nonisolated(unsafe) let item: Any? = __ABI_.AnyWrapper.unwrapFrom(abi: ComPtr($1))
+                let result = try MainActor.assumeIsolated {
+                    try __unwrapped__instance(item)
+                }
+                $2?.initialize(to: try! HString(result).detach())
+                return S_OK
+            } catch { return failWith(error: error) }
+        }
+    )
+}
+public extension WinRTDelegateBridge where CABI == __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIListViewItemToKeyHandler {
+    static func makeAbi() -> CABI {
+        let vtblPtr = withUnsafeMutablePointer(to: &__ABI_Microsoft_UI_Xaml_Controls.ListViewItemToKeyHandlerVTable) { $0 }
+        return .init(lpVtbl:vtblPtr)
+    }
+}
+
+// MARK: - ListViewKeyToItemHandler
+
+public typealias ListViewKeyToItemHandler = @MainActor (String) throws -> WindowsFoundation.AnyIAsyncOperation<Any?>?
+
+// MARK: - ListViewKeyToItemHandler Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Controls {
+    public class ListViewKeyToItemHandlerBridge : WinRTDelegateBridge {
+        public typealias Handler = ListViewKeyToItemHandler
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIListViewKeyToItemHandler
+        public typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.ListViewKeyToItemHandler
+
+        public static func from(abi: consuming ComPtr<CABI>?) -> Handler? {
+            guard let abi = abi else { return nil }
+            let _default = SwiftABI(abi)
+            let handler: Handler = { (key) in
+                try _default.Invoke(key)
+            }
+            return handler
+        }
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Controls {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIListViewKeyToItemHandler: WindowsFoundation.IID = .init(
+        Data1: 0x46C8E78E, Data2: 0xB948, Data3: 0x5EF3, Data4: ( 0xB8,0x45,0xB2,0x78,0xB5,0x91,0x8B,0xA9 ) // 46C8E78E-B948-5EF3-B845-B278B5918BA9
+    ) 
+
+    public class ListViewKeyToItemHandler: WindowsFoundation.IUnknown, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIListViewKeyToItemHandler }
+
+        open func Invoke(_ key: String) throws -> WindowsFoundation.AnyIAsyncOperation<Any?>? {
+            let (operation) = try ComPtrs.initialize { operationAbi in
+                let _key = try! HString(key)
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIListViewKeyToItemHandler.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.Invoke(pThis, _key.get(), &operationAbi))
+                }
+            }
+            return WinUI.__x_ABI_C__FIAsyncOperation_1_IInspectableWrapper.unwrapFrom(abi: operation)
+        }
+
+    }
+
+
+    typealias ListViewKeyToItemHandlerWrapper = InterfaceWrapperBase<__IMPL_Microsoft_UI_Xaml_Controls.ListViewKeyToItemHandlerBridge>
+    internal static nonisolated(unsafe) var ListViewKeyToItemHandlerVTable: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIListViewKeyToItemHandlerVtbl = .init(
+        QueryInterface: { ListViewKeyToItemHandlerWrapper.queryInterface($0, $1, $2) },
+        AddRef: { ListViewKeyToItemHandlerWrapper.addRef($0) },
+        Release: { ListViewKeyToItemHandlerWrapper.release($0) },
+        Invoke: {
+            do {
+                guard let __unwrapped__instance = ListViewKeyToItemHandlerWrapper.tryUnwrapFrom(raw: $0) else { return E_INVALIDARG }
+                let key: String = .init(from: $1)
+                let operation = try MainActor.assumeIsolated {
+                    try __unwrapped__instance(key)
+                }
+                let operationWrapper = WinUI.__x_ABI_C__FIAsyncOperation_1_IInspectableWrapper(operation)
+                operationWrapper?.copyTo($2)
+                return S_OK
+            } catch { return failWith(error: error) }
+        }
+    )
+}
+public extension WinRTDelegateBridge where CABI == __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIListViewKeyToItemHandler {
+    static func makeAbi() -> CABI {
+        let vtblPtr = withUnsafeMutablePointer(to: &__ABI_Microsoft_UI_Xaml_Controls.ListViewKeyToItemHandlerVTable) { $0 }
+        return .init(lpVtbl:vtblPtr)
+    }
+}
+
+// MARK: - SectionsInViewChangedEventHandler
+
+public typealias SectionsInViewChangedEventHandler = @MainActor (Any?, SectionsInViewChangedEventArgs?) throws -> ()
+
+// MARK: - SectionsInViewChangedEventHandler Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Controls {
+    public class SectionsInViewChangedEventHandlerBridge : WinRTDelegateBridge {
+        public typealias Handler = SectionsInViewChangedEventHandler
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CISectionsInViewChangedEventHandler
+        public typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.SectionsInViewChangedEventHandler
+
+        public static func from(abi: consuming ComPtr<CABI>?) -> Handler? {
+            guard let abi = abi else { return nil }
+            let _default = SwiftABI(abi)
+            let handler: Handler = { (sender, e) in
+                try _default.Invoke(sender, e)
+            }
+            return handler
+        }
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Controls {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CISectionsInViewChangedEventHandler: WindowsFoundation.IID = .init(
+        Data1: 0x830D582C, Data2: 0x80FB, Data3: 0x5AEA, Data4: ( 0xBC,0xB2,0xF1,0x51,0x74,0x0F,0xF7,0x92 ) // 830D582C-80FB-5AEA-BCB2-F151740FF792
+    ) 
+
+    public class SectionsInViewChangedEventHandler: WindowsFoundation.IUnknown, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CISectionsInViewChangedEventHandler }
+
+        open func Invoke(_ sender: Any?, _ e: WinUI.SectionsInViewChangedEventArgs?) throws {
+            let senderWrapper = __ABI_.AnyWrapper(sender)
+            let _sender = try! senderWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CISectionsInViewChangedEventHandler.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.Invoke(pThis, _sender, RawPointer(e)))
+            }
+        }
+
+    }
+
+
+    typealias SectionsInViewChangedEventHandlerWrapper = InterfaceWrapperBase<__IMPL_Microsoft_UI_Xaml_Controls.SectionsInViewChangedEventHandlerBridge>
+    internal static nonisolated(unsafe) var SectionsInViewChangedEventHandlerVTable: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CISectionsInViewChangedEventHandlerVtbl = .init(
+        QueryInterface: { SectionsInViewChangedEventHandlerWrapper.queryInterface($0, $1, $2) },
+        AddRef: { SectionsInViewChangedEventHandlerWrapper.addRef($0) },
+        Release: { SectionsInViewChangedEventHandlerWrapper.release($0) },
+        Invoke: {
+            do {
+                guard let __unwrapped__instance = SectionsInViewChangedEventHandlerWrapper.tryUnwrapFrom(raw: $0) else { return E_INVALIDARG }
+                nonisolated(unsafe) let sender: Any? = __ABI_.AnyWrapper.unwrapFrom(abi: ComPtr($1))
+                let e: WinUI.SectionsInViewChangedEventArgs? = __IMPL_Microsoft_UI_Xaml_Controls.SectionsInViewChangedEventArgsBridge.from(abi: ComPtr($2))
+                try MainActor.assumeIsolated {
+                    try __unwrapped__instance(sender, e)
+                }
+                return S_OK
+            } catch { return failWith(error: error) }
+        }
+    )
+}
+public extension WinRTDelegateBridge where CABI == __x_ABI_CMicrosoft_CUI_CXaml_CControls_CISectionsInViewChangedEventHandler {
+    static func makeAbi() -> CABI {
+        let vtblPtr = withUnsafeMutablePointer(to: &__ABI_Microsoft_UI_Xaml_Controls.SectionsInViewChangedEventHandlerVTable) { $0 }
         return .init(lpVtbl:vtblPtr)
     }
 }
@@ -2715,6 +3234,792 @@ public extension WinRTDelegateBridge where CABI == __x_ABI_CMicrosoft_CUI_CXaml_
     }
 }
 
+// MARK: - IAnimatedVisual
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.ianimatedvisual)
+@MainActor public protocol IAnimatedVisual : WindowsFoundation.IClosable {
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.ianimatedvisual.duration)
+    var duration: WindowsFoundation.TimeSpan { get }
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.ianimatedvisual.rootvisual)
+    var rootVisual: WinAppSDK.Visual! { get }
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.ianimatedvisual.size)
+    var size: WindowsFoundation.Vector2 { get }
+}
+
+extension IAnimatedVisual {
+    public nonisolated func queryInterface(_ iid: WindowsFoundation.IID) -> IUnknownRef? {
+        switch iid {
+            case __ABI_Microsoft_UI_Xaml_Controls.IAnimatedVisualWrapper.IID:
+                let wrapper = __ABI_Microsoft_UI_Xaml_Controls.IAnimatedVisualWrapper(self)
+                return wrapper!.queryInterface(iid)
+            case __ABI_Windows_Foundation.IClosableWrapper.IID:
+                let wrapper = __ABI_Windows_Foundation.IClosableWrapper(self)
+                return wrapper!.queryInterface(iid)
+            default: return nil
+        }
+    }
+}
+public typealias AnyIAnimatedVisual = any IAnimatedVisual
+
+// MARK: - IAnimatedVisual Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Controls {
+    public enum IAnimatedVisualBridge : AbiInterfaceBridge {
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedVisual
+        public typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IAnimatedVisual
+        public typealias SwiftProjection = AnyIAnimatedVisual
+        public static func from(abi: consuming ComPtr<CABI>?) -> SwiftProjection? {
+            guard let abi = abi else { return nil }
+            return IAnimatedVisualImpl(abi)
+        }
+
+        public static func makeAbi() -> CABI {
+            let vtblPtr = withUnsafeMutablePointer(to: &__ABI_Microsoft_UI_Xaml_Controls.IAnimatedVisualVTable) { $0 }
+            return .init(lpVtbl: vtblPtr)
+        }
+    }
+
+    fileprivate class IAnimatedVisualImpl: IAnimatedVisual, WinRTAbiImpl, @unchecked Sendable {
+        fileprivate typealias Bridge = IAnimatedVisualBridge
+        fileprivate let _default: Bridge.SwiftABI
+        fileprivate nonisolated var thisPtr: WindowsFoundation.IInspectable { _default }
+        nonisolated fileprivate init(_ fromAbi: consuming ComPtr<Bridge.CABI>) {
+            _default = Bridge.SwiftABI(fromAbi)
+        }
+
+        /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.ianimatedvisual.duration)
+        fileprivate var duration : WindowsFoundation.TimeSpan {
+            get { try! _default.get_Duration() }
+        }
+
+        /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.ianimatedvisual.rootvisual)
+        fileprivate var rootVisual : WinAppSDK.Visual! {
+            get { try! _default.get_RootVisual() }
+        }
+
+        /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.ianimatedvisual.size)
+        fileprivate var size : WindowsFoundation.Vector2 {
+            get { try! _default.get_Size() }
+        }
+
+        private nonisolated(unsafe) lazy var _IClosable: __ABI_Windows_Foundation.IClosable! = getInterfaceForCaching()
+        /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.ianimatedvisual.close)
+        fileprivate nonisolated func close() throws {
+            try _IClosable.Close()
+        }
+
+    }
+
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Controls {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedVisual: WindowsFoundation.IID = .init(
+        Data1: 0x645FF609, Data2: 0xFD6B, Data3: 0x5FEF, Data4: ( 0xBD,0xC0,0x9C,0x34,0xEF,0xF3,0x3C,0x64 ) // 645FF609-FD6B-5FEF-BDC0-9C34EFF33C64
+    ) 
+
+    public class IAnimatedVisual: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedVisual }
+
+        open func get_RootVisual() throws -> WinAppSDK.Visual? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedVisual.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_RootVisual(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Composition.VisualBridge.from(abi: value)
+        }
+
+        open func get_Size() throws -> WindowsFoundation.Vector2 {
+            var value: __x_ABI_CWindows_CFoundation_CNumerics_CVector2 = .init()
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedVisual.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Size(pThis, &value))
+            }
+            return .from(abi: value)
+        }
+
+        open func get_Duration() throws -> WindowsFoundation.TimeSpan {
+            var value: __x_ABI_CWindows_CFoundation_CTimeSpan = .init()
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedVisual.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Duration(pThis, &value))
+            }
+            return .from(abi: value)
+        }
+
+    }
+
+    internal static nonisolated(unsafe) var IAnimatedVisualVTable: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedVisualVtbl = .init(
+        QueryInterface: { IAnimatedVisualWrapper.queryInterface($0, $1, $2) },
+        AddRef: { IAnimatedVisualWrapper.addRef($0) },
+        Release: { IAnimatedVisualWrapper.release($0) },
+        GetIids: {
+            let size = MemoryLayout<WindowsFoundation.IID>.size
+            let iids = CoTaskMemAlloc(UInt64(size) * 4).assumingMemoryBound(to: WindowsFoundation.IID.self)
+            iids[0] = IUnknown.IID
+            iids[1] = IInspectable.IID
+            iids[2] = __ABI_Microsoft_UI_Xaml_Controls.IAnimatedVisualWrapper.IID
+            iids[3] = __ABI_Windows_Foundation.IClosableWrapper.IID
+            $1!.pointee = 4
+            $2!.pointee = iids
+            return S_OK
+        },
+
+        GetRuntimeClassName: {
+            _ = $0
+            let hstring = try! HString("Microsoft.UI.Xaml.Controls.IAnimatedVisual").detach()
+            $1!.pointee = hstring
+            return S_OK
+        },
+
+        GetTrustLevel: {
+            _ = $0
+            $1!.pointee = TrustLevel(rawValue: 0)
+            return S_OK
+        },
+
+        get_RootVisual: {
+            guard let __unwrapped__instance = IAnimatedVisualWrapper.tryUnwrapFrom(raw: $0) else { return E_INVALIDARG }
+            let value = MainActor.assumeIsolated {
+                __unwrapped__instance.rootVisual
+            }
+            value?.copyTo($1)
+            return S_OK
+        },
+
+        get_Size: {
+            guard let __unwrapped__instance = IAnimatedVisualWrapper.tryUnwrapFrom(raw: $0) else { return E_INVALIDARG }
+            let value = MainActor.assumeIsolated {
+                __unwrapped__instance.size
+            }
+            $1?.initialize(to: .from(swift: value))
+            return S_OK
+        },
+
+        get_Duration: {
+            guard let __unwrapped__instance = IAnimatedVisualWrapper.tryUnwrapFrom(raw: $0) else { return E_INVALIDARG }
+            let value = MainActor.assumeIsolated {
+                __unwrapped__instance.duration
+            }
+            $1?.initialize(to: .from(swift: value))
+            return S_OK
+        }
+    )
+
+    public typealias IAnimatedVisualWrapper = InterfaceWrapperBase<__IMPL_Microsoft_UI_Xaml_Controls.IAnimatedVisualBridge>
+}
+@_spi(WinRTInternal)
+public class IAnimatedVisualMaker: MakeFromAbi {
+    public typealias SwiftType = AnyIAnimatedVisual
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        let swiftAbi: __ABI_Microsoft_UI_Xaml_Controls.IAnimatedVisual = try! abi.QueryInterface()
+        return __IMPL_Microsoft_UI_Xaml_Controls.IAnimatedVisualBridge.from(abi: RawPointer(swiftAbi))!
+    }
+}
+// MARK: - IAnimatedVisual2
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.ianimatedvisual2)
+@MainActor public protocol IAnimatedVisual2 : WindowsFoundation.IClosable, IAnimatedVisual {
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.ianimatedvisual2.createanimations)
+    func createAnimations() throws
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.ianimatedvisual2.destroyanimations)
+    func destroyAnimations() throws
+}
+
+extension IAnimatedVisual2 {
+    public nonisolated func queryInterface(_ iid: WindowsFoundation.IID) -> IUnknownRef? {
+        switch iid {
+            case __ABI_Microsoft_UI_Xaml_Controls.IAnimatedVisual2Wrapper.IID:
+                let wrapper = __ABI_Microsoft_UI_Xaml_Controls.IAnimatedVisual2Wrapper(self)
+                return wrapper!.queryInterface(iid)
+            case __ABI_Windows_Foundation.IClosableWrapper.IID:
+                let wrapper = __ABI_Windows_Foundation.IClosableWrapper(self)
+                return wrapper!.queryInterface(iid)
+            case __ABI_Microsoft_UI_Xaml_Controls.IAnimatedVisualWrapper.IID:
+                let wrapper = __ABI_Microsoft_UI_Xaml_Controls.IAnimatedVisualWrapper(self)
+                return wrapper!.queryInterface(iid)
+            default: return nil
+        }
+    }
+}
+public typealias AnyIAnimatedVisual2 = any IAnimatedVisual2
+
+// MARK: - IAnimatedVisual2 Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Controls {
+    public enum IAnimatedVisual2Bridge : AbiInterfaceBridge {
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedVisual2
+        public typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IAnimatedVisual2
+        public typealias SwiftProjection = AnyIAnimatedVisual2
+        public static func from(abi: consuming ComPtr<CABI>?) -> SwiftProjection? {
+            guard let abi = abi else { return nil }
+            return IAnimatedVisual2Impl(abi)
+        }
+
+        public static func makeAbi() -> CABI {
+            let vtblPtr = withUnsafeMutablePointer(to: &__ABI_Microsoft_UI_Xaml_Controls.IAnimatedVisual2VTable) { $0 }
+            return .init(lpVtbl: vtblPtr)
+        }
+    }
+
+    fileprivate class IAnimatedVisual2Impl: IAnimatedVisual2, WinRTAbiImpl, @unchecked Sendable {
+        fileprivate typealias Bridge = IAnimatedVisual2Bridge
+        fileprivate let _default: Bridge.SwiftABI
+        fileprivate nonisolated var thisPtr: WindowsFoundation.IInspectable { _default }
+        nonisolated fileprivate init(_ fromAbi: consuming ComPtr<Bridge.CABI>) {
+            _default = Bridge.SwiftABI(fromAbi)
+        }
+
+        /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.ianimatedvisual2.createanimations)
+        fileprivate func createAnimations() throws {
+            try _default.CreateAnimations()
+        }
+
+        /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.ianimatedvisual2.destroyanimations)
+        fileprivate func destroyAnimations() throws {
+            try _default.DestroyAnimations()
+        }
+
+        private nonisolated(unsafe) lazy var _IClosable: __ABI_Windows_Foundation.IClosable! = getInterfaceForCaching()
+        /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.ianimatedvisual2.close)
+        fileprivate nonisolated func close() throws {
+            try _IClosable.Close()
+        }
+
+        private nonisolated(unsafe) lazy var _IAnimatedVisual: __ABI_Microsoft_UI_Xaml_Controls.IAnimatedVisual! = getInterfaceForCaching()
+        /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.ianimatedvisual2.duration)
+        fileprivate var duration : WindowsFoundation.TimeSpan {
+            get { try! _IAnimatedVisual.get_Duration() }
+        }
+
+        /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.ianimatedvisual2.rootvisual)
+        fileprivate var rootVisual : WinAppSDK.Visual! {
+            get { try! _IAnimatedVisual.get_RootVisual() }
+        }
+
+        /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.ianimatedvisual2.size)
+        fileprivate var size : WindowsFoundation.Vector2 {
+            get { try! _IAnimatedVisual.get_Size() }
+        }
+
+    }
+
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Controls {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedVisual2: WindowsFoundation.IID = .init(
+        Data1: 0x763A3F0B, Data2: 0x95CC, Data3: 0x59EF, Data4: ( 0x98,0x90,0x14,0x78,0x68,0x59,0x9D,0xE9 ) // 763A3F0B-95CC-59EF-9890-147868599DE9
+    ) 
+
+    public class IAnimatedVisual2: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedVisual2 }
+
+        open func CreateAnimations() throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedVisual2.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.CreateAnimations(pThis))
+            }
+        }
+
+        open func DestroyAnimations() throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedVisual2.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.DestroyAnimations(pThis))
+            }
+        }
+
+    }
+
+    internal static nonisolated(unsafe) var IAnimatedVisual2VTable: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedVisual2Vtbl = .init(
+        QueryInterface: { IAnimatedVisual2Wrapper.queryInterface($0, $1, $2) },
+        AddRef: { IAnimatedVisual2Wrapper.addRef($0) },
+        Release: { IAnimatedVisual2Wrapper.release($0) },
+        GetIids: {
+            let size = MemoryLayout<WindowsFoundation.IID>.size
+            let iids = CoTaskMemAlloc(UInt64(size) * 5).assumingMemoryBound(to: WindowsFoundation.IID.self)
+            iids[0] = IUnknown.IID
+            iids[1] = IInspectable.IID
+            iids[2] = __ABI_Microsoft_UI_Xaml_Controls.IAnimatedVisual2Wrapper.IID
+            iids[3] = __ABI_Windows_Foundation.IClosableWrapper.IID
+            iids[4] = __ABI_Microsoft_UI_Xaml_Controls.IAnimatedVisualWrapper.IID
+            $1!.pointee = 5
+            $2!.pointee = iids
+            return S_OK
+        },
+
+        GetRuntimeClassName: {
+            _ = $0
+            let hstring = try! HString("Microsoft.UI.Xaml.Controls.IAnimatedVisual2").detach()
+            $1!.pointee = hstring
+            return S_OK
+        },
+
+        GetTrustLevel: {
+            _ = $0
+            $1!.pointee = TrustLevel(rawValue: 0)
+            return S_OK
+        },
+
+        CreateAnimations: {
+            do {
+                guard let __unwrapped__instance = IAnimatedVisual2Wrapper.tryUnwrapFrom(raw: $0) else { return E_INVALIDARG }
+                try MainActor.assumeIsolated {
+                    try __unwrapped__instance.createAnimations()
+                }
+                return S_OK
+            } catch { return failWith(error: error) }
+        },
+
+        DestroyAnimations: {
+            do {
+                guard let __unwrapped__instance = IAnimatedVisual2Wrapper.tryUnwrapFrom(raw: $0) else { return E_INVALIDARG }
+                try MainActor.assumeIsolated {
+                    try __unwrapped__instance.destroyAnimations()
+                }
+                return S_OK
+            } catch { return failWith(error: error) }
+        }
+    )
+
+    public typealias IAnimatedVisual2Wrapper = InterfaceWrapperBase<__IMPL_Microsoft_UI_Xaml_Controls.IAnimatedVisual2Bridge>
+}
+@_spi(WinRTInternal)
+public class IAnimatedVisual2Maker: MakeFromAbi {
+    public typealias SwiftType = AnyIAnimatedVisual2
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        let swiftAbi: __ABI_Microsoft_UI_Xaml_Controls.IAnimatedVisual2 = try! abi.QueryInterface()
+        return __IMPL_Microsoft_UI_Xaml_Controls.IAnimatedVisual2Bridge.from(abi: RawPointer(swiftAbi))!
+    }
+}
+// MARK: - IAnimatedVisualSource
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.ianimatedvisualsource)
+@MainActor public protocol IAnimatedVisualSource : WinRTInterface {
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.ianimatedvisualsource.trycreateanimatedvisual)
+    func tryCreateAnimatedVisual(_ compositor: WinAppSDK.Compositor!, _ diagnostics: inout Any!) throws -> WinUI.AnyIAnimatedVisual!
+}
+
+extension IAnimatedVisualSource {
+    public nonisolated func queryInterface(_ iid: WindowsFoundation.IID) -> IUnknownRef? {
+        switch iid {
+            case __ABI_Microsoft_UI_Xaml_Controls.IAnimatedVisualSourceWrapper.IID:
+                let wrapper = __ABI_Microsoft_UI_Xaml_Controls.IAnimatedVisualSourceWrapper(self)
+                return wrapper!.queryInterface(iid)
+            default: return nil
+        }
+    }
+}
+public typealias AnyIAnimatedVisualSource = any IAnimatedVisualSource
+
+// MARK: - IAnimatedVisualSource Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Controls {
+    public enum IAnimatedVisualSourceBridge : AbiInterfaceBridge {
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedVisualSource
+        public typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IAnimatedVisualSource
+        public typealias SwiftProjection = AnyIAnimatedVisualSource
+        public static func from(abi: consuming ComPtr<CABI>?) -> SwiftProjection? {
+            guard let abi = abi else { return nil }
+            return IAnimatedVisualSourceImpl(abi)
+        }
+
+        public static func makeAbi() -> CABI {
+            let vtblPtr = withUnsafeMutablePointer(to: &__ABI_Microsoft_UI_Xaml_Controls.IAnimatedVisualSourceVTable) { $0 }
+            return .init(lpVtbl: vtblPtr)
+        }
+    }
+
+    fileprivate class IAnimatedVisualSourceImpl: IAnimatedVisualSource, WinRTAbiImpl, @unchecked Sendable {
+        fileprivate typealias Bridge = IAnimatedVisualSourceBridge
+        fileprivate let _default: Bridge.SwiftABI
+        fileprivate nonisolated var thisPtr: WindowsFoundation.IInspectable { _default }
+        nonisolated fileprivate init(_ fromAbi: consuming ComPtr<Bridge.CABI>) {
+            _default = Bridge.SwiftABI(fromAbi)
+        }
+
+        /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.ianimatedvisualsource.trycreateanimatedvisual)
+        fileprivate func tryCreateAnimatedVisual(_ compositor: WinAppSDK.Compositor!, _ diagnostics: inout Any!) throws -> AnyIAnimatedVisual! {
+            try _default.TryCreateAnimatedVisual(compositor, &diagnostics)
+        }
+
+    }
+
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Controls {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedVisualSource: WindowsFoundation.IID = .init(
+        Data1: 0x294765C3, Data2: 0x70E3, Data3: 0x555C, Data4: ( 0x96,0x57,0x01,0xFC,0x40,0x51,0x16,0x9D ) // 294765C3-70E3-555C-9657-01FC4051169D
+    ) 
+
+    public class IAnimatedVisualSource: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedVisualSource }
+
+        open func TryCreateAnimatedVisual(_ compositor: WinAppSDK.Compositor?, _ diagnostics: inout Any?) throws -> WinUI.AnyIAnimatedVisual? {
+            let (result) = try ComPtrs.initialize { resultAbi in
+                var _diagnosticsAbi: UnsafeMutablePointer<C_IInspectable>?
+                defer {
+                    _ = _diagnosticsAbi?.pointee.lpVtbl.pointee.Release(_diagnosticsAbi)
+                }
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedVisualSource.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.TryCreateAnimatedVisual(pThis, RawPointer(compositor), &_diagnosticsAbi, &resultAbi))
+                }
+                diagnostics = __ABI_.AnyWrapper.unwrapFrom(abi: ComPtr(_diagnosticsAbi))
+            }
+            return __ABI_Microsoft_UI_Xaml_Controls.IAnimatedVisualWrapper.unwrapFrom(abi: result)
+        }
+
+    }
+
+    internal static nonisolated(unsafe) var IAnimatedVisualSourceVTable: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedVisualSourceVtbl = .init(
+        QueryInterface: { IAnimatedVisualSourceWrapper.queryInterface($0, $1, $2) },
+        AddRef: { IAnimatedVisualSourceWrapper.addRef($0) },
+        Release: { IAnimatedVisualSourceWrapper.release($0) },
+        GetIids: {
+            let size = MemoryLayout<WindowsFoundation.IID>.size
+            let iids = CoTaskMemAlloc(UInt64(size) * 3).assumingMemoryBound(to: WindowsFoundation.IID.self)
+            iids[0] = IUnknown.IID
+            iids[1] = IInspectable.IID
+            iids[2] = __ABI_Microsoft_UI_Xaml_Controls.IAnimatedVisualSourceWrapper.IID
+            $1!.pointee = 3
+            $2!.pointee = iids
+            return S_OK
+        },
+
+        GetRuntimeClassName: {
+            _ = $0
+            let hstring = try! HString("Microsoft.UI.Xaml.Controls.IAnimatedVisualSource").detach()
+            $1!.pointee = hstring
+            return S_OK
+        },
+
+        GetTrustLevel: {
+            _ = $0
+            $1!.pointee = TrustLevel(rawValue: 0)
+            return S_OK
+        },
+
+        TryCreateAnimatedVisual: {
+            do {
+                guard let __unwrapped__instance = IAnimatedVisualSourceWrapper.tryUnwrapFrom(raw: $0) else { return E_INVALIDARG }
+                let compositor: WinAppSDK.Compositor? = __IMPL_Microsoft_UI_Composition.CompositorBridge.from(abi: ComPtr($1))
+                nonisolated(unsafe) var diagnostics: Any?
+                let result = try MainActor.assumeIsolated {
+                    try __unwrapped__instance.tryCreateAnimatedVisual(compositor, &diagnostics)
+                }
+                let diagnosticsWrapper = __ABI_.AnyWrapper(diagnostics)
+                diagnosticsWrapper?.copyTo($2)
+                let resultWrapper = __ABI_Microsoft_UI_Xaml_Controls.IAnimatedVisualWrapper(result)
+                resultWrapper?.copyTo($3)
+                return S_OK
+            } catch { return failWith(error: error) }
+        }
+    )
+
+    public typealias IAnimatedVisualSourceWrapper = InterfaceWrapperBase<__IMPL_Microsoft_UI_Xaml_Controls.IAnimatedVisualSourceBridge>
+}
+@_spi(WinRTInternal)
+public class IAnimatedVisualSourceMaker: MakeFromAbi {
+    public typealias SwiftType = AnyIAnimatedVisualSource
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        let swiftAbi: __ABI_Microsoft_UI_Xaml_Controls.IAnimatedVisualSource = try! abi.QueryInterface()
+        return __IMPL_Microsoft_UI_Xaml_Controls.IAnimatedVisualSourceBridge.from(abi: RawPointer(swiftAbi))!
+    }
+}
+// MARK: - IAnimatedVisualSource2
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.ianimatedvisualsource2)
+@MainActor public protocol IAnimatedVisualSource2 : IAnimatedVisualSource {
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.ianimatedvisualsource2.setcolorproperty)
+    func setColorProperty(_ propertyName: String, _ value: UWP.Color) throws
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.ianimatedvisualsource2.markers)
+    var markers: WindowsFoundation.AnyIMapView<String, Double>! { get }
+}
+
+extension IAnimatedVisualSource2 {
+    public nonisolated func queryInterface(_ iid: WindowsFoundation.IID) -> IUnknownRef? {
+        switch iid {
+            case __ABI_Microsoft_UI_Xaml_Controls.IAnimatedVisualSource2Wrapper.IID:
+                let wrapper = __ABI_Microsoft_UI_Xaml_Controls.IAnimatedVisualSource2Wrapper(self)
+                return wrapper!.queryInterface(iid)
+            case __ABI_Microsoft_UI_Xaml_Controls.IAnimatedVisualSourceWrapper.IID:
+                let wrapper = __ABI_Microsoft_UI_Xaml_Controls.IAnimatedVisualSourceWrapper(self)
+                return wrapper!.queryInterface(iid)
+            default: return nil
+        }
+    }
+}
+public typealias AnyIAnimatedVisualSource2 = any IAnimatedVisualSource2
+
+// MARK: - IAnimatedVisualSource2 Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Controls {
+    public enum IAnimatedVisualSource2Bridge : AbiInterfaceBridge {
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedVisualSource2
+        public typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IAnimatedVisualSource2
+        public typealias SwiftProjection = AnyIAnimatedVisualSource2
+        public static func from(abi: consuming ComPtr<CABI>?) -> SwiftProjection? {
+            guard let abi = abi else { return nil }
+            return IAnimatedVisualSource2Impl(abi)
+        }
+
+        public static func makeAbi() -> CABI {
+            let vtblPtr = withUnsafeMutablePointer(to: &__ABI_Microsoft_UI_Xaml_Controls.IAnimatedVisualSource2VTable) { $0 }
+            return .init(lpVtbl: vtblPtr)
+        }
+    }
+
+    fileprivate class IAnimatedVisualSource2Impl: IAnimatedVisualSource2, WinRTAbiImpl, @unchecked Sendable {
+        fileprivate typealias Bridge = IAnimatedVisualSource2Bridge
+        fileprivate let _default: Bridge.SwiftABI
+        fileprivate nonisolated var thisPtr: WindowsFoundation.IInspectable { _default }
+        nonisolated fileprivate init(_ fromAbi: consuming ComPtr<Bridge.CABI>) {
+            _default = Bridge.SwiftABI(fromAbi)
+        }
+
+        /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.ianimatedvisualsource2.setcolorproperty)
+        fileprivate func setColorProperty(_ propertyName: String, _ value: UWP.Color) throws {
+            try _default.SetColorProperty(propertyName, value)
+        }
+
+        /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.ianimatedvisualsource2.markers)
+        fileprivate var markers : WindowsFoundation.AnyIMapView<String, Double>! {
+            get { try! _default.get_Markers() }
+        }
+
+        private nonisolated(unsafe) lazy var _IAnimatedVisualSource: __ABI_Microsoft_UI_Xaml_Controls.IAnimatedVisualSource! = getInterfaceForCaching()
+        /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.ianimatedvisualsource2.trycreateanimatedvisual)
+        fileprivate func tryCreateAnimatedVisual(_ compositor: WinAppSDK.Compositor!, _ diagnostics: inout Any!) throws -> AnyIAnimatedVisual! {
+            try _IAnimatedVisualSource.TryCreateAnimatedVisual(compositor, &diagnostics)
+        }
+
+    }
+
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Controls {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedVisualSource2: WindowsFoundation.IID = .init(
+        Data1: 0x1A3B53A7, Data2: 0xA8FE, Data3: 0x59A1, Data4: ( 0xB5,0x44,0x43,0xA4,0xD9,0xC8,0x1E,0xF2 ) // 1A3B53A7-A8FE-59A1-B544-43A4D9C81EF2
+    ) 
+
+    public class IAnimatedVisualSource2: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedVisualSource2 }
+
+        open func get_Markers() throws -> WindowsFoundation.AnyIMapView<String, Double>? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedVisualSource2.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_Markers(pThis, &valueAbi))
+                }
+            }
+            return WinUI.__x_ABI_C__FIMapView_2_HSTRING_doubleWrapper.unwrapFrom(abi: value)
+        }
+
+        open func SetColorProperty(_ propertyName: String, _ value: UWP.Color) throws {
+            let _propertyName = try! HString(propertyName)
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedVisualSource2.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.SetColorProperty(pThis, _propertyName.get(), .from(swift: value)))
+            }
+        }
+
+    }
+
+    internal static nonisolated(unsafe) var IAnimatedVisualSource2VTable: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedVisualSource2Vtbl = .init(
+        QueryInterface: { IAnimatedVisualSource2Wrapper.queryInterface($0, $1, $2) },
+        AddRef: { IAnimatedVisualSource2Wrapper.addRef($0) },
+        Release: { IAnimatedVisualSource2Wrapper.release($0) },
+        GetIids: {
+            let size = MemoryLayout<WindowsFoundation.IID>.size
+            let iids = CoTaskMemAlloc(UInt64(size) * 4).assumingMemoryBound(to: WindowsFoundation.IID.self)
+            iids[0] = IUnknown.IID
+            iids[1] = IInspectable.IID
+            iids[2] = __ABI_Microsoft_UI_Xaml_Controls.IAnimatedVisualSource2Wrapper.IID
+            iids[3] = __ABI_Microsoft_UI_Xaml_Controls.IAnimatedVisualSourceWrapper.IID
+            $1!.pointee = 4
+            $2!.pointee = iids
+            return S_OK
+        },
+
+        GetRuntimeClassName: {
+            _ = $0
+            let hstring = try! HString("Microsoft.UI.Xaml.Controls.IAnimatedVisualSource2").detach()
+            $1!.pointee = hstring
+            return S_OK
+        },
+
+        GetTrustLevel: {
+            _ = $0
+            $1!.pointee = TrustLevel(rawValue: 0)
+            return S_OK
+        },
+
+        get_Markers: {
+            guard let __unwrapped__instance = IAnimatedVisualSource2Wrapper.tryUnwrapFrom(raw: $0) else { return E_INVALIDARG }
+            let value = MainActor.assumeIsolated {
+                __unwrapped__instance.markers
+            }
+            let valueWrapper = WinUI.__x_ABI_C__FIMapView_2_HSTRING_doubleWrapper(value)
+            valueWrapper?.copyTo($1)
+            return S_OK
+        },
+
+        SetColorProperty: {
+            do {
+                guard let __unwrapped__instance = IAnimatedVisualSource2Wrapper.tryUnwrapFrom(raw: $0) else { return E_INVALIDARG }
+                let propertyName: String = .init(from: $1)
+                let value: UWP.Color = .from(abi: $2)
+                try MainActor.assumeIsolated {
+                    try __unwrapped__instance.setColorProperty(propertyName, value)
+                }
+                return S_OK
+            } catch { return failWith(error: error) }
+        }
+    )
+
+    public typealias IAnimatedVisualSource2Wrapper = InterfaceWrapperBase<__IMPL_Microsoft_UI_Xaml_Controls.IAnimatedVisualSource2Bridge>
+}
+@_spi(WinRTInternal)
+public class IAnimatedVisualSource2Maker: MakeFromAbi {
+    public typealias SwiftType = AnyIAnimatedVisualSource2
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        let swiftAbi: __ABI_Microsoft_UI_Xaml_Controls.IAnimatedVisualSource2 = try! abi.QueryInterface()
+        return __IMPL_Microsoft_UI_Xaml_Controls.IAnimatedVisualSource2Bridge.from(abi: RawPointer(swiftAbi))!
+    }
+}
+// MARK: - IAnimatedVisualSource3
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.ianimatedvisualsource3)
+@MainActor public protocol IAnimatedVisualSource3 : WinRTInterface {
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.ianimatedvisualsource3.trycreateanimatedvisual)
+    func tryCreateAnimatedVisual(_ compositor: WinAppSDK.Compositor!, _ diagnostics: inout Any!, _ createAnimations: Bool) throws -> WinUI.AnyIAnimatedVisual2!
+}
+
+extension IAnimatedVisualSource3 {
+    public nonisolated func queryInterface(_ iid: WindowsFoundation.IID) -> IUnknownRef? {
+        switch iid {
+            case __ABI_Microsoft_UI_Xaml_Controls.IAnimatedVisualSource3Wrapper.IID:
+                let wrapper = __ABI_Microsoft_UI_Xaml_Controls.IAnimatedVisualSource3Wrapper(self)
+                return wrapper!.queryInterface(iid)
+            default: return nil
+        }
+    }
+}
+public typealias AnyIAnimatedVisualSource3 = any IAnimatedVisualSource3
+
+// MARK: - IAnimatedVisualSource3 Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Controls {
+    public enum IAnimatedVisualSource3Bridge : AbiInterfaceBridge {
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedVisualSource3
+        public typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IAnimatedVisualSource3
+        public typealias SwiftProjection = AnyIAnimatedVisualSource3
+        public static func from(abi: consuming ComPtr<CABI>?) -> SwiftProjection? {
+            guard let abi = abi else { return nil }
+            return IAnimatedVisualSource3Impl(abi)
+        }
+
+        public static func makeAbi() -> CABI {
+            let vtblPtr = withUnsafeMutablePointer(to: &__ABI_Microsoft_UI_Xaml_Controls.IAnimatedVisualSource3VTable) { $0 }
+            return .init(lpVtbl: vtblPtr)
+        }
+    }
+
+    fileprivate class IAnimatedVisualSource3Impl: IAnimatedVisualSource3, WinRTAbiImpl, @unchecked Sendable {
+        fileprivate typealias Bridge = IAnimatedVisualSource3Bridge
+        fileprivate let _default: Bridge.SwiftABI
+        fileprivate nonisolated var thisPtr: WindowsFoundation.IInspectable { _default }
+        nonisolated fileprivate init(_ fromAbi: consuming ComPtr<Bridge.CABI>) {
+            _default = Bridge.SwiftABI(fromAbi)
+        }
+
+        /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.ianimatedvisualsource3.trycreateanimatedvisual)
+        fileprivate func tryCreateAnimatedVisual(_ compositor: WinAppSDK.Compositor!, _ diagnostics: inout Any!, _ createAnimations: Bool) throws -> AnyIAnimatedVisual2! {
+            try _default.TryCreateAnimatedVisual(compositor, &diagnostics, createAnimations)
+        }
+
+    }
+
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Controls {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedVisualSource3: WindowsFoundation.IID = .init(
+        Data1: 0xA152F00D, Data2: 0xB7CF, Data3: 0x5A8F, Data4: ( 0xAE,0xE7,0xEA,0x1B,0x97,0xC2,0x16,0x39 ) // A152F00D-B7CF-5A8F-AEE7-EA1B97C21639
+    ) 
+
+    public class IAnimatedVisualSource3: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedVisualSource3 }
+
+        open func TryCreateAnimatedVisual(_ compositor: WinAppSDK.Compositor?, _ diagnostics: inout Any?, _ createAnimations: Bool) throws -> WinUI.AnyIAnimatedVisual2? {
+            let (result) = try ComPtrs.initialize { resultAbi in
+                var _diagnosticsAbi: UnsafeMutablePointer<C_IInspectable>?
+                defer {
+                    _ = _diagnosticsAbi?.pointee.lpVtbl.pointee.Release(_diagnosticsAbi)
+                }
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedVisualSource3.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.TryCreateAnimatedVisual(pThis, RawPointer(compositor), &_diagnosticsAbi, .init(from: createAnimations), &resultAbi))
+                }
+                diagnostics = __ABI_.AnyWrapper.unwrapFrom(abi: ComPtr(_diagnosticsAbi))
+            }
+            return __ABI_Microsoft_UI_Xaml_Controls.IAnimatedVisual2Wrapper.unwrapFrom(abi: result)
+        }
+
+    }
+
+    internal static nonisolated(unsafe) var IAnimatedVisualSource3VTable: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedVisualSource3Vtbl = .init(
+        QueryInterface: { IAnimatedVisualSource3Wrapper.queryInterface($0, $1, $2) },
+        AddRef: { IAnimatedVisualSource3Wrapper.addRef($0) },
+        Release: { IAnimatedVisualSource3Wrapper.release($0) },
+        GetIids: {
+            let size = MemoryLayout<WindowsFoundation.IID>.size
+            let iids = CoTaskMemAlloc(UInt64(size) * 3).assumingMemoryBound(to: WindowsFoundation.IID.self)
+            iids[0] = IUnknown.IID
+            iids[1] = IInspectable.IID
+            iids[2] = __ABI_Microsoft_UI_Xaml_Controls.IAnimatedVisualSource3Wrapper.IID
+            $1!.pointee = 3
+            $2!.pointee = iids
+            return S_OK
+        },
+
+        GetRuntimeClassName: {
+            _ = $0
+            let hstring = try! HString("Microsoft.UI.Xaml.Controls.IAnimatedVisualSource3").detach()
+            $1!.pointee = hstring
+            return S_OK
+        },
+
+        GetTrustLevel: {
+            _ = $0
+            $1!.pointee = TrustLevel(rawValue: 0)
+            return S_OK
+        },
+
+        TryCreateAnimatedVisual: {
+            do {
+                guard let __unwrapped__instance = IAnimatedVisualSource3Wrapper.tryUnwrapFrom(raw: $0) else { return E_INVALIDARG }
+                let compositor: WinAppSDK.Compositor? = __IMPL_Microsoft_UI_Composition.CompositorBridge.from(abi: ComPtr($1))
+                nonisolated(unsafe) var diagnostics: Any?
+                let createAnimations: Bool = .init(from: $3)
+                let result = try MainActor.assumeIsolated {
+                    try __unwrapped__instance.tryCreateAnimatedVisual(compositor, &diagnostics, createAnimations)
+                }
+                let diagnosticsWrapper = __ABI_.AnyWrapper(diagnostics)
+                diagnosticsWrapper?.copyTo($2)
+                let resultWrapper = __ABI_Microsoft_UI_Xaml_Controls.IAnimatedVisual2Wrapper(result)
+                resultWrapper?.copyTo($4)
+                return S_OK
+            } catch { return failWith(error: error) }
+        }
+    )
+
+    public typealias IAnimatedVisualSource3Wrapper = InterfaceWrapperBase<__IMPL_Microsoft_UI_Xaml_Controls.IAnimatedVisualSource3Bridge>
+}
+@_spi(WinRTInternal)
+public class IAnimatedVisualSource3Maker: MakeFromAbi {
+    public typealias SwiftType = AnyIAnimatedVisualSource3
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        let swiftAbi: __ABI_Microsoft_UI_Xaml_Controls.IAnimatedVisualSource3 = try! abi.QueryInterface()
+        return __IMPL_Microsoft_UI_Xaml_Controls.IAnimatedVisualSource3Bridge.from(abi: RawPointer(swiftAbi))!
+    }
+}
 // MARK: - ICommandBarElement
 
 /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.icommandbarelement)
@@ -2915,6 +4220,168 @@ public class ICommandBarElementMaker: MakeFromAbi {
     public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
         let swiftAbi: __ABI_Microsoft_UI_Xaml_Controls.ICommandBarElement = try! abi.QueryInterface()
         return __IMPL_Microsoft_UI_Xaml_Controls.ICommandBarElementBridge.from(abi: RawPointer(swiftAbi))!
+    }
+}
+// MARK: - IDynamicAnimatedVisualSource
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.idynamicanimatedvisualsource)
+@MainActor public protocol IDynamicAnimatedVisualSource : IAnimatedVisualSource {
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.idynamicanimatedvisualsource.animatedvisualinvalidated)
+    var animatedVisualInvalidated: Event<TypedEventHandler<IDynamicAnimatedVisualSource?, Any?>> { get }
+}
+
+extension IDynamicAnimatedVisualSource {
+    public nonisolated func queryInterface(_ iid: WindowsFoundation.IID) -> IUnknownRef? {
+        switch iid {
+            case __ABI_Microsoft_UI_Xaml_Controls.IDynamicAnimatedVisualSourceWrapper.IID:
+                let wrapper = __ABI_Microsoft_UI_Xaml_Controls.IDynamicAnimatedVisualSourceWrapper(self)
+                return wrapper!.queryInterface(iid)
+            case __ABI_Microsoft_UI_Xaml_Controls.IAnimatedVisualSourceWrapper.IID:
+                let wrapper = __ABI_Microsoft_UI_Xaml_Controls.IAnimatedVisualSourceWrapper(self)
+                return wrapper!.queryInterface(iid)
+            default: return nil
+        }
+    }
+}
+public typealias AnyIDynamicAnimatedVisualSource = any IDynamicAnimatedVisualSource
+
+// MARK: - IDynamicAnimatedVisualSource Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Controls {
+    public enum IDynamicAnimatedVisualSourceBridge : AbiInterfaceBridge {
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIDynamicAnimatedVisualSource
+        public typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IDynamicAnimatedVisualSource
+        public typealias SwiftProjection = AnyIDynamicAnimatedVisualSource
+        public static func from(abi: consuming ComPtr<CABI>?) -> SwiftProjection? {
+            guard let abi = abi else { return nil }
+            return IDynamicAnimatedVisualSourceImpl(abi)
+        }
+
+        public static func makeAbi() -> CABI {
+            let vtblPtr = withUnsafeMutablePointer(to: &__ABI_Microsoft_UI_Xaml_Controls.IDynamicAnimatedVisualSourceVTable) { $0 }
+            return .init(lpVtbl: vtblPtr)
+        }
+    }
+
+    fileprivate class IDynamicAnimatedVisualSourceImpl: IDynamicAnimatedVisualSource, WinRTAbiImpl, @unchecked Sendable {
+        fileprivate typealias Bridge = IDynamicAnimatedVisualSourceBridge
+        fileprivate let _default: Bridge.SwiftABI
+        fileprivate nonisolated var thisPtr: WindowsFoundation.IInspectable { _default }
+        nonisolated fileprivate init(_ fromAbi: consuming ComPtr<Bridge.CABI>) {
+            _default = Bridge.SwiftABI(fromAbi)
+        }
+
+        /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.idynamicanimatedvisualsource.animatedvisualinvalidated)
+        fileprivate lazy var animatedVisualInvalidated : Event<TypedEventHandler<IDynamicAnimatedVisualSource?, Any?>> = {
+          .init(
+            add: { [weak self] handler in
+              try! MainActor.assumeIsolated {
+                guard let this = self?._default else { return .init() }
+                return try this.add_AnimatedVisualInvalidated(handler)
+              }
+            },
+            remove: { [weak self] token in
+              try? MainActor.assumeIsolated {
+                try self?._default.remove_AnimatedVisualInvalidated(token)
+              }
+            }
+          )
+        }()
+
+        private nonisolated(unsafe) lazy var _IAnimatedVisualSource: __ABI_Microsoft_UI_Xaml_Controls.IAnimatedVisualSource! = getInterfaceForCaching()
+        /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.idynamicanimatedvisualsource.trycreateanimatedvisual)
+        fileprivate func tryCreateAnimatedVisual(_ compositor: WinAppSDK.Compositor!, _ diagnostics: inout Any!) throws -> AnyIAnimatedVisual! {
+            try _IAnimatedVisualSource.TryCreateAnimatedVisual(compositor, &diagnostics)
+        }
+
+    }
+
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Controls {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIDynamicAnimatedVisualSource: WindowsFoundation.IID = .init(
+        Data1: 0xAB00E5CF, Data2: 0x1BE6, Data3: 0x559C, Data4: ( 0xAD,0x5B,0x02,0x53,0xBB,0x17,0xC0,0xF7 ) // AB00E5CF-1BE6-559C-AD5B-0253BB17C0F7
+    ) 
+
+    public class IDynamicAnimatedVisualSource: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIDynamicAnimatedVisualSource }
+
+        open func add_AnimatedVisualInvalidated(_ handler: TypedEventHandler<WinUI.AnyIDynamicAnimatedVisualSource?, Any?>?) throws -> EventRegistrationToken {
+            var token: EventRegistrationToken = .init()
+            let handlerWrapper = WinUI.__x_ABI_C__FITypedEventHandler_2___x_ABI_CMicrosoft__CUI__CXaml__CControls__CIDynamicAnimatedVisualSource_IInspectableWrapper(handler)
+            let _handler = try! handlerWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIDynamicAnimatedVisualSource.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.add_AnimatedVisualInvalidated(pThis, _handler, &token))
+            }
+            return token
+        }
+
+        open func remove_AnimatedVisualInvalidated(_ token: EventRegistrationToken) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIDynamicAnimatedVisualSource.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.remove_AnimatedVisualInvalidated(pThis, token))
+            }
+        }
+
+    }
+
+    internal static nonisolated(unsafe) var IDynamicAnimatedVisualSourceVTable: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIDynamicAnimatedVisualSourceVtbl = .init(
+        QueryInterface: { IDynamicAnimatedVisualSourceWrapper.queryInterface($0, $1, $2) },
+        AddRef: { IDynamicAnimatedVisualSourceWrapper.addRef($0) },
+        Release: { IDynamicAnimatedVisualSourceWrapper.release($0) },
+        GetIids: {
+            let size = MemoryLayout<WindowsFoundation.IID>.size
+            let iids = CoTaskMemAlloc(UInt64(size) * 4).assumingMemoryBound(to: WindowsFoundation.IID.self)
+            iids[0] = IUnknown.IID
+            iids[1] = IInspectable.IID
+            iids[2] = __ABI_Microsoft_UI_Xaml_Controls.IDynamicAnimatedVisualSourceWrapper.IID
+            iids[3] = __ABI_Microsoft_UI_Xaml_Controls.IAnimatedVisualSourceWrapper.IID
+            $1!.pointee = 4
+            $2!.pointee = iids
+            return S_OK
+        },
+
+        GetRuntimeClassName: {
+            _ = $0
+            let hstring = try! HString("Microsoft.UI.Xaml.Controls.IDynamicAnimatedVisualSource").detach()
+            $1!.pointee = hstring
+            return S_OK
+        },
+
+        GetTrustLevel: {
+            _ = $0
+            $1!.pointee = TrustLevel(rawValue: 0)
+            return S_OK
+        },
+
+        add_AnimatedVisualInvalidated: {
+            guard let __unwrapped__instance = IDynamicAnimatedVisualSourceWrapper.tryUnwrapFrom(raw: $0) else { return E_INVALIDARG }
+            guard let handler = WinUI.__x_ABI_C__FITypedEventHandler_2___x_ABI_CMicrosoft__CUI__CXaml__CControls__CIDynamicAnimatedVisualSource_IInspectableWrapper.unwrapFrom(abi: ComPtr($1)) else { return E_INVALIDARG }
+            let token = MainActor.assumeIsolated {
+                __unwrapped__instance.animatedVisualInvalidated.addHandler(handler)
+            }
+            $2?.initialize(to: .from(swift: token))
+            return S_OK
+        },
+
+        remove_AnimatedVisualInvalidated: {
+            guard let __unwrapped__instance = IDynamicAnimatedVisualSourceWrapper.tryUnwrapFrom(raw: $0) else { return E_INVALIDARG }
+            let token: EventRegistrationToken = $1
+            MainActor.assumeIsolated {
+                __unwrapped__instance.animatedVisualInvalidated.removeHandler(token)
+            }
+            return S_OK
+        }
+    )
+
+    public typealias IDynamicAnimatedVisualSourceWrapper = InterfaceWrapperBase<__IMPL_Microsoft_UI_Xaml_Controls.IDynamicAnimatedVisualSourceBridge>
+}
+@_spi(WinRTInternal)
+public class IDynamicAnimatedVisualSourceMaker: MakeFromAbi {
+    public typealias SwiftType = AnyIDynamicAnimatedVisualSource
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        let swiftAbi: __ABI_Microsoft_UI_Xaml_Controls.IDynamicAnimatedVisualSource = try! abi.QueryInterface()
+        return __IMPL_Microsoft_UI_Xaml_Controls.IDynamicAnimatedVisualSourceBridge.from(abi: RawPointer(swiftAbi))!
     }
 }
 // MARK: - IInsertionPanel
@@ -4188,6 +5655,1033 @@ extension __ABI_Microsoft_UI_Xaml_Controls {
                 }
             }
             return WinUI.__x_ABI_C__FIVector_1___x_ABI_CMicrosoft__CUI__CXaml__CUIElementWrapper.unwrapFrom(abi: value)
+        }
+
+    }
+
+}
+// MARK: - AnimatedIcon
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.animatedicon)
+@MainActor
+open class AnimatedIcon : WinUI.IconElement, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IAnimatedIcon
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedIcon
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override open func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi: fromAbi)
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init<Composable: ComposableImpl>(
+        composing: Composable.Type,
+        _ createCallback: (UnsealedWinRTClassWrapper<Composable>?, inout WindowsFoundation.IInspectable?) -> Composable.Default.SwiftABI)
+    {
+        super.init(composing: composing, createCallback)
+    }
+    nonisolated override open func queryInterface(_ iid: WindowsFoundation.IID) -> IUnknownRef? {
+        return super.queryInterface(iid)
+    }
+    private static nonisolated(unsafe) var _IAnimatedIconFactory : __ABI_Microsoft_UI_Xaml_Controls.IAnimatedIconFactory =  try! RoGetActivationFactory("Microsoft.UI.Xaml.Controls.AnimatedIcon")
+
+    nonisolated public init() {
+        super.init(composing: __IMPL_Microsoft_UI_Xaml_Controls.AnimatedIconBridge.Composable.self) { baseInterface, innerInterface in 
+            try! Self._IAnimatedIconFactory.CreateInstance(baseInterface, &innerInterface)
+        }
+    }
+
+    private static nonisolated let _IAnimatedIconStatics: __ABI_Microsoft_UI_Xaml_Controls.IAnimatedIconStatics = try! RoGetActivationFactory("Microsoft.UI.Xaml.Controls.AnimatedIcon")
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.animatedicon.setstate)
+    public class func setState(_ object: WinUI.DependencyObject!, _ value: String) throws {
+        try _IAnimatedIconStatics.SetState(object, value)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.animatedicon.getstate)
+    public class func getState(_ object: WinUI.DependencyObject!) throws -> String {
+        return try _IAnimatedIconStatics.GetState(object)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.animatedicon.fallbackiconsourceproperty)
+    public class var fallbackIconSourceProperty : WinUI.DependencyProperty! {
+        get { try! _IAnimatedIconStatics.get_FallbackIconSourceProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.animatedicon.mirroredwhenrighttoleftproperty)
+    public class var mirroredWhenRightToLeftProperty : WinUI.DependencyProperty! {
+        get { try! _IAnimatedIconStatics.get_MirroredWhenRightToLeftProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.animatedicon.sourceproperty)
+    public class var sourceProperty : WinUI.DependencyProperty! {
+        get { try! _IAnimatedIconStatics.get_SourceProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.animatedicon.stateproperty)
+    public class var stateProperty : WinUI.DependencyProperty! {
+        get { try! _IAnimatedIconStatics.get_StateProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.animatedicon.fallbackiconsource)
+    public var fallbackIconSource : IconSource! {
+        get { try! _default.get_FallbackIconSource() }
+        set { try! _default.put_FallbackIconSource(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.animatedicon.mirroredwhenrighttoleft)
+    public var mirroredWhenRightToLeft : Bool {
+        get { try! _default.get_MirroredWhenRightToLeft() }
+        set { try! _default.put_MirroredWhenRightToLeft(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.animatedicon.source)
+    public var source : AnyIAnimatedVisualSource2! {
+        get { try! _default.get_Source() }
+        set { try! _default.put_Source(newValue) }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - AnimatedIcon Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Controls {
+    public enum AnimatedIconBridge: ComposableBridge {
+        public typealias SwiftProjection = AnimatedIcon
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedIcon
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedIcon>?) -> AnimatedIcon? {
+            guard let abi = abi else { return nil }
+            return UnsealedWinRTClassWrapper<Composable>.unwrapFrom(base: abi)
+        }
+        public enum IFrameworkElementOverrides : ComposableImpl {
+            public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CIFrameworkElementOverrides
+            public typealias SwiftABI = __ABI_Microsoft_UI_Xaml.IFrameworkElementOverrides
+            public typealias Class = AnimatedIcon
+            public typealias SwiftProjection = WinRTClassWeakReference<Class>
+            public enum Default : AbiInterface {
+                public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedIcon
+                public typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IAnimatedIcon
+            }
+        }
+        @_spi(WinRTInternal)
+        public typealias Composable = IFrameworkElementOverrides
+    }
+
+}
+@_spi(WinRTInternal)
+public class AnimatedIconMaker: MakeFromAbi {
+    public typealias SwiftType = AnimatedIcon
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return AnimatedIcon(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Controls {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedIcon: WindowsFoundation.IID = .init(
+        Data1: 0xF705DFDA, Data2: 0x8196, Data3: 0x56D0, Data4: ( 0x8D,0xCF,0x2B,0x66,0xC2,0xAE,0xD7,0x91 ) // F705DFDA-8196-56D0-8DCF-2B66C2AED791
+    ) 
+
+    public class IAnimatedIcon: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedIcon }
+
+        public func get_Source() throws -> WinUI.AnyIAnimatedVisualSource2? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedIcon.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_Source(pThis, &valueAbi))
+                }
+            }
+            return __ABI_Microsoft_UI_Xaml_Controls.IAnimatedVisualSource2Wrapper.unwrapFrom(abi: value)
+        }
+
+        public func put_Source(_ value: WinUI.AnyIAnimatedVisualSource2?) throws {
+            let valueWrapper = __ABI_Microsoft_UI_Xaml_Controls.IAnimatedVisualSource2Wrapper(value)
+            let _value = try! valueWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedIcon.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_Source(pThis, _value))
+            }
+        }
+
+        public func get_FallbackIconSource() throws -> WinUI.IconSource? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedIcon.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_FallbackIconSource(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml_Controls.IconSourceBridge.from(abi: value)
+        }
+
+        public func put_FallbackIconSource(_ value: WinUI.IconSource?) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedIcon.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_FallbackIconSource(pThis, RawPointer(value)))
+            }
+        }
+
+        public func get_MirroredWhenRightToLeft() throws -> Bool {
+            var value: boolean = 0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedIcon.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_MirroredWhenRightToLeft(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func put_MirroredWhenRightToLeft(_ value: Bool) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedIcon.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_MirroredWhenRightToLeft(pThis, .init(from: value)))
+            }
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedIconFactory: WindowsFoundation.IID = .init(
+        Data1: 0x3356E0D1, Data2: 0xD82F, Data3: 0x5FC1, Data4: ( 0x81,0x65,0x9B,0x9D,0x1B,0x9D,0x95,0x14 ) // 3356E0D1-D82F-5FC1-8165-9B9D1B9D9514
+    ) 
+
+    public class IAnimatedIconFactory: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedIconFactory }
+
+        public func CreateInstance(_ baseInterface: UnsealedWinRTClassWrapper<__IMPL_Microsoft_UI_Xaml_Controls.AnimatedIconBridge.Composable>?, _ innerInterface: inout WindowsFoundation.IInspectable?) throws -> IAnimatedIcon {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                let _baseInterface = baseInterface?.toIInspectableABI { $0 }
+                let (_innerInterface) = try ComPtrs.initialize { _innerInterfaceAbi in
+                    _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedIconFactory.self) { pThis in
+                        try CHECKED(pThis.pointee.lpVtbl.pointee.CreateInstance(pThis, _baseInterface, &_innerInterfaceAbi, &valueAbi))
+                    }
+                }
+                innerInterface = WindowsFoundation.IInspectable(_innerInterface!)
+            }
+            return IAnimatedIcon(value!)
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedIconStatics: WindowsFoundation.IID = .init(
+        Data1: 0x51CC5230, Data2: 0xA001, Data3: 0x55FF, Data4: ( 0x9F,0xC8,0xBD,0x51,0xB2,0xA3,0x27,0x7B ) // 51CC5230-A001-55FF-9FC8-BD51B2A3277B
+    ) 
+
+    public class IAnimatedIconStatics: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedIconStatics }
+
+        public func get_StateProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedIconStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_StateProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func SetState(_ object: WinUI.DependencyObject?, _ value: String) throws {
+            let _value = try! HString(value)
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedIconStatics.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.SetState(pThis, RawPointer(object), _value.get()))
+            }
+        }
+
+        public func GetState(_ object: WinUI.DependencyObject?) throws -> String {
+            var result: HSTRING?
+            defer {
+                WindowsDeleteString(result)
+            }
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedIconStatics.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.GetState(pThis, RawPointer(object), &result))
+            }
+            return .init(from: result)
+        }
+
+        public func get_SourceProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedIconStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_SourceProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_FallbackIconSourceProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedIconStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_FallbackIconSourceProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_MirroredWhenRightToLeftProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedIconStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_MirroredWhenRightToLeftProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+    }
+
+}
+// MARK: - AnimatedIconSource
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.animatediconsource)
+@MainActor
+open class AnimatedIconSource : WinUI.IconSource, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IAnimatedIconSource
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedIconSource
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override open func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi: fromAbi)
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init<Composable: ComposableImpl>(
+        composing: Composable.Type,
+        _ createCallback: (UnsealedWinRTClassWrapper<Composable>?, inout WindowsFoundation.IInspectable?) -> Composable.Default.SwiftABI)
+    {
+        super.init(composing: composing, createCallback)
+    }
+    nonisolated override open func queryInterface(_ iid: WindowsFoundation.IID) -> IUnknownRef? {
+        return super.queryInterface(iid)
+    }
+    private static nonisolated(unsafe) var _IAnimatedIconSourceFactory : __ABI_Microsoft_UI_Xaml_Controls.IAnimatedIconSourceFactory =  try! RoGetActivationFactory("Microsoft.UI.Xaml.Controls.AnimatedIconSource")
+
+    nonisolated public init() {
+        super.init(composing: __IMPL_Microsoft_UI_Xaml_Controls.AnimatedIconSourceBridge.Composable.self) { baseInterface, innerInterface in 
+            try! Self._IAnimatedIconSourceFactory.CreateInstance(baseInterface, &innerInterface)
+        }
+    }
+
+    private static nonisolated let _IAnimatedIconSourceStatics: __ABI_Microsoft_UI_Xaml_Controls.IAnimatedIconSourceStatics = try! RoGetActivationFactory("Microsoft.UI.Xaml.Controls.AnimatedIconSource")
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.animatediconsource.fallbackiconsourceproperty)
+    public class var fallbackIconSourceProperty : WinUI.DependencyProperty! {
+        get { try! _IAnimatedIconSourceStatics.get_FallbackIconSourceProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.animatediconsource.mirroredwhenrighttoleftproperty)
+    public class var mirroredWhenRightToLeftProperty : WinUI.DependencyProperty! {
+        get { try! _IAnimatedIconSourceStatics.get_MirroredWhenRightToLeftProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.animatediconsource.sourceproperty)
+    public class var sourceProperty : WinUI.DependencyProperty! {
+        get { try! _IAnimatedIconSourceStatics.get_SourceProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.animatediconsource.fallbackiconsource)
+    public var fallbackIconSource : IconSource! {
+        get { try! _default.get_FallbackIconSource() }
+        set { try! _default.put_FallbackIconSource(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.animatediconsource.mirroredwhenrighttoleft)
+    public var mirroredWhenRightToLeft : Bool {
+        get { try! _default.get_MirroredWhenRightToLeft() }
+        set { try! _default.put_MirroredWhenRightToLeft(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.animatediconsource.source)
+    public var source : AnyIAnimatedVisualSource2! {
+        get { try! _default.get_Source() }
+        set { try! _default.put_Source(newValue) }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - AnimatedIconSource Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Controls {
+    public enum AnimatedIconSourceBridge: ComposableBridge {
+        public typealias SwiftProjection = AnimatedIconSource
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedIconSource
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedIconSource>?) -> AnimatedIconSource? {
+            guard let abi = abi else { return nil }
+            return UnsealedWinRTClassWrapper<Composable>.unwrapFrom(base: abi)
+        }
+        public enum IIconSourceOverrides : ComposableImpl {
+            public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIIconSourceOverrides
+            public typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IIconSourceOverrides
+            public typealias Class = AnimatedIconSource
+            public typealias SwiftProjection = WinRTClassWeakReference<Class>
+            public enum Default : AbiInterface {
+                public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedIconSource
+                public typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IAnimatedIconSource
+            }
+        }
+        @_spi(WinRTInternal)
+        public typealias Composable = IIconSourceOverrides
+    }
+
+}
+@_spi(WinRTInternal)
+public class AnimatedIconSourceMaker: MakeFromAbi {
+    public typealias SwiftType = AnimatedIconSource
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return AnimatedIconSource(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Controls {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedIconSource: WindowsFoundation.IID = .init(
+        Data1: 0x2846A198, Data2: 0x731B, Data3: 0x5379, Data4: ( 0x85,0xAC,0x8F,0x28,0x02,0x7F,0x71,0x83 ) // 2846A198-731B-5379-85AC-8F28027F7183
+    ) 
+
+    public class IAnimatedIconSource: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedIconSource }
+
+        public func get_Source() throws -> WinUI.AnyIAnimatedVisualSource2? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedIconSource.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_Source(pThis, &valueAbi))
+                }
+            }
+            return __ABI_Microsoft_UI_Xaml_Controls.IAnimatedVisualSource2Wrapper.unwrapFrom(abi: value)
+        }
+
+        public func put_Source(_ value: WinUI.AnyIAnimatedVisualSource2?) throws {
+            let valueWrapper = __ABI_Microsoft_UI_Xaml_Controls.IAnimatedVisualSource2Wrapper(value)
+            let _value = try! valueWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedIconSource.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_Source(pThis, _value))
+            }
+        }
+
+        public func get_FallbackIconSource() throws -> WinUI.IconSource? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedIconSource.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_FallbackIconSource(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml_Controls.IconSourceBridge.from(abi: value)
+        }
+
+        public func put_FallbackIconSource(_ value: WinUI.IconSource?) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedIconSource.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_FallbackIconSource(pThis, RawPointer(value)))
+            }
+        }
+
+        public func get_MirroredWhenRightToLeft() throws -> Bool {
+            var value: boolean = 0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedIconSource.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_MirroredWhenRightToLeft(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func put_MirroredWhenRightToLeft(_ value: Bool) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedIconSource.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_MirroredWhenRightToLeft(pThis, .init(from: value)))
+            }
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedIconSourceFactory: WindowsFoundation.IID = .init(
+        Data1: 0xAE8FB7DE, Data2: 0x7EC2, Data3: 0x5AE2, Data4: ( 0xB4,0x61,0xBE,0xAD,0x57,0x04,0x20,0xFA ) // AE8FB7DE-7EC2-5AE2-B461-BEAD570420FA
+    ) 
+
+    public class IAnimatedIconSourceFactory: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedIconSourceFactory }
+
+        public func CreateInstance(_ baseInterface: UnsealedWinRTClassWrapper<__IMPL_Microsoft_UI_Xaml_Controls.AnimatedIconSourceBridge.Composable>?, _ innerInterface: inout WindowsFoundation.IInspectable?) throws -> IAnimatedIconSource {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                let _baseInterface = baseInterface?.toIInspectableABI { $0 }
+                let (_innerInterface) = try ComPtrs.initialize { _innerInterfaceAbi in
+                    _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedIconSourceFactory.self) { pThis in
+                        try CHECKED(pThis.pointee.lpVtbl.pointee.CreateInstance(pThis, _baseInterface, &_innerInterfaceAbi, &valueAbi))
+                    }
+                }
+                innerInterface = WindowsFoundation.IInspectable(_innerInterface!)
+            }
+            return IAnimatedIconSource(value!)
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedIconSourceStatics: WindowsFoundation.IID = .init(
+        Data1: 0x8E4919FC, Data2: 0xE8AA, Data3: 0x5428, Data4: ( 0x97,0x79,0x6F,0xE7,0x16,0x8A,0xFA,0x1C ) // 8E4919FC-E8AA-5428-9779-6FE7168AFA1C
+    ) 
+
+    public class IAnimatedIconSourceStatics: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedIconSourceStatics }
+
+        public func get_SourceProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedIconSourceStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_SourceProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_FallbackIconSourceProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedIconSourceStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_FallbackIconSourceProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_MirroredWhenRightToLeftProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedIconSourceStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_MirroredWhenRightToLeftProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+    }
+
+}
+// MARK: - AnimatedVisualPlayer
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.animatedvisualplayer)
+@MainActor
+open class AnimatedVisualPlayer : WinUI.FrameworkElement, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IAnimatedVisualPlayer
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedVisualPlayer
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override open func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi: fromAbi)
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init<Composable: ComposableImpl>(
+        composing: Composable.Type,
+        _ createCallback: (UnsealedWinRTClassWrapper<Composable>?, inout WindowsFoundation.IInspectable?) -> Composable.Default.SwiftABI)
+    {
+        super.init(composing: composing, createCallback)
+    }
+    nonisolated override open func queryInterface(_ iid: WindowsFoundation.IID) -> IUnknownRef? {
+        return super.queryInterface(iid)
+    }
+    private static nonisolated(unsafe) var _IAnimatedVisualPlayerFactory : __ABI_Microsoft_UI_Xaml_Controls.IAnimatedVisualPlayerFactory =  try! RoGetActivationFactory("Microsoft.UI.Xaml.Controls.AnimatedVisualPlayer")
+
+    nonisolated override public init() {
+        super.init(composing: __IMPL_Microsoft_UI_Xaml_Controls.AnimatedVisualPlayerBridge.Composable.self) { baseInterface, innerInterface in 
+            try! Self._IAnimatedVisualPlayerFactory.CreateInstance(baseInterface, &innerInterface)
+        }
+    }
+
+    private static nonisolated let _IAnimatedVisualPlayerStatics: __ABI_Microsoft_UI_Xaml_Controls.IAnimatedVisualPlayerStatics = try! RoGetActivationFactory("Microsoft.UI.Xaml.Controls.AnimatedVisualPlayer")
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.animatedvisualplayer.autoplayproperty)
+    public class var autoPlayProperty : WinUI.DependencyProperty! {
+        get { try! _IAnimatedVisualPlayerStatics.get_AutoPlayProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.animatedvisualplayer.diagnosticsproperty)
+    public class var diagnosticsProperty : WinUI.DependencyProperty! {
+        get { try! _IAnimatedVisualPlayerStatics.get_DiagnosticsProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.animatedvisualplayer.durationproperty)
+    public class var durationProperty : WinUI.DependencyProperty! {
+        get { try! _IAnimatedVisualPlayerStatics.get_DurationProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.animatedvisualplayer.fallbackcontentproperty)
+    public class var fallbackContentProperty : WinUI.DependencyProperty! {
+        get { try! _IAnimatedVisualPlayerStatics.get_FallbackContentProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.animatedvisualplayer.isanimatedvisualloadedproperty)
+    public class var isAnimatedVisualLoadedProperty : WinUI.DependencyProperty! {
+        get { try! _IAnimatedVisualPlayerStatics.get_IsAnimatedVisualLoadedProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.animatedvisualplayer.isplayingproperty)
+    public class var isPlayingProperty : WinUI.DependencyProperty! {
+        get { try! _IAnimatedVisualPlayerStatics.get_IsPlayingProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.animatedvisualplayer.playbackrateproperty)
+    public class var playbackRateProperty : WinUI.DependencyProperty! {
+        get { try! _IAnimatedVisualPlayerStatics.get_PlaybackRateProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.animatedvisualplayer.sourceproperty)
+    public class var sourceProperty : WinUI.DependencyProperty! {
+        get { try! _IAnimatedVisualPlayerStatics.get_SourceProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.animatedvisualplayer.stretchproperty)
+    public class var stretchProperty : WinUI.DependencyProperty! {
+        get { try! _IAnimatedVisualPlayerStatics.get_StretchProperty() }
+    }
+
+    private static nonisolated let _IAnimatedVisualPlayerStatics2: __ABI_Microsoft_UI_Xaml_Controls.IAnimatedVisualPlayerStatics2 = try! RoGetActivationFactory("Microsoft.UI.Xaml.Controls.AnimatedVisualPlayer")
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.animatedvisualplayer.animationoptimizationproperty)
+    public class var animationOptimizationProperty : WinUI.DependencyProperty! {
+        get { try! _IAnimatedVisualPlayerStatics2.get_AnimationOptimizationProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.animatedvisualplayer.pause)
+    public func pause() throws {
+        try _default.Pause()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.animatedvisualplayer.playasync)
+    public func playAsync(_ fromProgress: Double, _ toProgress: Double, _ looped: Bool) throws -> WindowsFoundation.AnyIAsyncAction! {
+        try _default.PlayAsync(fromProgress, toProgress, looped)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.animatedvisualplayer.resume)
+    public func resume() throws {
+        try _default.Resume()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.animatedvisualplayer.setprogress)
+    public func setProgress(_ progress: Double) throws {
+        try _default.SetProgress(progress)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.animatedvisualplayer.stop)
+    public func stop() throws {
+        try _default.Stop()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.animatedvisualplayer.autoplay)
+    public var autoPlay : Bool {
+        get { try! _default.get_AutoPlay() }
+        set { try! _default.put_AutoPlay(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.animatedvisualplayer.diagnostics)
+    public var diagnostics : Any! {
+        get { try! _default.get_Diagnostics() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.animatedvisualplayer.duration)
+    public var duration : WindowsFoundation.TimeSpan {
+        get { try! _default.get_Duration() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.animatedvisualplayer.fallbackcontent)
+    public var fallbackContent : WinUI.DataTemplate! {
+        get { try! _default.get_FallbackContent() }
+        set { try! _default.put_FallbackContent(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.animatedvisualplayer.isanimatedvisualloaded)
+    public var isAnimatedVisualLoaded : Bool {
+        get { try! _default.get_IsAnimatedVisualLoaded() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.animatedvisualplayer.isplaying)
+    public var isPlaying : Bool {
+        get { try! _default.get_IsPlaying() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.animatedvisualplayer.playbackrate)
+    public var playbackRate : Double {
+        get { try! _default.get_PlaybackRate() }
+        set { try! _default.put_PlaybackRate(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.animatedvisualplayer.progressobject)
+    public var progressObject : WinAppSDK.CompositionObject! {
+        get { try! _default.get_ProgressObject() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.animatedvisualplayer.source)
+    public var source : AnyIAnimatedVisualSource! {
+        get { try! _default.get_Source() }
+        set { try! _default.put_Source(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.animatedvisualplayer.stretch)
+    public var stretch : WinUI.Stretch {
+        get { try! _default.get_Stretch() }
+        set { try! _default.put_Stretch(newValue) }
+    }
+
+    private nonisolated(unsafe) lazy var _IAnimatedVisualPlayer2: __ABI_Microsoft_UI_Xaml_Controls.IAnimatedVisualPlayer2! = getInterfaceForCaching()
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.animatedvisualplayer.animationoptimization)
+    public var animationOptimization : PlayerAnimationOptimization {
+        get { try! _IAnimatedVisualPlayer2.get_AnimationOptimization() }
+        set { try! _IAnimatedVisualPlayer2.put_AnimationOptimization(newValue) }
+    }
+
+    deinit {
+        _default = nil
+        _IAnimatedVisualPlayer2 = nil
+    }
+}
+
+// MARK: - AnimatedVisualPlayer Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Controls {
+    public enum AnimatedVisualPlayerBridge: ComposableBridge {
+        public typealias SwiftProjection = AnimatedVisualPlayer
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedVisualPlayer
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedVisualPlayer>?) -> AnimatedVisualPlayer? {
+            guard let abi = abi else { return nil }
+            return UnsealedWinRTClassWrapper<Composable>.unwrapFrom(base: abi)
+        }
+        public enum IFrameworkElementOverrides : ComposableImpl {
+            public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CIFrameworkElementOverrides
+            public typealias SwiftABI = __ABI_Microsoft_UI_Xaml.IFrameworkElementOverrides
+            public typealias Class = AnimatedVisualPlayer
+            public typealias SwiftProjection = WinRTClassWeakReference<Class>
+            public enum Default : AbiInterface {
+                public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedVisualPlayer
+                public typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IAnimatedVisualPlayer
+            }
+        }
+        @_spi(WinRTInternal)
+        public typealias Composable = IFrameworkElementOverrides
+    }
+
+}
+@_spi(WinRTInternal)
+public class AnimatedVisualPlayerMaker: MakeFromAbi {
+    public typealias SwiftType = AnimatedVisualPlayer
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return AnimatedVisualPlayer(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Controls {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedVisualPlayer: WindowsFoundation.IID = .init(
+        Data1: 0x17F024F0, Data2: 0x1692, Data3: 0x51DD, Data4: ( 0xA4,0xDA,0xF4,0xED,0x64,0x8D,0x61,0x4C ) // 17F024F0-1692-51DD-A4DA-F4ED648D614C
+    ) 
+
+    public class IAnimatedVisualPlayer: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedVisualPlayer }
+
+        public func get_Diagnostics() throws -> Any? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedVisualPlayer.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_Diagnostics(pThis, &valueAbi))
+                }
+            }
+            return __ABI_.AnyWrapper.unwrapFrom(abi: value)
+        }
+
+        public func get_Duration() throws -> WindowsFoundation.TimeSpan {
+            var value: __x_ABI_CWindows_CFoundation_CTimeSpan = .init()
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedVisualPlayer.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Duration(pThis, &value))
+            }
+            return .from(abi: value)
+        }
+
+        public func get_Source() throws -> WinUI.AnyIAnimatedVisualSource? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedVisualPlayer.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_Source(pThis, &valueAbi))
+                }
+            }
+            return __ABI_Microsoft_UI_Xaml_Controls.IAnimatedVisualSourceWrapper.unwrapFrom(abi: value)
+        }
+
+        public func put_Source(_ value: WinUI.AnyIAnimatedVisualSource?) throws {
+            let valueWrapper = __ABI_Microsoft_UI_Xaml_Controls.IAnimatedVisualSourceWrapper(value)
+            let _value = try! valueWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedVisualPlayer.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_Source(pThis, _value))
+            }
+        }
+
+        public func get_FallbackContent() throws -> WinUI.DataTemplate? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedVisualPlayer.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_FallbackContent(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DataTemplateBridge.from(abi: value)
+        }
+
+        public func put_FallbackContent(_ value: WinUI.DataTemplate?) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedVisualPlayer.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_FallbackContent(pThis, RawPointer(value)))
+            }
+        }
+
+        public func get_AutoPlay() throws -> Bool {
+            var value: boolean = 0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedVisualPlayer.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_AutoPlay(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func put_AutoPlay(_ value: Bool) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedVisualPlayer.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_AutoPlay(pThis, .init(from: value)))
+            }
+        }
+
+        public func get_IsAnimatedVisualLoaded() throws -> Bool {
+            var value: boolean = 0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedVisualPlayer.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_IsAnimatedVisualLoaded(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func get_IsPlaying() throws -> Bool {
+            var value: boolean = 0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedVisualPlayer.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_IsPlaying(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func get_PlaybackRate() throws -> Double {
+            var value: DOUBLE = 0.0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedVisualPlayer.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_PlaybackRate(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_PlaybackRate(_ value: Double) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedVisualPlayer.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_PlaybackRate(pThis, value))
+            }
+        }
+
+        public func get_ProgressObject() throws -> WinAppSDK.CompositionObject? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedVisualPlayer.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_ProgressObject(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Composition.CompositionObjectBridge.from(abi: value)
+        }
+
+        public func get_Stretch() throws -> WinUI.Stretch {
+            var value: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CStretch = .init(0)
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedVisualPlayer.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Stretch(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_Stretch(_ value: WinUI.Stretch) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedVisualPlayer.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_Stretch(pThis, value))
+            }
+        }
+
+        public func Pause() throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedVisualPlayer.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.Pause(pThis))
+            }
+        }
+
+        public func PlayAsync(_ fromProgress: Double, _ toProgress: Double, _ looped: Bool) throws -> WindowsFoundation.AnyIAsyncAction? {
+            let (operation) = try ComPtrs.initialize { operationAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedVisualPlayer.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.PlayAsync(pThis, fromProgress, toProgress, .init(from: looped), &operationAbi))
+                }
+            }
+            return __ABI_Windows_Foundation.IAsyncActionWrapper.unwrapFrom(abi: operation)
+        }
+
+        public func Resume() throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedVisualPlayer.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.Resume(pThis))
+            }
+        }
+
+        public func SetProgress(_ progress: Double) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedVisualPlayer.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.SetProgress(pThis, progress))
+            }
+        }
+
+        public func Stop() throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedVisualPlayer.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.Stop(pThis))
+            }
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedVisualPlayer2: WindowsFoundation.IID = .init(
+        Data1: 0xDB33DB95, Data2: 0x9404, Data3: 0x5385, Data4: ( 0xAE,0x32,0x67,0x3E,0x7C,0x35,0x8A,0xD3 ) // DB33DB95-9404-5385-AE32-673E7C358AD3
+    ) 
+
+    public class IAnimatedVisualPlayer2: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedVisualPlayer2 }
+
+        public func get_AnimationOptimization() throws -> WinUI.PlayerAnimationOptimization {
+            var value: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CPlayerAnimationOptimization = .init(0)
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedVisualPlayer2.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_AnimationOptimization(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_AnimationOptimization(_ value: WinUI.PlayerAnimationOptimization) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedVisualPlayer2.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_AnimationOptimization(pThis, value))
+            }
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedVisualPlayerFactory: WindowsFoundation.IID = .init(
+        Data1: 0xEBC0C6E6, Data2: 0xC91A, Data3: 0x5025, Data4: ( 0xB4,0xA4,0xE7,0x86,0xD8,0x3B,0xE1,0xD8 ) // EBC0C6E6-C91A-5025-B4A4-E786D83BE1D8
+    ) 
+
+    public class IAnimatedVisualPlayerFactory: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedVisualPlayerFactory }
+
+        public func CreateInstance(_ baseInterface: UnsealedWinRTClassWrapper<__IMPL_Microsoft_UI_Xaml_Controls.AnimatedVisualPlayerBridge.Composable>?, _ innerInterface: inout WindowsFoundation.IInspectable?) throws -> IAnimatedVisualPlayer {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                let _baseInterface = baseInterface?.toIInspectableABI { $0 }
+                let (_innerInterface) = try ComPtrs.initialize { _innerInterfaceAbi in
+                    _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedVisualPlayerFactory.self) { pThis in
+                        try CHECKED(pThis.pointee.lpVtbl.pointee.CreateInstance(pThis, _baseInterface, &_innerInterfaceAbi, &valueAbi))
+                    }
+                }
+                innerInterface = WindowsFoundation.IInspectable(_innerInterface!)
+            }
+            return IAnimatedVisualPlayer(value!)
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedVisualPlayerStatics: WindowsFoundation.IID = .init(
+        Data1: 0xE3D18D97, Data2: 0xC98B, Data3: 0x5B91, Data4: ( 0x80,0xDB,0xD7,0x0C,0x43,0x6A,0xA4,0x4A ) // E3D18D97-C98B-5B91-80DB-D70C436AA44A
+    ) 
+
+    public class IAnimatedVisualPlayerStatics: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedVisualPlayerStatics }
+
+        public func get_AutoPlayProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedVisualPlayerStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_AutoPlayProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_DiagnosticsProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedVisualPlayerStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_DiagnosticsProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_DurationProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedVisualPlayerStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_DurationProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_FallbackContentProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedVisualPlayerStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_FallbackContentProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_IsAnimatedVisualLoadedProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedVisualPlayerStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_IsAnimatedVisualLoadedProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_IsPlayingProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedVisualPlayerStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_IsPlayingProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_PlaybackRateProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedVisualPlayerStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_PlaybackRateProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_SourceProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedVisualPlayerStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_SourceProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_StretchProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedVisualPlayerStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_StretchProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedVisualPlayerStatics2: WindowsFoundation.IID = .init(
+        Data1: 0x559A4F35, Data2: 0xAA2D, Data3: 0x54E3, Data4: ( 0xA7,0xFF,0x9E,0x83,0x57,0xC1,0x02,0x54 ) // 559A4F35-AA2D-54E3-A7FF-9E8357C10254
+    ) 
+
+    public class IAnimatedVisualPlayerStatics2: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedVisualPlayerStatics2 }
+
+        public func get_AnimationOptimizationProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIAnimatedVisualPlayerStatics2.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_AnimationOptimizationProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
         }
 
     }
@@ -13526,6 +16020,113 @@ extension __ABI_Microsoft_UI_Xaml_Controls {
     }
 
 }
+// MARK: - CleanUpVirtualizedItemEventArgs
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.cleanupvirtualizeditemeventargs)
+@MainActor
+public final class CleanUpVirtualizedItemEventArgs : WinUI.RoutedEventArgs, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.ICleanUpVirtualizedItemEventArgs
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CICleanUpVirtualizedItemEventArgs
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi: fromAbi)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.cleanupvirtualizeditemeventargs.cancel)
+    public var cancel : Bool {
+        get { try! _default.get_Cancel() }
+        set { try! _default.put_Cancel(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.cleanupvirtualizeditemeventargs.uielement)
+    public var uiElement : WinUI.UIElement! {
+        get { try! _default.get_UIElement() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.cleanupvirtualizeditemeventargs.value)
+    public var value : Any! {
+        get { try! _default.get_Value() }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - CleanUpVirtualizedItemEventArgs Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Controls {
+    public enum CleanUpVirtualizedItemEventArgsBridge: AbiBridge {
+        public typealias SwiftProjection = CleanUpVirtualizedItemEventArgs
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CICleanUpVirtualizedItemEventArgs
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CControls_CICleanUpVirtualizedItemEventArgs>?) -> CleanUpVirtualizedItemEventArgs? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class CleanUpVirtualizedItemEventArgsMaker: MakeFromAbi {
+    public typealias SwiftType = CleanUpVirtualizedItemEventArgs
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return CleanUpVirtualizedItemEventArgs(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Controls {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CICleanUpVirtualizedItemEventArgs: WindowsFoundation.IID = .init(
+        Data1: 0x76155AD9, Data2: 0xE394, Data3: 0x5313, Data4: ( 0x83,0x2F,0xE2,0x1C,0xF7,0xB7,0xFB,0x0E ) // 76155AD9-E394-5313-832F-E21CF7B7FB0E
+    ) 
+
+    public class ICleanUpVirtualizedItemEventArgs: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CICleanUpVirtualizedItemEventArgs }
+
+        public func get_Value() throws -> Any? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CICleanUpVirtualizedItemEventArgs.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_Value(pThis, &valueAbi))
+                }
+            }
+            return __ABI_.AnyWrapper.unwrapFrom(abi: value)
+        }
+
+        public func get_UIElement() throws -> WinUI.UIElement? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CICleanUpVirtualizedItemEventArgs.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_UIElement(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.UIElementBridge.from(abi: value)
+        }
+
+        public func get_Cancel() throws -> Bool {
+            var value: boolean = 0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CICleanUpVirtualizedItemEventArgs.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Cancel(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func put_Cancel(_ value: Bool) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CICleanUpVirtualizedItemEventArgs.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_Cancel(pThis, .init(from: value)))
+            }
+        }
+
+    }
+
+}
 // MARK: - ColorChangedEventArgs
 
 /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.colorchangedeventargs)
@@ -16379,6 +18980,117 @@ extension __ABI_Microsoft_UI_Xaml_Controls {
                 innerInterface = WindowsFoundation.IInspectable(_innerInterface!)
             }
             return ICommandBarFlyout(value!)
+        }
+
+    }
+
+}
+// MARK: - CommandBarOverflowPresenter
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.commandbaroverflowpresenter)
+@MainActor
+open class CommandBarOverflowPresenter : WinUI.ItemsControl, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.ICommandBarOverflowPresenter
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CICommandBarOverflowPresenter
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override open func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi: fromAbi)
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init<Composable: ComposableImpl>(
+        composing: Composable.Type,
+        _ createCallback: (UnsealedWinRTClassWrapper<Composable>?, inout WindowsFoundation.IInspectable?) -> Composable.Default.SwiftABI)
+    {
+        super.init(composing: composing, createCallback)
+    }
+    nonisolated override open func queryInterface(_ iid: WindowsFoundation.IID) -> IUnknownRef? {
+        return super.queryInterface(iid)
+    }
+    private static nonisolated(unsafe) var _ICommandBarOverflowPresenterFactory : __ABI_Microsoft_UI_Xaml_Controls.ICommandBarOverflowPresenterFactory =  try! RoGetActivationFactory("Microsoft.UI.Xaml.Controls.CommandBarOverflowPresenter")
+
+    nonisolated override public init() {
+        super.init(composing: __IMPL_Microsoft_UI_Xaml_Controls.CommandBarOverflowPresenterBridge.Composable.self) { baseInterface, innerInterface in 
+            try! Self._ICommandBarOverflowPresenterFactory.CreateInstance(baseInterface, &innerInterface)
+        }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - CommandBarOverflowPresenter Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Controls {
+    public enum CommandBarOverflowPresenterBridge: ComposableBridge {
+        public typealias SwiftProjection = CommandBarOverflowPresenter
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CICommandBarOverflowPresenter
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CControls_CICommandBarOverflowPresenter>?) -> CommandBarOverflowPresenter? {
+            guard let abi = abi else { return nil }
+            return UnsealedWinRTClassWrapper<Composable>.unwrapFrom(base: abi)
+        }
+        public enum IItemsControlOverrides : ComposableImpl {
+            public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIItemsControlOverrides
+            public typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IItemsControlOverrides
+            public typealias Class = CommandBarOverflowPresenter
+            public typealias SwiftProjection = WinRTClassWeakReference<Class>
+            public enum Default : AbiInterface {
+                public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CICommandBarOverflowPresenter
+                public typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.ICommandBarOverflowPresenter
+            }
+        }
+        @_spi(WinRTInternal)
+        public typealias Composable = IItemsControlOverrides
+    }
+
+}
+@_spi(WinRTInternal)
+public class CommandBarOverflowPresenterMaker: MakeFromAbi {
+    public typealias SwiftType = CommandBarOverflowPresenter
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return CommandBarOverflowPresenter(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Controls {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CICommandBarOverflowPresenter: WindowsFoundation.IID = .init(
+        Data1: 0x5FF69946, Data2: 0x9B27, Data3: 0x583B, Data4: ( 0xA3,0xC0,0xD4,0x42,0x44,0xB1,0xBD,0x38 ) // 5FF69946-9B27-583B-A3C0-D44244B1BD38
+    ) 
+
+    public class ICommandBarOverflowPresenter: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CICommandBarOverflowPresenter }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CICommandBarOverflowPresenterFactory: WindowsFoundation.IID = .init(
+        Data1: 0xD066ACF7, Data2: 0x0EF5, Data3: 0x591A, Data4: ( 0x80,0x1E,0x52,0xA0,0x84,0xEE,0xA6,0xEB ) // D066ACF7-0EF5-591A-801E-52A084EEA6EB
+    ) 
+
+    public class ICommandBarOverflowPresenterFactory: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CICommandBarOverflowPresenterFactory }
+
+        public func CreateInstance(_ baseInterface: UnsealedWinRTClassWrapper<__IMPL_Microsoft_UI_Xaml_Controls.CommandBarOverflowPresenterBridge.Composable>?, _ innerInterface: inout WindowsFoundation.IInspectable?) throws -> ICommandBarOverflowPresenter {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                let _baseInterface = baseInterface?.toIInspectableABI { $0 }
+                let (_innerInterface) = try ComPtrs.initialize { _innerInterfaceAbi in
+                    _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CICommandBarOverflowPresenterFactory.self) { pThis in
+                        try CHECKED(pThis.pointee.lpVtbl.pointee.CreateInstance(pThis, _baseInterface, &_innerInterfaceAbi, &valueAbi))
+                    }
+                }
+                innerInterface = WindowsFoundation.IInspectable(_innerInterface!)
+            }
+            return ICommandBarOverflowPresenter(value!)
         }
 
     }
@@ -21981,6 +24693,96 @@ extension ComposableImpl where CABI == __x_ABI_CMicrosoft_CUI_CXaml_CControls_CI
         return .init(lpVtbl: vtblPtr)
     }
 }
+// MARK: - DatePickedEventArgs
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.datepickedeventargs)
+@MainActor
+public final class DatePickedEventArgs : WinUI.DependencyObject, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IDatePickedEventArgs
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIDatePickedEventArgs
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi: fromAbi)
+    }
+
+    private static nonisolated let _defaultFactory: WindowsFoundation.IActivationFactory = try! RoGetActivationFactory("Microsoft.UI.Xaml.Controls.DatePickedEventArgs")
+    nonisolated override public init() {
+        super.init(fromAbi: try! Self._defaultFactory.ActivateInstance())
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.datepickedeventargs.newdate)
+    public var newDate : WindowsFoundation.DateTime {
+        get { try! _default.get_NewDate() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.datepickedeventargs.olddate)
+    public var oldDate : WindowsFoundation.DateTime {
+        get { try! _default.get_OldDate() }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - DatePickedEventArgs Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Controls {
+    public enum DatePickedEventArgsBridge: AbiBridge {
+        public typealias SwiftProjection = DatePickedEventArgs
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIDatePickedEventArgs
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CControls_CIDatePickedEventArgs>?) -> DatePickedEventArgs? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class DatePickedEventArgsMaker: MakeFromAbi {
+    public typealias SwiftType = DatePickedEventArgs
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return DatePickedEventArgs(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Controls {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIDatePickedEventArgs: WindowsFoundation.IID = .init(
+        Data1: 0x001F5D4C, Data2: 0x4AC2, Data3: 0x5E0C, Data4: ( 0x96,0x73,0xE4,0x13,0xC4,0xBD,0x60,0xF3 ) // 001F5D4C-4AC2-5E0C-9673-E413C4BD60F3
+    ) 
+
+    public class IDatePickedEventArgs: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIDatePickedEventArgs }
+
+        public func get_OldDate() throws -> WindowsFoundation.DateTime {
+            var value: __x_ABI_CWindows_CFoundation_CDateTime = .init()
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIDatePickedEventArgs.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_OldDate(pThis, &value))
+            }
+            return .from(abi: value)
+        }
+
+        public func get_NewDate() throws -> WindowsFoundation.DateTime {
+            var value: __x_ABI_CWindows_CFoundation_CDateTime = .init()
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIDatePickedEventArgs.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_NewDate(pThis, &value))
+            }
+            return .from(abi: value)
+        }
+
+    }
+
+}
 // MARK: - DatePicker
 
 /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.datepicker)
@@ -22693,6 +25495,756 @@ extension __ABI_Microsoft_UI_Xaml_Controls {
             let (value) = try ComPtrs.initialize { valueAbi in
                 _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIDatePickerStatics.self) { pThis in
                     try CHECKED(pThis.pointee.lpVtbl.pointee.get_SelectedDateProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+    }
+
+}
+// MARK: - DatePickerFlyout
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.datepickerflyout)
+@MainActor
+public final class DatePickerFlyout : WinUI.PickerFlyoutBase, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IDatePickerFlyout
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIDatePickerFlyout
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi: fromAbi)
+    }
+
+    private static nonisolated let _defaultFactory: WindowsFoundation.IActivationFactory = try! RoGetActivationFactory("Microsoft.UI.Xaml.Controls.DatePickerFlyout")
+    nonisolated override public init() {
+        super.init(fromAbi: try! Self._defaultFactory.ActivateInstance())
+    }
+
+    private static nonisolated let _IDatePickerFlyoutStatics: __ABI_Microsoft_UI_Xaml_Controls.IDatePickerFlyoutStatics = try! RoGetActivationFactory("Microsoft.UI.Xaml.Controls.DatePickerFlyout")
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.datepickerflyout.calendaridentifierproperty)
+    public static var calendarIdentifierProperty : WinUI.DependencyProperty! {
+        get { try! _IDatePickerFlyoutStatics.get_CalendarIdentifierProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.datepickerflyout.dateproperty)
+    public static var dateProperty : WinUI.DependencyProperty! {
+        get { try! _IDatePickerFlyoutStatics.get_DateProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.datepickerflyout.dayformatproperty)
+    public static var dayFormatProperty : WinUI.DependencyProperty! {
+        get { try! _IDatePickerFlyoutStatics.get_DayFormatProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.datepickerflyout.dayvisibleproperty)
+    public static var dayVisibleProperty : WinUI.DependencyProperty! {
+        get { try! _IDatePickerFlyoutStatics.get_DayVisibleProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.datepickerflyout.maxyearproperty)
+    public static var maxYearProperty : WinUI.DependencyProperty! {
+        get { try! _IDatePickerFlyoutStatics.get_MaxYearProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.datepickerflyout.minyearproperty)
+    public static var minYearProperty : WinUI.DependencyProperty! {
+        get { try! _IDatePickerFlyoutStatics.get_MinYearProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.datepickerflyout.monthformatproperty)
+    public static var monthFormatProperty : WinUI.DependencyProperty! {
+        get { try! _IDatePickerFlyoutStatics.get_MonthFormatProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.datepickerflyout.monthvisibleproperty)
+    public static var monthVisibleProperty : WinUI.DependencyProperty! {
+        get { try! _IDatePickerFlyoutStatics.get_MonthVisibleProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.datepickerflyout.yearformatproperty)
+    public static var yearFormatProperty : WinUI.DependencyProperty! {
+        get { try! _IDatePickerFlyoutStatics.get_YearFormatProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.datepickerflyout.yearvisibleproperty)
+    public static var yearVisibleProperty : WinUI.DependencyProperty! {
+        get { try! _IDatePickerFlyoutStatics.get_YearVisibleProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.datepickerflyout.showatasync)
+    public func showAtAsync(_ target: WinUI.FrameworkElement!) throws -> WindowsFoundation.AnyIAsyncOperation<WindowsFoundation.DateTime?>! {
+        try _default.ShowAtAsync(target)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.datepickerflyout.calendaridentifier)
+    public var calendarIdentifier : String {
+        get { try! _default.get_CalendarIdentifier() }
+        set { try! _default.put_CalendarIdentifier(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.datepickerflyout.date)
+    public var date : WindowsFoundation.DateTime {
+        get { try! _default.get_Date() }
+        set { try! _default.put_Date(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.datepickerflyout.dayformat)
+    public var dayFormat : String {
+        get { try! _default.get_DayFormat() }
+        set { try! _default.put_DayFormat(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.datepickerflyout.dayvisible)
+    public var dayVisible : Bool {
+        get { try! _default.get_DayVisible() }
+        set { try! _default.put_DayVisible(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.datepickerflyout.maxyear)
+    public var maxYear : WindowsFoundation.DateTime {
+        get { try! _default.get_MaxYear() }
+        set { try! _default.put_MaxYear(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.datepickerflyout.minyear)
+    public var minYear : WindowsFoundation.DateTime {
+        get { try! _default.get_MinYear() }
+        set { try! _default.put_MinYear(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.datepickerflyout.monthformat)
+    public var monthFormat : String {
+        get { try! _default.get_MonthFormat() }
+        set { try! _default.put_MonthFormat(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.datepickerflyout.monthvisible)
+    public var monthVisible : Bool {
+        get { try! _default.get_MonthVisible() }
+        set { try! _default.put_MonthVisible(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.datepickerflyout.yearformat)
+    public var yearFormat : String {
+        get { try! _default.get_YearFormat() }
+        set { try! _default.put_YearFormat(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.datepickerflyout.yearvisible)
+    public var yearVisible : Bool {
+        get { try! _default.get_YearVisible() }
+        set { try! _default.put_YearVisible(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.datepickerflyout.datepicked)
+    public lazy var datePicked : Event<TypedEventHandler<DatePickerFlyout?, DatePickedEventArgs?>> = {
+      .init(
+        add: { [weak self] handler in
+          try! MainActor.assumeIsolated {
+            guard let this = self?._default else { return .init() }
+            return try this.add_DatePicked(handler)
+          }
+        },
+        remove: { [weak self] token in
+          try? MainActor.assumeIsolated {
+            try self?._default.remove_DatePicked(token)
+          }
+        }
+      )
+    }()
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - DatePickerFlyout Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Controls {
+    public enum DatePickerFlyoutBridge: AbiBridge {
+        public typealias SwiftProjection = DatePickerFlyout
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIDatePickerFlyout
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CControls_CIDatePickerFlyout>?) -> DatePickerFlyout? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class DatePickerFlyoutMaker: MakeFromAbi {
+    public typealias SwiftType = DatePickerFlyout
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return DatePickerFlyout(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Controls {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIDatePickerFlyout: WindowsFoundation.IID = .init(
+        Data1: 0xBA7ECF3C, Data2: 0xEDB1, Data3: 0x593B, Data4: ( 0xA4,0xAC,0xC0,0x98,0x02,0xEA,0xCE,0x99 ) // BA7ECF3C-EDB1-593B-A4AC-C09802EACE99
+    ) 
+
+    public class IDatePickerFlyout: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIDatePickerFlyout }
+
+        public func get_CalendarIdentifier() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIDatePickerFlyout.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_CalendarIdentifier(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func put_CalendarIdentifier(_ value: String) throws {
+            let _value = try! HString(value)
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIDatePickerFlyout.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_CalendarIdentifier(pThis, _value.get()))
+            }
+        }
+
+        public func get_Date() throws -> WindowsFoundation.DateTime {
+            var value: __x_ABI_CWindows_CFoundation_CDateTime = .init()
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIDatePickerFlyout.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Date(pThis, &value))
+            }
+            return .from(abi: value)
+        }
+
+        public func put_Date(_ value: WindowsFoundation.DateTime) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIDatePickerFlyout.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_Date(pThis, .from(swift: value)))
+            }
+        }
+
+        public func get_DayVisible() throws -> Bool {
+            var value: boolean = 0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIDatePickerFlyout.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_DayVisible(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func put_DayVisible(_ value: Bool) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIDatePickerFlyout.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_DayVisible(pThis, .init(from: value)))
+            }
+        }
+
+        public func get_MonthVisible() throws -> Bool {
+            var value: boolean = 0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIDatePickerFlyout.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_MonthVisible(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func put_MonthVisible(_ value: Bool) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIDatePickerFlyout.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_MonthVisible(pThis, .init(from: value)))
+            }
+        }
+
+        public func get_YearVisible() throws -> Bool {
+            var value: boolean = 0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIDatePickerFlyout.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_YearVisible(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func put_YearVisible(_ value: Bool) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIDatePickerFlyout.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_YearVisible(pThis, .init(from: value)))
+            }
+        }
+
+        public func get_MinYear() throws -> WindowsFoundation.DateTime {
+            var value: __x_ABI_CWindows_CFoundation_CDateTime = .init()
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIDatePickerFlyout.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_MinYear(pThis, &value))
+            }
+            return .from(abi: value)
+        }
+
+        public func put_MinYear(_ value: WindowsFoundation.DateTime) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIDatePickerFlyout.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_MinYear(pThis, .from(swift: value)))
+            }
+        }
+
+        public func get_MaxYear() throws -> WindowsFoundation.DateTime {
+            var value: __x_ABI_CWindows_CFoundation_CDateTime = .init()
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIDatePickerFlyout.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_MaxYear(pThis, &value))
+            }
+            return .from(abi: value)
+        }
+
+        public func put_MaxYear(_ value: WindowsFoundation.DateTime) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIDatePickerFlyout.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_MaxYear(pThis, .from(swift: value)))
+            }
+        }
+
+        public func get_DayFormat() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIDatePickerFlyout.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_DayFormat(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func put_DayFormat(_ value: String) throws {
+            let _value = try! HString(value)
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIDatePickerFlyout.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_DayFormat(pThis, _value.get()))
+            }
+        }
+
+        public func get_MonthFormat() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIDatePickerFlyout.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_MonthFormat(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func put_MonthFormat(_ value: String) throws {
+            let _value = try! HString(value)
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIDatePickerFlyout.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_MonthFormat(pThis, _value.get()))
+            }
+        }
+
+        public func get_YearFormat() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIDatePickerFlyout.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_YearFormat(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func put_YearFormat(_ value: String) throws {
+            let _value = try! HString(value)
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIDatePickerFlyout.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_YearFormat(pThis, _value.get()))
+            }
+        }
+
+        public func add_DatePicked(_ handler: TypedEventHandler<WinUI.DatePickerFlyout?, WinUI.DatePickedEventArgs?>?) throws -> EventRegistrationToken {
+            var token: EventRegistrationToken = .init()
+            let handlerWrapper = WinUI.__x_ABI_C__FITypedEventHandler_2___x_ABI_CMicrosoft__CUI__CXaml__CControls__CDatePickerFlyout___x_ABI_CMicrosoft__CUI__CXaml__CControls__CDatePickedEventArgsWrapper(handler)
+            let _handler = try! handlerWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIDatePickerFlyout.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.add_DatePicked(pThis, _handler, &token))
+            }
+            return token
+        }
+
+        public func remove_DatePicked(_ token: EventRegistrationToken) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIDatePickerFlyout.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.remove_DatePicked(pThis, token))
+            }
+        }
+
+        public func ShowAtAsync(_ target: WinUI.FrameworkElement?) throws -> WindowsFoundation.AnyIAsyncOperation<WindowsFoundation.DateTime?>? {
+            let (operation) = try ComPtrs.initialize { operationAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIDatePickerFlyout.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.ShowAtAsync(pThis, RawPointer(target), &operationAbi))
+                }
+            }
+            return WinUI.__x_ABI_C__FIAsyncOperation_1___x_ABI_C__FIReference_1___x_ABI_CWindows__CFoundation__CDateTimeWrapper.unwrapFrom(abi: operation)
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIDatePickerFlyoutStatics: WindowsFoundation.IID = .init(
+        Data1: 0x6A22EF58, Data2: 0x7A7C, Data3: 0x5883, Data4: ( 0x88,0x34,0xA6,0x58,0x45,0x85,0xAF,0x03 ) // 6A22EF58-7A7C-5883-8834-A6584585AF03
+    ) 
+
+    public class IDatePickerFlyoutStatics: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIDatePickerFlyoutStatics }
+
+        public func get_CalendarIdentifierProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIDatePickerFlyoutStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_CalendarIdentifierProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_DateProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIDatePickerFlyoutStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_DateProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_DayVisibleProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIDatePickerFlyoutStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_DayVisibleProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_MonthVisibleProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIDatePickerFlyoutStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_MonthVisibleProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_YearVisibleProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIDatePickerFlyoutStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_YearVisibleProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_MinYearProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIDatePickerFlyoutStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_MinYearProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_MaxYearProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIDatePickerFlyoutStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_MaxYearProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_DayFormatProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIDatePickerFlyoutStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_DayFormatProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_MonthFormatProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIDatePickerFlyoutStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_MonthFormatProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_YearFormatProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIDatePickerFlyoutStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_YearFormatProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+    }
+
+}
+// MARK: - DatePickerFlyoutItem
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.datepickerflyoutitem)
+@MainActor
+public final class DatePickerFlyoutItem : WinUI.DependencyObject, @unchecked Sendable, WinUI.ICustomPropertyProvider {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IDatePickerFlyoutItem
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIDatePickerFlyoutItem
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi: fromAbi)
+    }
+
+    nonisolated override public func queryInterface(_ iid: WindowsFoundation.IID) -> IUnknownRef? {
+        return super.queryInterface(iid)
+    }
+    private static nonisolated let _IDatePickerFlyoutItemStatics: __ABI_Microsoft_UI_Xaml_Controls.IDatePickerFlyoutItemStatics = try! RoGetActivationFactory("Microsoft.UI.Xaml.Controls.DatePickerFlyoutItem")
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.datepickerflyoutitem.primarytextproperty)
+    public static var primaryTextProperty : WinUI.DependencyProperty! {
+        get { try! _IDatePickerFlyoutItemStatics.get_PrimaryTextProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.datepickerflyoutitem.secondarytextproperty)
+    public static var secondaryTextProperty : WinUI.DependencyProperty! {
+        get { try! _IDatePickerFlyoutItemStatics.get_SecondaryTextProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.datepickerflyoutitem.primarytext)
+    public var primaryText : String {
+        get { try! _default.get_PrimaryText() }
+        set { try! _default.put_PrimaryText(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.datepickerflyoutitem.secondarytext)
+    public var secondaryText : String {
+        get { try! _default.get_SecondaryText() }
+        set { try! _default.put_SecondaryText(newValue) }
+    }
+
+    private nonisolated(unsafe) lazy var _ICustomPropertyProvider: __ABI_Microsoft_UI_Xaml_Data.ICustomPropertyProvider! = getInterfaceForCaching()
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.datepickerflyoutitem.getcustomproperty)
+    public func getCustomProperty(_ name: String) throws -> WinUI.AnyICustomProperty! {
+        try _ICustomPropertyProvider.GetCustomProperty(name)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.datepickerflyoutitem.getindexedproperty)
+    public func getIndexedProperty(_ name: String, _ type: WinUI.TypeName) throws -> WinUI.AnyICustomProperty! {
+        try _ICustomPropertyProvider.GetIndexedProperty(name, type)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.datepickerflyoutitem.getstringrepresentation)
+    public func getStringRepresentation() throws -> String {
+        try _ICustomPropertyProvider.GetStringRepresentation()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.datepickerflyoutitem.type)
+    public var type : WinUI.TypeName {
+        get { try! _ICustomPropertyProvider.get_Type() }
+    }
+
+    deinit {
+        _default = nil
+        _ICustomPropertyProvider = nil
+    }
+}
+
+// MARK: - DatePickerFlyoutItem Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Controls {
+    public enum DatePickerFlyoutItemBridge: AbiBridge {
+        public typealias SwiftProjection = DatePickerFlyoutItem
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIDatePickerFlyoutItem
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CControls_CIDatePickerFlyoutItem>?) -> DatePickerFlyoutItem? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class DatePickerFlyoutItemMaker: MakeFromAbi {
+    public typealias SwiftType = DatePickerFlyoutItem
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return DatePickerFlyoutItem(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Controls {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIDatePickerFlyoutItem: WindowsFoundation.IID = .init(
+        Data1: 0xEB7D591E, Data2: 0x1314, Data3: 0x5409, Data4: ( 0x92,0x31,0x5B,0x8E,0x3B,0xE1,0x87,0xA7 ) // EB7D591E-1314-5409-9231-5B8E3BE187A7
+    ) 
+
+    public class IDatePickerFlyoutItem: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIDatePickerFlyoutItem }
+
+        public func get_PrimaryText() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIDatePickerFlyoutItem.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_PrimaryText(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func put_PrimaryText(_ value: String) throws {
+            let _value = try! HString(value)
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIDatePickerFlyoutItem.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_PrimaryText(pThis, _value.get()))
+            }
+        }
+
+        public func get_SecondaryText() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIDatePickerFlyoutItem.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_SecondaryText(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func put_SecondaryText(_ value: String) throws {
+            let _value = try! HString(value)
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIDatePickerFlyoutItem.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_SecondaryText(pThis, _value.get()))
+            }
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIDatePickerFlyoutItemStatics: WindowsFoundation.IID = .init(
+        Data1: 0xDA7140FC, Data2: 0x5613, Data3: 0x5AB2, Data4: ( 0x9A,0xAB,0x36,0xCF,0x39,0x6E,0xF5,0x6C ) // DA7140FC-5613-5AB2-9AAB-36CF396EF56C
+    ) 
+
+    public class IDatePickerFlyoutItemStatics: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIDatePickerFlyoutItemStatics }
+
+        public func get_PrimaryTextProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIDatePickerFlyoutItemStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_PrimaryTextProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_SecondaryTextProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIDatePickerFlyoutItemStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_SecondaryTextProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+    }
+
+}
+// MARK: - DatePickerFlyoutPresenter
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.datepickerflyoutpresenter)
+@MainActor
+public final class DatePickerFlyoutPresenter : WinUI.Control, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IDatePickerFlyoutPresenter
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIDatePickerFlyoutPresenter
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi: fromAbi)
+    }
+
+    private static nonisolated let _IDatePickerFlyoutPresenterStatics: __ABI_Microsoft_UI_Xaml_Controls.IDatePickerFlyoutPresenterStatics = try! RoGetActivationFactory("Microsoft.UI.Xaml.Controls.DatePickerFlyoutPresenter")
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.datepickerflyoutpresenter.isdefaultshadowenabledproperty)
+    public static var isDefaultShadowEnabledProperty : WinUI.DependencyProperty! {
+        get { try! _IDatePickerFlyoutPresenterStatics.get_IsDefaultShadowEnabledProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.datepickerflyoutpresenter.isdefaultshadowenabled)
+    public var isDefaultShadowEnabled : Bool {
+        get { try! _default.get_IsDefaultShadowEnabled() }
+        set { try! _default.put_IsDefaultShadowEnabled(newValue) }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - DatePickerFlyoutPresenter Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Controls {
+    public enum DatePickerFlyoutPresenterBridge: AbiBridge {
+        public typealias SwiftProjection = DatePickerFlyoutPresenter
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIDatePickerFlyoutPresenter
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CControls_CIDatePickerFlyoutPresenter>?) -> DatePickerFlyoutPresenter? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class DatePickerFlyoutPresenterMaker: MakeFromAbi {
+    public typealias SwiftType = DatePickerFlyoutPresenter
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return DatePickerFlyoutPresenter(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Controls {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIDatePickerFlyoutPresenter: WindowsFoundation.IID = .init(
+        Data1: 0x1ADFDA34, Data2: 0x60F5, Data3: 0x501B, Data4: ( 0xB8,0xE2,0x73,0xA4,0x9C,0xAD,0x67,0x12 ) // 1ADFDA34-60F5-501B-B8E2-73A49CAD6712
+    ) 
+
+    public class IDatePickerFlyoutPresenter: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIDatePickerFlyoutPresenter }
+
+        public func get_IsDefaultShadowEnabled() throws -> Bool {
+            var value: boolean = 0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIDatePickerFlyoutPresenter.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_IsDefaultShadowEnabled(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func put_IsDefaultShadowEnabled(_ value: Bool) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIDatePickerFlyoutPresenter.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_IsDefaultShadowEnabled(pThis, .init(from: value)))
+            }
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIDatePickerFlyoutPresenterStatics: WindowsFoundation.IID = .init(
+        Data1: 0x611359B5, Data2: 0x1AA8, Data3: 0x528C, Data4: ( 0x8E,0x57,0x03,0x78,0xA9,0xE7,0x1C,0x57 ) // 611359B5-1AA8-528C-8E57-0378A9E71C57
+    ) 
+
+    public class IDatePickerFlyoutPresenterStatics: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIDatePickerFlyoutPresenterStatics }
+
+        public func get_IsDefaultShadowEnabledProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIDatePickerFlyoutPresenterStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_IsDefaultShadowEnabledProperty(pThis, &valueAbi))
                 }
             }
             return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
@@ -26621,6 +30173,117 @@ extension __ABI_Microsoft_UI_Xaml_Controls {
     }
 
 }
+// MARK: - GridViewHeaderItem
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.gridviewheaderitem)
+@MainActor
+open class GridViewHeaderItem : WinUI.ListViewBaseHeaderItem, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IGridViewHeaderItem
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIGridViewHeaderItem
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override open func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi: fromAbi)
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init<Composable: ComposableImpl>(
+        composing: Composable.Type,
+        _ createCallback: (UnsealedWinRTClassWrapper<Composable>?, inout WindowsFoundation.IInspectable?) -> Composable.Default.SwiftABI)
+    {
+        super.init(composing: composing, createCallback)
+    }
+    nonisolated override open func queryInterface(_ iid: WindowsFoundation.IID) -> IUnknownRef? {
+        return super.queryInterface(iid)
+    }
+    private static nonisolated(unsafe) var _IGridViewHeaderItemFactory : __ABI_Microsoft_UI_Xaml_Controls.IGridViewHeaderItemFactory =  try! RoGetActivationFactory("Microsoft.UI.Xaml.Controls.GridViewHeaderItem")
+
+    nonisolated public init() {
+        super.init(composing: __IMPL_Microsoft_UI_Xaml_Controls.GridViewHeaderItemBridge.Composable.self) { baseInterface, innerInterface in 
+            try! Self._IGridViewHeaderItemFactory.CreateInstance(baseInterface, &innerInterface)
+        }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - GridViewHeaderItem Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Controls {
+    public enum GridViewHeaderItemBridge: ComposableBridge {
+        public typealias SwiftProjection = GridViewHeaderItem
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIGridViewHeaderItem
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CControls_CIGridViewHeaderItem>?) -> GridViewHeaderItem? {
+            guard let abi = abi else { return nil }
+            return UnsealedWinRTClassWrapper<Composable>.unwrapFrom(base: abi)
+        }
+        public enum IContentControlOverrides : ComposableImpl {
+            public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIContentControlOverrides
+            public typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IContentControlOverrides
+            public typealias Class = GridViewHeaderItem
+            public typealias SwiftProjection = WinRTClassWeakReference<Class>
+            public enum Default : AbiInterface {
+                public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIGridViewHeaderItem
+                public typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IGridViewHeaderItem
+            }
+        }
+        @_spi(WinRTInternal)
+        public typealias Composable = IContentControlOverrides
+    }
+
+}
+@_spi(WinRTInternal)
+public class GridViewHeaderItemMaker: MakeFromAbi {
+    public typealias SwiftType = GridViewHeaderItem
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return GridViewHeaderItem(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Controls {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIGridViewHeaderItem: WindowsFoundation.IID = .init(
+        Data1: 0x2C90C3E0, Data2: 0x3245, Data3: 0x55D6, Data4: ( 0x9D,0x98,0x0F,0xD9,0x54,0x0E,0x92,0x0F ) // 2C90C3E0-3245-55D6-9D98-0FD9540E920F
+    ) 
+
+    public class IGridViewHeaderItem: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIGridViewHeaderItem }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIGridViewHeaderItemFactory: WindowsFoundation.IID = .init(
+        Data1: 0x2518F012, Data2: 0x54DF, Data3: 0x587E, Data4: ( 0x92,0xB3,0xBD,0x86,0x07,0x5B,0x71,0xCF ) // 2518F012-54DF-587E-92B3-BD86075B71CF
+    ) 
+
+    public class IGridViewHeaderItemFactory: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIGridViewHeaderItemFactory }
+
+        public func CreateInstance(_ baseInterface: UnsealedWinRTClassWrapper<__IMPL_Microsoft_UI_Xaml_Controls.GridViewHeaderItemBridge.Composable>?, _ innerInterface: inout WindowsFoundation.IInspectable?) throws -> IGridViewHeaderItem {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                let _baseInterface = baseInterface?.toIInspectableABI { $0 }
+                let (_innerInterface) = try ComPtrs.initialize { _innerInterfaceAbi in
+                    _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIGridViewHeaderItemFactory.self) { pThis in
+                        try CHECKED(pThis.pointee.lpVtbl.pointee.CreateInstance(pThis, _baseInterface, &_innerInterfaceAbi, &valueAbi))
+                    }
+                }
+                innerInterface = WindowsFoundation.IInspectable(_innerInterface!)
+            }
+            return IGridViewHeaderItem(value!)
+        }
+
+    }
+
+}
 // MARK: - GridViewItem
 
 /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.gridviewitem)
@@ -26741,6 +30404,117 @@ extension __ABI_Microsoft_UI_Xaml_Controls {
                 innerInterface = WindowsFoundation.IInspectable(_innerInterface!)
             }
             return IGridViewItem(value!)
+        }
+
+    }
+
+}
+// MARK: - GroupItem
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.groupitem)
+@MainActor
+open class GroupItem : WinUI.ContentControl, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IGroupItem
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIGroupItem
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override open func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi: fromAbi)
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init<Composable: ComposableImpl>(
+        composing: Composable.Type,
+        _ createCallback: (UnsealedWinRTClassWrapper<Composable>?, inout WindowsFoundation.IInspectable?) -> Composable.Default.SwiftABI)
+    {
+        super.init(composing: composing, createCallback)
+    }
+    nonisolated override open func queryInterface(_ iid: WindowsFoundation.IID) -> IUnknownRef? {
+        return super.queryInterface(iid)
+    }
+    private static nonisolated(unsafe) var _IGroupItemFactory : __ABI_Microsoft_UI_Xaml_Controls.IGroupItemFactory =  try! RoGetActivationFactory("Microsoft.UI.Xaml.Controls.GroupItem")
+
+    nonisolated override public init() {
+        super.init(composing: __IMPL_Microsoft_UI_Xaml_Controls.GroupItemBridge.Composable.self) { baseInterface, innerInterface in 
+            try! Self._IGroupItemFactory.CreateInstance(baseInterface, &innerInterface)
+        }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - GroupItem Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Controls {
+    public enum GroupItemBridge: ComposableBridge {
+        public typealias SwiftProjection = GroupItem
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIGroupItem
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CControls_CIGroupItem>?) -> GroupItem? {
+            guard let abi = abi else { return nil }
+            return UnsealedWinRTClassWrapper<Composable>.unwrapFrom(base: abi)
+        }
+        public enum IContentControlOverrides : ComposableImpl {
+            public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIContentControlOverrides
+            public typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IContentControlOverrides
+            public typealias Class = GroupItem
+            public typealias SwiftProjection = WinRTClassWeakReference<Class>
+            public enum Default : AbiInterface {
+                public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIGroupItem
+                public typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IGroupItem
+            }
+        }
+        @_spi(WinRTInternal)
+        public typealias Composable = IContentControlOverrides
+    }
+
+}
+@_spi(WinRTInternal)
+public class GroupItemMaker: MakeFromAbi {
+    public typealias SwiftType = GroupItem
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return GroupItem(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Controls {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIGroupItem: WindowsFoundation.IID = .init(
+        Data1: 0x60E5A62B, Data2: 0x9DF9, Data3: 0x5DBD, Data4: ( 0x95,0x51,0x1D,0x9E,0x0F,0x6C,0xC3,0xC3 ) // 60E5A62B-9DF9-5DBD-9551-1D9E0F6CC3C3
+    ) 
+
+    public class IGroupItem: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIGroupItem }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIGroupItemFactory: WindowsFoundation.IID = .init(
+        Data1: 0x7C1D5F85, Data2: 0x12A6, Data3: 0x5E54, Data4: ( 0x8C,0x3D,0xEF,0x44,0xDD,0x40,0xF1,0xBD ) // 7C1D5F85-12A6-5E54-8C3D-EF44DD40F1BD
+    ) 
+
+    public class IGroupItemFactory: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIGroupItemFactory }
+
+        public func CreateInstance(_ baseInterface: UnsealedWinRTClassWrapper<__IMPL_Microsoft_UI_Xaml_Controls.GroupItemBridge.Composable>?, _ innerInterface: inout WindowsFoundation.IInspectable?) throws -> IGroupItem {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                let _baseInterface = baseInterface?.toIInspectableABI { $0 }
+                let (_innerInterface) = try ComPtrs.initialize { _innerInterfaceAbi in
+                    _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIGroupItemFactory.self) { pThis in
+                        try CHECKED(pThis.pointee.lpVtbl.pointee.CreateInstance(pThis, _baseInterface, &_innerInterfaceAbi, &valueAbi))
+                    }
+                }
+                innerInterface = WindowsFoundation.IInspectable(_innerInterface!)
+            }
+            return IGroupItem(value!)
         }
 
     }
@@ -27232,6 +31006,1047 @@ extension ComposableImpl where CABI == __x_ABI_CMicrosoft_CUI_CXaml_CControls_CI
         let vtblPtr = withUnsafeMutablePointer(to: &__ABI_Microsoft_UI_Xaml_Controls.IGroupStyleSelectorOverridesVTable) { $0 }
         return .init(lpVtbl: vtblPtr)
     }
+}
+// MARK: - HasValidationErrorsChangedEventArgs
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.hasvalidationerrorschangedeventargs)
+@MainActor
+public final class HasValidationErrorsChangedEventArgs : WinRTClass, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IHasValidationErrorsChangedEventArgs
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIHasValidationErrorsChangedEventArgs
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.hasvalidationerrorschangedeventargs.newvalue)
+    public var newValue : Bool {
+        get { try! _default.get_NewValue() }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - HasValidationErrorsChangedEventArgs Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Controls {
+    public enum HasValidationErrorsChangedEventArgsBridge: AbiBridge {
+        public typealias SwiftProjection = HasValidationErrorsChangedEventArgs
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIHasValidationErrorsChangedEventArgs
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CControls_CIHasValidationErrorsChangedEventArgs>?) -> HasValidationErrorsChangedEventArgs? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class HasValidationErrorsChangedEventArgsMaker: MakeFromAbi {
+    public typealias SwiftType = HasValidationErrorsChangedEventArgs
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return HasValidationErrorsChangedEventArgs(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Controls {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIHasValidationErrorsChangedEventArgs: WindowsFoundation.IID = .init(
+        Data1: 0xE1F0F2CF, Data2: 0xB0EF, Data3: 0x5F56, Data4: ( 0xB5,0x97,0xF0,0x77,0x1F,0x5C,0xFF,0xD2 ) // E1F0F2CF-B0EF-5F56-B597-F0771F5CFFD2
+    ) 
+
+    public class IHasValidationErrorsChangedEventArgs: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIHasValidationErrorsChangedEventArgs }
+
+        public func get_NewValue() throws -> Bool {
+            var value: boolean = 0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIHasValidationErrorsChangedEventArgs.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_NewValue(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+    }
+
+}
+// MARK: - Hub
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.hub)
+@MainActor
+open class Hub : WinUI.Control, @unchecked Sendable, ISemanticZoomInformation {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IHub
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIHub
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override open func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi: fromAbi)
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init<Composable: ComposableImpl>(
+        composing: Composable.Type,
+        _ createCallback: (UnsealedWinRTClassWrapper<Composable>?, inout WindowsFoundation.IInspectable?) -> Composable.Default.SwiftABI)
+    {
+        super.init(composing: composing, createCallback)
+    }
+    nonisolated override open func queryInterface(_ iid: WindowsFoundation.IID) -> IUnknownRef? {
+        return super.queryInterface(iid)
+    }
+    private static nonisolated(unsafe) var _IHubFactory : __ABI_Microsoft_UI_Xaml_Controls.IHubFactory =  try! RoGetActivationFactory("Microsoft.UI.Xaml.Controls.Hub")
+
+    nonisolated override public init() {
+        super.init(composing: __IMPL_Microsoft_UI_Xaml_Controls.HubBridge.Composable.self) { baseInterface, innerInterface in 
+            try! Self._IHubFactory.CreateInstance(baseInterface, &innerInterface)
+        }
+    }
+
+    private static nonisolated let _IHubStatics: __ABI_Microsoft_UI_Xaml_Controls.IHubStatics = try! RoGetActivationFactory("Microsoft.UI.Xaml.Controls.Hub")
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.hub.defaultsectionindexproperty)
+    public class var defaultSectionIndexProperty : WinUI.DependencyProperty! {
+        get { try! _IHubStatics.get_DefaultSectionIndexProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.hub.headerproperty)
+    public class var headerProperty : WinUI.DependencyProperty! {
+        get { try! _IHubStatics.get_HeaderProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.hub.headertemplateproperty)
+    public class var headerTemplateProperty : WinUI.DependencyProperty! {
+        get { try! _IHubStatics.get_HeaderTemplateProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.hub.isactiveviewproperty)
+    public class var isActiveViewProperty : WinUI.DependencyProperty! {
+        get { try! _IHubStatics.get_IsActiveViewProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.hub.iszoomedinviewproperty)
+    public class var isZoomedInViewProperty : WinUI.DependencyProperty! {
+        get { try! _IHubStatics.get_IsZoomedInViewProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.hub.orientationproperty)
+    public class var orientationProperty : WinUI.DependencyProperty! {
+        get { try! _IHubStatics.get_OrientationProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.hub.semanticzoomownerproperty)
+    public class var semanticZoomOwnerProperty : WinUI.DependencyProperty! {
+        get { try! _IHubStatics.get_SemanticZoomOwnerProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.hub.scrolltosection)
+    public func scrollToSection(_ section: HubSection!) throws {
+        try _default.ScrollToSection(section)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.hub.defaultsectionindex)
+    public var defaultSectionIndex : Int32 {
+        get { try! _default.get_DefaultSectionIndex() }
+        set { try! _default.put_DefaultSectionIndex(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.hub.header)
+    public var header : Any! {
+        get { try! _default.get_Header() }
+        set { try! _default.put_Header(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.hub.headertemplate)
+    public var headerTemplate : WinUI.DataTemplate! {
+        get { try! _default.get_HeaderTemplate() }
+        set { try! _default.put_HeaderTemplate(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.hub.orientation)
+    public var orientation : Orientation {
+        get { try! _default.get_Orientation() }
+        set { try! _default.put_Orientation(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.hub.sectionheaders)
+    public var sectionHeaders : WindowsFoundation.AnyIObservableVector<Any?>! {
+        get { try! _default.get_SectionHeaders() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.hub.sections)
+    public var sections : WindowsFoundation.AnyIVector<HubSection?>! {
+        get { try! _default.get_Sections() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.hub.sectionsinview)
+    public var sectionsInView : WindowsFoundation.AnyIVector<HubSection?>! {
+        get { try! _default.get_SectionsInView() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.hub.sectionheaderclick)
+    public lazy var sectionHeaderClick : Event<HubSectionHeaderClickEventHandler> = {
+      .init(
+        add: { [weak self] handler in
+          try! MainActor.assumeIsolated {
+            guard let this = self?._default else { return .init() }
+            return try this.add_SectionHeaderClick(handler)
+          }
+        },
+        remove: { [weak self] token in
+          try? MainActor.assumeIsolated {
+            try self?._default.remove_SectionHeaderClick(token)
+          }
+        }
+      )
+    }()
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.hub.sectionsinviewchanged)
+    public lazy var sectionsInViewChanged : Event<SectionsInViewChangedEventHandler> = {
+      .init(
+        add: { [weak self] handler in
+          try! MainActor.assumeIsolated {
+            guard let this = self?._default else { return .init() }
+            return try this.add_SectionsInViewChanged(handler)
+          }
+        },
+        remove: { [weak self] token in
+          try? MainActor.assumeIsolated {
+            try self?._default.remove_SectionsInViewChanged(token)
+          }
+        }
+      )
+    }()
+
+    private nonisolated(unsafe) lazy var _ISemanticZoomInformation: __ABI_Microsoft_UI_Xaml_Controls.ISemanticZoomInformation! = getInterfaceForCaching()
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.hub.initializeviewchange)
+    public func initializeViewChange() throws {
+        try _ISemanticZoomInformation.InitializeViewChange()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.hub.completeviewchange)
+    public func completeViewChange() throws {
+        try _ISemanticZoomInformation.CompleteViewChange()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.hub.makevisible)
+    public func makeVisible(_ item: SemanticZoomLocation!) throws {
+        try _ISemanticZoomInformation.MakeVisible(item)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.hub.startviewchangefrom)
+    public func startViewChangeFrom(_ source: SemanticZoomLocation!, _ destination: SemanticZoomLocation!) throws {
+        try _ISemanticZoomInformation.StartViewChangeFrom(source, destination)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.hub.startviewchangeto)
+    public func startViewChangeTo(_ source: SemanticZoomLocation!, _ destination: SemanticZoomLocation!) throws {
+        try _ISemanticZoomInformation.StartViewChangeTo(source, destination)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.hub.completeviewchangefrom)
+    public func completeViewChangeFrom(_ source: SemanticZoomLocation!, _ destination: SemanticZoomLocation!) throws {
+        try _ISemanticZoomInformation.CompleteViewChangeFrom(source, destination)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.hub.completeviewchangeto)
+    public func completeViewChangeTo(_ source: SemanticZoomLocation!, _ destination: SemanticZoomLocation!) throws {
+        try _ISemanticZoomInformation.CompleteViewChangeTo(source, destination)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.hub.isactiveview)
+    public var isActiveView : Bool {
+        get { try! _ISemanticZoomInformation.get_IsActiveView() }
+        set { try! _ISemanticZoomInformation.put_IsActiveView(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.hub.iszoomedinview)
+    public var isZoomedInView : Bool {
+        get { try! _ISemanticZoomInformation.get_IsZoomedInView() }
+        set { try! _ISemanticZoomInformation.put_IsZoomedInView(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.hub.semanticzoomowner)
+    public var semanticZoomOwner : SemanticZoom! {
+        get { try! _ISemanticZoomInformation.get_SemanticZoomOwner() }
+        set { try! _ISemanticZoomInformation.put_SemanticZoomOwner(newValue) }
+    }
+
+    deinit {
+        _default = nil
+        _ISemanticZoomInformation = nil
+    }
+}
+
+// MARK: - Hub Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Controls {
+    public enum HubBridge: ComposableBridge {
+        public typealias SwiftProjection = Hub
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIHub
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CControls_CIHub>?) -> Hub? {
+            guard let abi = abi else { return nil }
+            return UnsealedWinRTClassWrapper<Composable>.unwrapFrom(base: abi)
+        }
+        public enum IControlOverrides : ComposableImpl {
+            public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIControlOverrides
+            public typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IControlOverrides
+            public typealias Class = Hub
+            public typealias SwiftProjection = WinRTClassWeakReference<Class>
+            public enum Default : AbiInterface {
+                public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIHub
+                public typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IHub
+            }
+        }
+        @_spi(WinRTInternal)
+        public typealias Composable = IControlOverrides
+    }
+
+}
+@_spi(WinRTInternal)
+public class HubMaker: MakeFromAbi {
+    public typealias SwiftType = Hub
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return Hub(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Controls {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIHub: WindowsFoundation.IID = .init(
+        Data1: 0xB867E995, Data2: 0x0F2E, Data3: 0x51A6, Data4: ( 0xA0,0x90,0xE0,0xBE,0x2E,0x7C,0xF3,0xEC ) // B867E995-0F2E-51A6-A090-E0BE2E7CF3EC
+    ) 
+
+    public class IHub: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIHub }
+
+        public func get_Header() throws -> Any? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIHub.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_Header(pThis, &valueAbi))
+                }
+            }
+            return __ABI_.AnyWrapper.unwrapFrom(abi: value)
+        }
+
+        public func put_Header(_ value: Any?) throws {
+            let valueWrapper = __ABI_.AnyWrapper(value)
+            let _value = try! valueWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIHub.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_Header(pThis, _value))
+            }
+        }
+
+        public func get_HeaderTemplate() throws -> WinUI.DataTemplate? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIHub.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_HeaderTemplate(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DataTemplateBridge.from(abi: value)
+        }
+
+        public func put_HeaderTemplate(_ value: WinUI.DataTemplate?) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIHub.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_HeaderTemplate(pThis, RawPointer(value)))
+            }
+        }
+
+        public func get_Orientation() throws -> WinUI.Orientation {
+            var value: __x_ABI_CMicrosoft_CUI_CXaml_CControls_COrientation = .init(0)
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIHub.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Orientation(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_Orientation(_ value: WinUI.Orientation) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIHub.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_Orientation(pThis, value))
+            }
+        }
+
+        public func get_DefaultSectionIndex() throws -> Int32 {
+            var value: INT32 = 0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIHub.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_DefaultSectionIndex(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_DefaultSectionIndex(_ value: Int32) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIHub.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_DefaultSectionIndex(pThis, value))
+            }
+        }
+
+        public func get_Sections() throws -> WindowsFoundation.AnyIVector<WinUI.HubSection?>? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIHub.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_Sections(pThis, &valueAbi))
+                }
+            }
+            return WinUI.__x_ABI_C__FIVector_1___x_ABI_CMicrosoft__CUI__CXaml__CControls__CHubSectionWrapper.unwrapFrom(abi: value)
+        }
+
+        public func get_SectionsInView() throws -> WindowsFoundation.AnyIVector<WinUI.HubSection?>? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIHub.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_SectionsInView(pThis, &valueAbi))
+                }
+            }
+            return WinUI.__x_ABI_C__FIVector_1___x_ABI_CMicrosoft__CUI__CXaml__CControls__CHubSectionWrapper.unwrapFrom(abi: value)
+        }
+
+        public func get_SectionHeaders() throws -> WindowsFoundation.AnyIObservableVector<Any?>? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIHub.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_SectionHeaders(pThis, &valueAbi))
+                }
+            }
+            return WinUI.__x_ABI_C__FIObservableVector_1_IInspectableWrapper.unwrapFrom(abi: value)
+        }
+
+        public func add_SectionHeaderClick(_ handler: WinUI.HubSectionHeaderClickEventHandler?) throws -> EventRegistrationToken {
+            var token: EventRegistrationToken = .init()
+            let handlerWrapper = __ABI_Microsoft_UI_Xaml_Controls.HubSectionHeaderClickEventHandlerWrapper(handler)
+            let _handler = try! handlerWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIHub.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.add_SectionHeaderClick(pThis, _handler, &token))
+            }
+            return token
+        }
+
+        public func remove_SectionHeaderClick(_ token: EventRegistrationToken) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIHub.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.remove_SectionHeaderClick(pThis, token))
+            }
+        }
+
+        public func add_SectionsInViewChanged(_ handler: WinUI.SectionsInViewChangedEventHandler?) throws -> EventRegistrationToken {
+            var token: EventRegistrationToken = .init()
+            let handlerWrapper = __ABI_Microsoft_UI_Xaml_Controls.SectionsInViewChangedEventHandlerWrapper(handler)
+            let _handler = try! handlerWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIHub.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.add_SectionsInViewChanged(pThis, _handler, &token))
+            }
+            return token
+        }
+
+        public func remove_SectionsInViewChanged(_ token: EventRegistrationToken) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIHub.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.remove_SectionsInViewChanged(pThis, token))
+            }
+        }
+
+        public func ScrollToSection(_ section: WinUI.HubSection?) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIHub.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.ScrollToSection(pThis, RawPointer(section)))
+            }
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIHubFactory: WindowsFoundation.IID = .init(
+        Data1: 0x520D3572, Data2: 0xF141, Data3: 0x58BD, Data4: ( 0xB2,0xA7,0x33,0x52,0x63,0x0F,0xC1,0xE2 ) // 520D3572-F141-58BD-B2A7-3352630FC1E2
+    ) 
+
+    public class IHubFactory: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIHubFactory }
+
+        public func CreateInstance(_ baseInterface: UnsealedWinRTClassWrapper<__IMPL_Microsoft_UI_Xaml_Controls.HubBridge.Composable>?, _ innerInterface: inout WindowsFoundation.IInspectable?) throws -> IHub {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                let _baseInterface = baseInterface?.toIInspectableABI { $0 }
+                let (_innerInterface) = try ComPtrs.initialize { _innerInterfaceAbi in
+                    _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIHubFactory.self) { pThis in
+                        try CHECKED(pThis.pointee.lpVtbl.pointee.CreateInstance(pThis, _baseInterface, &_innerInterfaceAbi, &valueAbi))
+                    }
+                }
+                innerInterface = WindowsFoundation.IInspectable(_innerInterface!)
+            }
+            return IHub(value!)
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIHubStatics: WindowsFoundation.IID = .init(
+        Data1: 0x2834E932, Data2: 0xABF1, Data3: 0x5E07, Data4: ( 0xAE,0xAE,0x63,0x3B,0x72,0x6B,0x78,0xCB ) // 2834E932-ABF1-5E07-AEAE-633B726B78CB
+    ) 
+
+    public class IHubStatics: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIHubStatics }
+
+        public func get_HeaderProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIHubStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_HeaderProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_HeaderTemplateProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIHubStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_HeaderTemplateProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_OrientationProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIHubStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_OrientationProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_DefaultSectionIndexProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIHubStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_DefaultSectionIndexProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_SemanticZoomOwnerProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIHubStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_SemanticZoomOwnerProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_IsActiveViewProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIHubStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_IsActiveViewProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_IsZoomedInViewProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIHubStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_IsZoomedInViewProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+    }
+
+}
+// MARK: - HubSection
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.hubsection)
+@MainActor
+open class HubSection : WinUI.Control, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IHubSection
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIHubSection
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override open func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi: fromAbi)
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init<Composable: ComposableImpl>(
+        composing: Composable.Type,
+        _ createCallback: (UnsealedWinRTClassWrapper<Composable>?, inout WindowsFoundation.IInspectable?) -> Composable.Default.SwiftABI)
+    {
+        super.init(composing: composing, createCallback)
+    }
+    nonisolated override open func queryInterface(_ iid: WindowsFoundation.IID) -> IUnknownRef? {
+        return super.queryInterface(iid)
+    }
+    private static nonisolated(unsafe) var _IHubSectionFactory : __ABI_Microsoft_UI_Xaml_Controls.IHubSectionFactory =  try! RoGetActivationFactory("Microsoft.UI.Xaml.Controls.HubSection")
+
+    nonisolated override public init() {
+        super.init(composing: __IMPL_Microsoft_UI_Xaml_Controls.HubSectionBridge.Composable.self) { baseInterface, innerInterface in 
+            try! Self._IHubSectionFactory.CreateInstance(baseInterface, &innerInterface)
+        }
+    }
+
+    private static nonisolated let _IHubSectionStatics: __ABI_Microsoft_UI_Xaml_Controls.IHubSectionStatics = try! RoGetActivationFactory("Microsoft.UI.Xaml.Controls.HubSection")
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.hubsection.contenttemplateproperty)
+    public class var contentTemplateProperty : WinUI.DependencyProperty! {
+        get { try! _IHubSectionStatics.get_ContentTemplateProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.hubsection.headerproperty)
+    public class var headerProperty : WinUI.DependencyProperty! {
+        get { try! _IHubSectionStatics.get_HeaderProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.hubsection.headertemplateproperty)
+    public class var headerTemplateProperty : WinUI.DependencyProperty! {
+        get { try! _IHubSectionStatics.get_HeaderTemplateProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.hubsection.isheaderinteractiveproperty)
+    public class var isHeaderInteractiveProperty : WinUI.DependencyProperty! {
+        get { try! _IHubSectionStatics.get_IsHeaderInteractiveProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.hubsection.contenttemplate)
+    public var contentTemplate : WinUI.DataTemplate! {
+        get { try! _default.get_ContentTemplate() }
+        set { try! _default.put_ContentTemplate(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.hubsection.header)
+    public var header : Any! {
+        get { try! _default.get_Header() }
+        set { try! _default.put_Header(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.hubsection.headertemplate)
+    public var headerTemplate : WinUI.DataTemplate! {
+        get { try! _default.get_HeaderTemplate() }
+        set { try! _default.put_HeaderTemplate(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.hubsection.isheaderinteractive)
+    public var isHeaderInteractive : Bool {
+        get { try! _default.get_IsHeaderInteractive() }
+        set { try! _default.put_IsHeaderInteractive(newValue) }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - HubSection Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Controls {
+    public enum HubSectionBridge: ComposableBridge {
+        public typealias SwiftProjection = HubSection
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIHubSection
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CControls_CIHubSection>?) -> HubSection? {
+            guard let abi = abi else { return nil }
+            return UnsealedWinRTClassWrapper<Composable>.unwrapFrom(base: abi)
+        }
+        public enum IControlOverrides : ComposableImpl {
+            public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIControlOverrides
+            public typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IControlOverrides
+            public typealias Class = HubSection
+            public typealias SwiftProjection = WinRTClassWeakReference<Class>
+            public enum Default : AbiInterface {
+                public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIHubSection
+                public typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IHubSection
+            }
+        }
+        @_spi(WinRTInternal)
+        public typealias Composable = IControlOverrides
+    }
+
+}
+@_spi(WinRTInternal)
+public class HubSectionMaker: MakeFromAbi {
+    public typealias SwiftType = HubSection
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return HubSection(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Controls {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIHubSection: WindowsFoundation.IID = .init(
+        Data1: 0x9904A65B, Data2: 0x89FF, Data3: 0x5644, Data4: ( 0x89,0x61,0x9A,0xDB,0xD0,0x13,0x53,0x24 ) // 9904A65B-89FF-5644-8961-9ADBD0135324
+    ) 
+
+    public class IHubSection: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIHubSection }
+
+        public func get_Header() throws -> Any? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIHubSection.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_Header(pThis, &valueAbi))
+                }
+            }
+            return __ABI_.AnyWrapper.unwrapFrom(abi: value)
+        }
+
+        public func put_Header(_ value: Any?) throws {
+            let valueWrapper = __ABI_.AnyWrapper(value)
+            let _value = try! valueWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIHubSection.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_Header(pThis, _value))
+            }
+        }
+
+        public func get_HeaderTemplate() throws -> WinUI.DataTemplate? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIHubSection.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_HeaderTemplate(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DataTemplateBridge.from(abi: value)
+        }
+
+        public func put_HeaderTemplate(_ value: WinUI.DataTemplate?) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIHubSection.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_HeaderTemplate(pThis, RawPointer(value)))
+            }
+        }
+
+        public func get_ContentTemplate() throws -> WinUI.DataTemplate? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIHubSection.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_ContentTemplate(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DataTemplateBridge.from(abi: value)
+        }
+
+        public func put_ContentTemplate(_ value: WinUI.DataTemplate?) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIHubSection.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_ContentTemplate(pThis, RawPointer(value)))
+            }
+        }
+
+        public func get_IsHeaderInteractive() throws -> Bool {
+            var value: boolean = 0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIHubSection.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_IsHeaderInteractive(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func put_IsHeaderInteractive(_ value: Bool) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIHubSection.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_IsHeaderInteractive(pThis, .init(from: value)))
+            }
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIHubSectionFactory: WindowsFoundation.IID = .init(
+        Data1: 0x63CE16F2, Data2: 0xFB52, Data3: 0x5818, Data4: ( 0x83,0x6F,0xC0,0x97,0xAA,0x9C,0x07,0x2D ) // 63CE16F2-FB52-5818-836F-C097AA9C072D
+    ) 
+
+    public class IHubSectionFactory: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIHubSectionFactory }
+
+        public func CreateInstance(_ baseInterface: UnsealedWinRTClassWrapper<__IMPL_Microsoft_UI_Xaml_Controls.HubSectionBridge.Composable>?, _ innerInterface: inout WindowsFoundation.IInspectable?) throws -> IHubSection {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                let _baseInterface = baseInterface?.toIInspectableABI { $0 }
+                let (_innerInterface) = try ComPtrs.initialize { _innerInterfaceAbi in
+                    _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIHubSectionFactory.self) { pThis in
+                        try CHECKED(pThis.pointee.lpVtbl.pointee.CreateInstance(pThis, _baseInterface, &_innerInterfaceAbi, &valueAbi))
+                    }
+                }
+                innerInterface = WindowsFoundation.IInspectable(_innerInterface!)
+            }
+            return IHubSection(value!)
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIHubSectionStatics: WindowsFoundation.IID = .init(
+        Data1: 0xD22016D3, Data2: 0xFB4A, Data3: 0x5BD8, Data4: ( 0xA1,0x08,0xE5,0x9F,0x7C,0x47,0x59,0x27 ) // D22016D3-FB4A-5BD8-A108-E59F7C475927
+    ) 
+
+    public class IHubSectionStatics: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIHubSectionStatics }
+
+        public func get_HeaderProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIHubSectionStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_HeaderProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_HeaderTemplateProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIHubSectionStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_HeaderTemplateProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_ContentTemplateProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIHubSectionStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_ContentTemplateProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_IsHeaderInteractiveProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIHubSectionStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_IsHeaderInteractiveProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+    }
+
+}
+// MARK: - HubSectionCollection
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.hubsectioncollection)
+@MainActor
+public final class HubSectionCollection : WinRTClass, @unchecked Sendable, IVector, IIterable {
+    public typealias T = HubSection?
+    private typealias SwiftABI = WinUI.IVectorHubSection
+    private typealias CABI = __x_ABI_C__FIVector_1___x_ABI_CMicrosoft__CUI__CXaml__CControls__CHubSection
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    nonisolated override public func queryInterface(_ iid: WindowsFoundation.IID) -> IUnknownRef? {
+        return super.queryInterface(iid)
+    }
+    // MARK: Collection
+    public typealias Element = T
+    public nonisolated var startIndex: Int { 0 }
+    public nonisolated var endIndex: Int { Int(size) }
+    public nonisolated func index(after i: Int) -> Int {
+        i+1
+    }
+
+    public nonisolated func index(of: Element) -> Int? {
+        var index: UInt32 = 0
+        let result = indexOf(of, &index)
+        guard result else { return nil }
+        return Int(index)
+    }
+    public nonisolated var count: Int { Int(size) }
+
+
+    public nonisolated subscript(position: Int) -> Element {
+        get {
+            getAt(UInt32(position))
+        }
+        set(newValue) {
+            setAt(UInt32(position), newValue)
+        }
+    }
+
+    public nonisolated func removeLast() {
+        removeAtEnd()
+    }
+
+    // MARK: WinRT
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.hubsectioncollection.getat)
+    public nonisolated func getAt(_ index: UInt32) -> HubSection? {
+        try! _default.GetAt(index)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.hubsectioncollection.getview)
+    public nonisolated func getView() -> WindowsFoundation.AnyIVectorView<HubSection?>? {
+        try! _default.GetView()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.hubsectioncollection.indexof)
+    public nonisolated func indexOf(_ value: HubSection?, _ index: inout UInt32) -> Bool {
+        try! _default.IndexOf(value, &index)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.hubsectioncollection.setat)
+    public nonisolated func setAt(_ index: UInt32, _ value: HubSection?) {
+        try! _default.SetAt(index, value)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.hubsectioncollection.insertat)
+    public nonisolated func insertAt(_ index: UInt32, _ value: HubSection?) {
+        try! _default.InsertAt(index, value)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.hubsectioncollection.removeat)
+    public nonisolated func removeAt(_ index: UInt32) {
+        try! _default.RemoveAt(index)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.hubsectioncollection.append)
+    public nonisolated func append(_ value: HubSection?) {
+        try! _default.Append(value)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.hubsectioncollection.removeatend)
+    public nonisolated func removeAtEnd() {
+        try! _default.RemoveAtEnd()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.hubsectioncollection.clear)
+    public nonisolated func clear() {
+        try! _default.Clear()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.hubsectioncollection.getmany)
+    public nonisolated func getMany(_ startIndex: UInt32, _ items: inout [HubSection?]) -> UInt32 {
+        try! _default.GetMany(startIndex, &items)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.hubsectioncollection.replaceall)
+    public nonisolated func replaceAll(_ items: [HubSection?]) {
+        try! _default.ReplaceAll(items)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.hubsectioncollection.size)
+    public nonisolated var size : UInt32 {
+        get { try! _default.get_Size() }
+    }
+
+    private nonisolated(unsafe) lazy var _IIterable: IIterableHubSection! = getInterfaceForCaching()
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.hubsectioncollection.first)
+    public nonisolated func first() -> WindowsFoundation.AnyIIterator<HubSection?>? {
+        try! _IIterable.First()
+    }
+
+    deinit {
+        _default = nil
+        _IIterable = nil
+    }
+}
+
+// MARK: - HubSectionCollection Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Controls {
+    public enum HubSectionCollectionBridge: AbiBridge {
+        public typealias SwiftProjection = HubSectionCollection
+        public typealias CABI = __x_ABI_C__FIVector_1___x_ABI_CMicrosoft__CUI__CXaml__CControls__CHubSection
+        public static func from(abi: consuming ComPtr<__x_ABI_C__FIVector_1___x_ABI_CMicrosoft__CUI__CXaml__CControls__CHubSection>?) -> HubSectionCollection? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class HubSectionCollectionMaker: MakeFromAbi {
+    public typealias SwiftType = HubSectionCollection
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return HubSectionCollection(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Controls {
+}
+// MARK: - HubSectionHeaderClickEventArgs
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.hubsectionheaderclickeventargs)
+@MainActor
+public final class HubSectionHeaderClickEventArgs : WinRTClass, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IHubSectionHeaderClickEventArgs
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIHubSectionHeaderClickEventArgs
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    private static nonisolated let _defaultFactory: WindowsFoundation.IActivationFactory = try! RoGetActivationFactory("Microsoft.UI.Xaml.Controls.HubSectionHeaderClickEventArgs")
+    nonisolated override public init() {
+        super.init(try! Self._defaultFactory.ActivateInstance())
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.hubsectionheaderclickeventargs.section)
+    public var section : HubSection! {
+        get { try! _default.get_Section() }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - HubSectionHeaderClickEventArgs Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Controls {
+    public enum HubSectionHeaderClickEventArgsBridge: AbiBridge {
+        public typealias SwiftProjection = HubSectionHeaderClickEventArgs
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIHubSectionHeaderClickEventArgs
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CControls_CIHubSectionHeaderClickEventArgs>?) -> HubSectionHeaderClickEventArgs? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class HubSectionHeaderClickEventArgsMaker: MakeFromAbi {
+    public typealias SwiftType = HubSectionHeaderClickEventArgs
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return HubSectionHeaderClickEventArgs(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Controls {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIHubSectionHeaderClickEventArgs: WindowsFoundation.IID = .init(
+        Data1: 0xB5343AAB, Data2: 0x37B2, Data3: 0x5CDC, Data4: ( 0x95,0x43,0x11,0x8E,0x3A,0xCE,0x48,0xB2 ) // B5343AAB-37B2-5CDC-9543-118E3ACE48B2
+    ) 
+
+    public class IHubSectionHeaderClickEventArgs: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIHubSectionHeaderClickEventArgs }
+
+        public func get_Section() throws -> WinUI.HubSection? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIHubSectionHeaderClickEventArgs.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_Section(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml_Controls.HubSectionBridge.from(abi: value)
+        }
+
+    }
+
 }
 // MARK: - HyperlinkButton
 
@@ -32330,6 +37145,479 @@ extension __ABI_Microsoft_UI_Xaml_Controls {
     }
 
 }
+// MARK: - ItemsPickedEventArgs
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.itemspickedeventargs)
+@MainActor
+public final class ItemsPickedEventArgs : WinUI.DependencyObject, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IItemsPickedEventArgs
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIItemsPickedEventArgs
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi: fromAbi)
+    }
+
+    private static nonisolated let _defaultFactory: WindowsFoundation.IActivationFactory = try! RoGetActivationFactory("Microsoft.UI.Xaml.Controls.ItemsPickedEventArgs")
+    nonisolated override public init() {
+        super.init(fromAbi: try! Self._defaultFactory.ActivateInstance())
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.itemspickedeventargs.addeditems)
+    public var addedItems : WindowsFoundation.AnyIVector<Any?>! {
+        get { try! _default.get_AddedItems() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.itemspickedeventargs.removeditems)
+    public var removedItems : WindowsFoundation.AnyIVector<Any?>! {
+        get { try! _default.get_RemovedItems() }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - ItemsPickedEventArgs Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Controls {
+    public enum ItemsPickedEventArgsBridge: AbiBridge {
+        public typealias SwiftProjection = ItemsPickedEventArgs
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIItemsPickedEventArgs
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CControls_CIItemsPickedEventArgs>?) -> ItemsPickedEventArgs? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class ItemsPickedEventArgsMaker: MakeFromAbi {
+    public typealias SwiftType = ItemsPickedEventArgs
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return ItemsPickedEventArgs(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Controls {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIItemsPickedEventArgs: WindowsFoundation.IID = .init(
+        Data1: 0xC6E93908, Data2: 0xE20D, Data3: 0x5614, Data4: ( 0x98,0x8A,0x36,0x2D,0x79,0x37,0xD2,0x76 ) // C6E93908-E20D-5614-988A-362D7937D276
+    ) 
+
+    public class IItemsPickedEventArgs: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIItemsPickedEventArgs }
+
+        public func get_AddedItems() throws -> WindowsFoundation.AnyIVector<Any?>? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIItemsPickedEventArgs.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_AddedItems(pThis, &valueAbi))
+                }
+            }
+            return WinUI.__x_ABI_C__FIVector_1_IInspectableWrapper.unwrapFrom(abi: value)
+        }
+
+        public func get_RemovedItems() throws -> WindowsFoundation.AnyIVector<Any?>? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIItemsPickedEventArgs.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_RemovedItems(pThis, &valueAbi))
+                }
+            }
+            return WinUI.__x_ABI_C__FIVector_1_IInspectableWrapper.unwrapFrom(abi: value)
+        }
+
+    }
+
+}
+// MARK: - ItemsPresenter
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.itemspresenter)
+@MainActor
+public final class ItemsPresenter : WinUI.FrameworkElement, @unchecked Sendable, WinUI.IScrollSnapPointsInfo {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IItemsPresenter
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIItemsPresenter
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi: fromAbi)
+    }
+
+    nonisolated override public func queryInterface(_ iid: WindowsFoundation.IID) -> IUnknownRef? {
+        return super.queryInterface(iid)
+    }
+    private static nonisolated let _defaultFactory: WindowsFoundation.IActivationFactory = try! RoGetActivationFactory("Microsoft.UI.Xaml.Controls.ItemsPresenter")
+    nonisolated override public init() {
+        super.init(fromAbi: try! Self._defaultFactory.ActivateInstance())
+    }
+
+    private static nonisolated let _IItemsPresenterStatics: __ABI_Microsoft_UI_Xaml_Controls.IItemsPresenterStatics = try! RoGetActivationFactory("Microsoft.UI.Xaml.Controls.ItemsPresenter")
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.itemspresenter.footerproperty)
+    public static var footerProperty : WinUI.DependencyProperty! {
+        get { try! _IItemsPresenterStatics.get_FooterProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.itemspresenter.footertemplateproperty)
+    public static var footerTemplateProperty : WinUI.DependencyProperty! {
+        get { try! _IItemsPresenterStatics.get_FooterTemplateProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.itemspresenter.footertransitionsproperty)
+    public static var footerTransitionsProperty : WinUI.DependencyProperty! {
+        get { try! _IItemsPresenterStatics.get_FooterTransitionsProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.itemspresenter.headerproperty)
+    public static var headerProperty : WinUI.DependencyProperty! {
+        get { try! _IItemsPresenterStatics.get_HeaderProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.itemspresenter.headertemplateproperty)
+    public static var headerTemplateProperty : WinUI.DependencyProperty! {
+        get { try! _IItemsPresenterStatics.get_HeaderTemplateProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.itemspresenter.headertransitionsproperty)
+    public static var headerTransitionsProperty : WinUI.DependencyProperty! {
+        get { try! _IItemsPresenterStatics.get_HeaderTransitionsProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.itemspresenter.paddingproperty)
+    public static var paddingProperty : WinUI.DependencyProperty! {
+        get { try! _IItemsPresenterStatics.get_PaddingProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.itemspresenter.footer)
+    public var footer : Any! {
+        get { try! _default.get_Footer() }
+        set { try! _default.put_Footer(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.itemspresenter.footertemplate)
+    public var footerTemplate : WinUI.DataTemplate! {
+        get { try! _default.get_FooterTemplate() }
+        set { try! _default.put_FooterTemplate(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.itemspresenter.footertransitions)
+    public var footerTransitions : WinUI.TransitionCollection! {
+        get { try! _default.get_FooterTransitions() }
+        set { try! _default.put_FooterTransitions(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.itemspresenter.header)
+    public var header : Any! {
+        get { try! _default.get_Header() }
+        set { try! _default.put_Header(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.itemspresenter.headertemplate)
+    public var headerTemplate : WinUI.DataTemplate! {
+        get { try! _default.get_HeaderTemplate() }
+        set { try! _default.put_HeaderTemplate(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.itemspresenter.headertransitions)
+    public var headerTransitions : WinUI.TransitionCollection! {
+        get { try! _default.get_HeaderTransitions() }
+        set { try! _default.put_HeaderTransitions(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.itemspresenter.padding)
+    public var padding : WinUI.Thickness {
+        get { try! _default.get_Padding() }
+        set { try! _default.put_Padding(newValue) }
+    }
+
+    private nonisolated(unsafe) lazy var _IScrollSnapPointsInfo: __ABI_Microsoft_UI_Xaml_Controls_Primitives.IScrollSnapPointsInfo! = getInterfaceForCaching()
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.itemspresenter.getirregularsnappoints)
+    public func getIrregularSnapPoints(_ orientation: Orientation, _ alignment: WinUI.SnapPointsAlignment) throws -> WindowsFoundation.AnyIVectorView<Float>! {
+        try _IScrollSnapPointsInfo.GetIrregularSnapPoints(orientation, alignment)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.itemspresenter.getregularsnappoints)
+    public func getRegularSnapPoints(_ orientation: Orientation, _ alignment: WinUI.SnapPointsAlignment, _ offset: inout Float) throws -> Float {
+        try _IScrollSnapPointsInfo.GetRegularSnapPoints(orientation, alignment, &offset)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.itemspresenter.arehorizontalsnappointsregular)
+    public var areHorizontalSnapPointsRegular : Bool {
+        get { try! _IScrollSnapPointsInfo.get_AreHorizontalSnapPointsRegular() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.itemspresenter.areverticalsnappointsregular)
+    public var areVerticalSnapPointsRegular : Bool {
+        get { try! _IScrollSnapPointsInfo.get_AreVerticalSnapPointsRegular() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.itemspresenter.horizontalsnappointschanged)
+    public lazy var horizontalSnapPointsChanged : Event<EventHandler<Any?>> = {
+      .init(
+        add: { [weak self] handler in
+          try! MainActor.assumeIsolated {
+            guard let this = self?._IScrollSnapPointsInfo else { return .init() }
+            return try this.add_HorizontalSnapPointsChanged(handler)
+          }
+        },
+        remove: { [weak self] token in
+          try? MainActor.assumeIsolated {
+            try self?._IScrollSnapPointsInfo.remove_HorizontalSnapPointsChanged(token)
+          }
+        }
+      )
+    }()
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.itemspresenter.verticalsnappointschanged)
+    public lazy var verticalSnapPointsChanged : Event<EventHandler<Any?>> = {
+      .init(
+        add: { [weak self] handler in
+          try! MainActor.assumeIsolated {
+            guard let this = self?._IScrollSnapPointsInfo else { return .init() }
+            return try this.add_VerticalSnapPointsChanged(handler)
+          }
+        },
+        remove: { [weak self] token in
+          try? MainActor.assumeIsolated {
+            try self?._IScrollSnapPointsInfo.remove_VerticalSnapPointsChanged(token)
+          }
+        }
+      )
+    }()
+
+    deinit {
+        _default = nil
+        _IScrollSnapPointsInfo = nil
+    }
+}
+
+// MARK: - ItemsPresenter Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Controls {
+    public enum ItemsPresenterBridge: AbiBridge {
+        public typealias SwiftProjection = ItemsPresenter
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIItemsPresenter
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CControls_CIItemsPresenter>?) -> ItemsPresenter? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class ItemsPresenterMaker: MakeFromAbi {
+    public typealias SwiftType = ItemsPresenter
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return ItemsPresenter(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Controls {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIItemsPresenter: WindowsFoundation.IID = .init(
+        Data1: 0x0B0FBB88, Data2: 0x6CB3, Data3: 0x5F4E, Data4: ( 0x99,0xBD,0x87,0x99,0x16,0xB4,0x60,0xDF ) // 0B0FBB88-6CB3-5F4E-99BD-879916B460DF
+    ) 
+
+    public class IItemsPresenter: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIItemsPresenter }
+
+        public func get_Header() throws -> Any? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIItemsPresenter.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_Header(pThis, &valueAbi))
+                }
+            }
+            return __ABI_.AnyWrapper.unwrapFrom(abi: value)
+        }
+
+        public func put_Header(_ value: Any?) throws {
+            let valueWrapper = __ABI_.AnyWrapper(value)
+            let _value = try! valueWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIItemsPresenter.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_Header(pThis, _value))
+            }
+        }
+
+        public func get_HeaderTemplate() throws -> WinUI.DataTemplate? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIItemsPresenter.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_HeaderTemplate(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DataTemplateBridge.from(abi: value)
+        }
+
+        public func put_HeaderTemplate(_ value: WinUI.DataTemplate?) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIItemsPresenter.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_HeaderTemplate(pThis, RawPointer(value)))
+            }
+        }
+
+        public func get_HeaderTransitions() throws -> WinUI.TransitionCollection? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIItemsPresenter.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_HeaderTransitions(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml_Media_Animation.TransitionCollectionBridge.from(abi: value)
+        }
+
+        public func put_HeaderTransitions(_ value: WinUI.TransitionCollection?) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIItemsPresenter.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_HeaderTransitions(pThis, RawPointer(value)))
+            }
+        }
+
+        public func get_Footer() throws -> Any? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIItemsPresenter.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_Footer(pThis, &valueAbi))
+                }
+            }
+            return __ABI_.AnyWrapper.unwrapFrom(abi: value)
+        }
+
+        public func put_Footer(_ value: Any?) throws {
+            let valueWrapper = __ABI_.AnyWrapper(value)
+            let _value = try! valueWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIItemsPresenter.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_Footer(pThis, _value))
+            }
+        }
+
+        public func get_FooterTemplate() throws -> WinUI.DataTemplate? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIItemsPresenter.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_FooterTemplate(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DataTemplateBridge.from(abi: value)
+        }
+
+        public func put_FooterTemplate(_ value: WinUI.DataTemplate?) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIItemsPresenter.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_FooterTemplate(pThis, RawPointer(value)))
+            }
+        }
+
+        public func get_FooterTransitions() throws -> WinUI.TransitionCollection? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIItemsPresenter.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_FooterTransitions(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml_Media_Animation.TransitionCollectionBridge.from(abi: value)
+        }
+
+        public func put_FooterTransitions(_ value: WinUI.TransitionCollection?) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIItemsPresenter.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_FooterTransitions(pThis, RawPointer(value)))
+            }
+        }
+
+        public func get_Padding() throws -> WinUI.Thickness {
+            var value: __x_ABI_CMicrosoft_CUI_CXaml_CThickness = .init()
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIItemsPresenter.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Padding(pThis, &value))
+            }
+            return .from(abi: value)
+        }
+
+        public func put_Padding(_ value: WinUI.Thickness) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIItemsPresenter.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_Padding(pThis, .from(swift: value)))
+            }
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIItemsPresenterStatics: WindowsFoundation.IID = .init(
+        Data1: 0x6FA047C0, Data2: 0xE510, Data3: 0x52B0, Data4: ( 0x8D,0xA2,0xC7,0x6E,0xED,0xC8,0x64,0xA0 ) // 6FA047C0-E510-52B0-8DA2-C76EEDC864A0
+    ) 
+
+    public class IItemsPresenterStatics: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIItemsPresenterStatics }
+
+        public func get_HeaderProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIItemsPresenterStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_HeaderProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_HeaderTemplateProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIItemsPresenterStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_HeaderTemplateProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_HeaderTransitionsProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIItemsPresenterStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_HeaderTransitionsProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_FooterProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIItemsPresenterStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_FooterProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_FooterTemplateProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIItemsPresenterStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_FooterTemplateProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_FooterTransitionsProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIItemsPresenterStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_FooterTransitionsProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_PaddingProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIItemsPresenterStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_PaddingProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+    }
+
+}
 // MARK: - ItemsRepeater
 
 /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.itemsrepeater)
@@ -33126,6 +38414,145 @@ extension __ABI_Microsoft_UI_Xaml_Controls {
                 try CHECKED(pThis.pointee.lpVtbl.pointee.get_Index(pThis, &value))
             }
             return value
+        }
+
+    }
+
+}
+// MARK: - ItemsRepeaterScrollHost
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.itemsrepeaterscrollhost)
+@MainActor
+public final class ItemsRepeaterScrollHost : WinUI.FrameworkElement, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IItemsRepeaterScrollHost
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIItemsRepeaterScrollHost
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi: fromAbi)
+    }
+
+    private static nonisolated let _defaultFactory: WindowsFoundation.IActivationFactory = try! RoGetActivationFactory("Microsoft.UI.Xaml.Controls.ItemsRepeaterScrollHost")
+    nonisolated override public init() {
+        super.init(fromAbi: try! Self._defaultFactory.ActivateInstance())
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.itemsrepeaterscrollhost.currentanchor)
+    public var currentAnchor : WinUI.UIElement! {
+        get { try! _default.get_CurrentAnchor() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.itemsrepeaterscrollhost.horizontalanchorratio)
+    public var horizontalAnchorRatio : Double {
+        get { try! _default.get_HorizontalAnchorRatio() }
+        set { try! _default.put_HorizontalAnchorRatio(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.itemsrepeaterscrollhost.scrollviewer)
+    public var scrollViewer : ScrollViewer! {
+        get { try! _default.get_ScrollViewer() }
+        set { try! _default.put_ScrollViewer(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.itemsrepeaterscrollhost.verticalanchorratio)
+    public var verticalAnchorRatio : Double {
+        get { try! _default.get_VerticalAnchorRatio() }
+        set { try! _default.put_VerticalAnchorRatio(newValue) }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - ItemsRepeaterScrollHost Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Controls {
+    public enum ItemsRepeaterScrollHostBridge: AbiBridge {
+        public typealias SwiftProjection = ItemsRepeaterScrollHost
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIItemsRepeaterScrollHost
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CControls_CIItemsRepeaterScrollHost>?) -> ItemsRepeaterScrollHost? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class ItemsRepeaterScrollHostMaker: MakeFromAbi {
+    public typealias SwiftType = ItemsRepeaterScrollHost
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return ItemsRepeaterScrollHost(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Controls {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIItemsRepeaterScrollHost: WindowsFoundation.IID = .init(
+        Data1: 0x6F3CEE8E, Data2: 0x078A, Data3: 0x59B4, Data4: ( 0x93,0x1F,0xFA,0xA8,0x91,0xC8,0xC0,0x73 ) // 6F3CEE8E-078A-59B4-931F-FAA891C8C073
+    ) 
+
+    public class IItemsRepeaterScrollHost: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIItemsRepeaterScrollHost }
+
+        public func get_ScrollViewer() throws -> WinUI.ScrollViewer? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIItemsRepeaterScrollHost.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_ScrollViewer(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml_Controls.ScrollViewerBridge.from(abi: value)
+        }
+
+        public func put_ScrollViewer(_ value: WinUI.ScrollViewer?) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIItemsRepeaterScrollHost.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_ScrollViewer(pThis, RawPointer(value)))
+            }
+        }
+
+        public func get_CurrentAnchor() throws -> WinUI.UIElement? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIItemsRepeaterScrollHost.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_CurrentAnchor(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.UIElementBridge.from(abi: value)
+        }
+
+        public func get_HorizontalAnchorRatio() throws -> Double {
+            var value: DOUBLE = 0.0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIItemsRepeaterScrollHost.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_HorizontalAnchorRatio(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_HorizontalAnchorRatio(_ value: Double) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIItemsRepeaterScrollHost.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_HorizontalAnchorRatio(pThis, value))
+            }
+        }
+
+        public func get_VerticalAnchorRatio() throws -> Double {
+            var value: DOUBLE = 0.0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIItemsRepeaterScrollHost.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_VerticalAnchorRatio(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_VerticalAnchorRatio(_ value: Double) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIItemsRepeaterScrollHost.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_VerticalAnchorRatio(pThis, value))
+            }
         }
 
     }
@@ -35465,6 +40892,440 @@ extension ComposableImpl where CABI == __x_ABI_CMicrosoft_CUI_CXaml_CControls_CI
         return .init(lpVtbl: vtblPtr)
     }
 }
+// MARK: - LinedFlowLayout
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.linedflowlayout)
+@MainActor
+open class LinedFlowLayout : WinUI.VirtualizingLayout, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.ILinedFlowLayout
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CILinedFlowLayout
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override open func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi: fromAbi)
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init<Composable: ComposableImpl>(
+        composing: Composable.Type,
+        _ createCallback: (UnsealedWinRTClassWrapper<Composable>?, inout WindowsFoundation.IInspectable?) -> Composable.Default.SwiftABI)
+    {
+        super.init(composing: composing, createCallback)
+    }
+    nonisolated override open func queryInterface(_ iid: WindowsFoundation.IID) -> IUnknownRef? {
+        return super.queryInterface(iid)
+    }
+    private static nonisolated(unsafe) var _ILinedFlowLayoutFactory : __ABI_Microsoft_UI_Xaml_Controls.ILinedFlowLayoutFactory =  try! RoGetActivationFactory("Microsoft.UI.Xaml.Controls.LinedFlowLayout")
+
+    nonisolated override public init() {
+        super.init(composing: __IMPL_Microsoft_UI_Xaml_Controls.LinedFlowLayoutBridge.Composable.self) { baseInterface, innerInterface in 
+            try! Self._ILinedFlowLayoutFactory.CreateInstance(baseInterface, &innerInterface)
+        }
+    }
+
+    private static nonisolated let _ILinedFlowLayoutStatics: __ABI_Microsoft_UI_Xaml_Controls.ILinedFlowLayoutStatics = try! RoGetActivationFactory("Microsoft.UI.Xaml.Controls.LinedFlowLayout")
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.linedflowlayout.actuallineheightproperty)
+    public class var actualLineHeightProperty : WinUI.DependencyProperty! {
+        get { try! _ILinedFlowLayoutStatics.get_ActualLineHeightProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.linedflowlayout.itemsjustificationproperty)
+    public class var itemsJustificationProperty : WinUI.DependencyProperty! {
+        get { try! _ILinedFlowLayoutStatics.get_ItemsJustificationProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.linedflowlayout.itemsstretchproperty)
+    public class var itemsStretchProperty : WinUI.DependencyProperty! {
+        get { try! _ILinedFlowLayoutStatics.get_ItemsStretchProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.linedflowlayout.lineheightproperty)
+    public class var lineHeightProperty : WinUI.DependencyProperty! {
+        get { try! _ILinedFlowLayoutStatics.get_LineHeightProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.linedflowlayout.linespacingproperty)
+    public class var lineSpacingProperty : WinUI.DependencyProperty! {
+        get { try! _ILinedFlowLayoutStatics.get_LineSpacingProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.linedflowlayout.minitemspacingproperty)
+    public class var minItemSpacingProperty : WinUI.DependencyProperty! {
+        get { try! _ILinedFlowLayoutStatics.get_MinItemSpacingProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.linedflowlayout.invalidateitemsinfo)
+    public func invalidateItemsInfo() throws {
+        try _default.InvalidateItemsInfo()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.linedflowlayout.lockitemtoline)
+    public func lockItemToLine(_ itemIndex: Int32) throws -> Int32 {
+        try _default.LockItemToLine(itemIndex)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.linedflowlayout.actuallineheight)
+    public var actualLineHeight : Double {
+        get { try! _default.get_ActualLineHeight() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.linedflowlayout.itemsjustification)
+    public var itemsJustification : LinedFlowLayoutItemsJustification {
+        get { try! _default.get_ItemsJustification() }
+        set { try! _default.put_ItemsJustification(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.linedflowlayout.itemsstretch)
+    public var itemsStretch : LinedFlowLayoutItemsStretch {
+        get { try! _default.get_ItemsStretch() }
+        set { try! _default.put_ItemsStretch(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.linedflowlayout.lineheight)
+    public var lineHeight : Double {
+        get { try! _default.get_LineHeight() }
+        set { try! _default.put_LineHeight(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.linedflowlayout.linespacing)
+    public var lineSpacing : Double {
+        get { try! _default.get_LineSpacing() }
+        set { try! _default.put_LineSpacing(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.linedflowlayout.minitemspacing)
+    public var minItemSpacing : Double {
+        get { try! _default.get_MinItemSpacing() }
+        set { try! _default.put_MinItemSpacing(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.linedflowlayout.requestedrangelength)
+    public var requestedRangeLength : Int32 {
+        get { try! _default.get_RequestedRangeLength() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.linedflowlayout.requestedrangestartindex)
+    public var requestedRangeStartIndex : Int32 {
+        get { try! _default.get_RequestedRangeStartIndex() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.linedflowlayout.itemsinforequested)
+    public lazy var itemsInfoRequested : Event<TypedEventHandler<LinedFlowLayout?, LinedFlowLayoutItemsInfoRequestedEventArgs?>> = {
+      .init(
+        add: { [weak self] handler in
+          try! MainActor.assumeIsolated {
+            guard let this = self?._default else { return .init() }
+            return try this.add_ItemsInfoRequested(handler)
+          }
+        },
+        remove: { [weak self] token in
+          try? MainActor.assumeIsolated {
+            try self?._default.remove_ItemsInfoRequested(token)
+          }
+        }
+      )
+    }()
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.linedflowlayout.itemsunlocked)
+    public lazy var itemsUnlocked : Event<TypedEventHandler<LinedFlowLayout?, Any?>> = {
+      .init(
+        add: { [weak self] handler in
+          try! MainActor.assumeIsolated {
+            guard let this = self?._default else { return .init() }
+            return try this.add_ItemsUnlocked(handler)
+          }
+        },
+        remove: { [weak self] token in
+          try? MainActor.assumeIsolated {
+            try self?._default.remove_ItemsUnlocked(token)
+          }
+        }
+      )
+    }()
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - LinedFlowLayout Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Controls {
+    public enum LinedFlowLayoutBridge: ComposableBridge {
+        public typealias SwiftProjection = LinedFlowLayout
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CILinedFlowLayout
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CControls_CILinedFlowLayout>?) -> LinedFlowLayout? {
+            guard let abi = abi else { return nil }
+            return UnsealedWinRTClassWrapper<Composable>.unwrapFrom(base: abi)
+        }
+        public enum IVirtualizingLayoutOverrides : ComposableImpl {
+            public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIVirtualizingLayoutOverrides
+            public typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IVirtualizingLayoutOverrides
+            public typealias Class = LinedFlowLayout
+            public typealias SwiftProjection = WinRTClassWeakReference<Class>
+            public enum Default : AbiInterface {
+                public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CILinedFlowLayout
+                public typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.ILinedFlowLayout
+            }
+        }
+        @_spi(WinRTInternal)
+        public typealias Composable = IVirtualizingLayoutOverrides
+    }
+
+}
+@_spi(WinRTInternal)
+public class LinedFlowLayoutMaker: MakeFromAbi {
+    public typealias SwiftType = LinedFlowLayout
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return LinedFlowLayout(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Controls {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CILinedFlowLayout: WindowsFoundation.IID = .init(
+        Data1: 0xF887A64B, Data2: 0xB146, Data3: 0x540C, Data4: ( 0x89,0x53,0xD8,0x18,0x4B,0x79,0xBA,0x6E ) // F887A64B-B146-540C-8953-D8184B79BA6E
+    ) 
+
+    public class ILinedFlowLayout: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CILinedFlowLayout }
+
+        public func add_ItemsInfoRequested(_ handler: TypedEventHandler<WinUI.LinedFlowLayout?, WinUI.LinedFlowLayoutItemsInfoRequestedEventArgs?>?) throws -> EventRegistrationToken {
+            var token: EventRegistrationToken = .init()
+            let handlerWrapper = WinUI.__x_ABI_C__FITypedEventHandler_2___x_ABI_CMicrosoft__CUI__CXaml__CControls__CLinedFlowLayout___x_ABI_CMicrosoft__CUI__CXaml__CControls__CLinedFlowLayoutItemsInfoRequestedEventArgsWrapper(handler)
+            let _handler = try! handlerWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CILinedFlowLayout.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.add_ItemsInfoRequested(pThis, _handler, &token))
+            }
+            return token
+        }
+
+        public func remove_ItemsInfoRequested(_ token: EventRegistrationToken) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CILinedFlowLayout.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.remove_ItemsInfoRequested(pThis, token))
+            }
+        }
+
+        public func add_ItemsUnlocked(_ handler: TypedEventHandler<WinUI.LinedFlowLayout?, Any?>?) throws -> EventRegistrationToken {
+            var token: EventRegistrationToken = .init()
+            let handlerWrapper = WinUI.__x_ABI_C__FITypedEventHandler_2___x_ABI_CMicrosoft__CUI__CXaml__CControls__CLinedFlowLayout_IInspectableWrapper(handler)
+            let _handler = try! handlerWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CILinedFlowLayout.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.add_ItemsUnlocked(pThis, _handler, &token))
+            }
+            return token
+        }
+
+        public func remove_ItemsUnlocked(_ token: EventRegistrationToken) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CILinedFlowLayout.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.remove_ItemsUnlocked(pThis, token))
+            }
+        }
+
+        public func get_ItemsJustification() throws -> WinUI.LinedFlowLayoutItemsJustification {
+            var value: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CLinedFlowLayoutItemsJustification = .init(0)
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CILinedFlowLayout.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_ItemsJustification(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_ItemsJustification(_ value: WinUI.LinedFlowLayoutItemsJustification) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CILinedFlowLayout.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_ItemsJustification(pThis, value))
+            }
+        }
+
+        public func get_ItemsStretch() throws -> WinUI.LinedFlowLayoutItemsStretch {
+            var value: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CLinedFlowLayoutItemsStretch = .init(0)
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CILinedFlowLayout.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_ItemsStretch(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_ItemsStretch(_ value: WinUI.LinedFlowLayoutItemsStretch) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CILinedFlowLayout.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_ItemsStretch(pThis, value))
+            }
+        }
+
+        public func get_MinItemSpacing() throws -> Double {
+            var value: DOUBLE = 0.0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CILinedFlowLayout.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_MinItemSpacing(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_MinItemSpacing(_ value: Double) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CILinedFlowLayout.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_MinItemSpacing(pThis, value))
+            }
+        }
+
+        public func get_LineSpacing() throws -> Double {
+            var value: DOUBLE = 0.0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CILinedFlowLayout.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_LineSpacing(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_LineSpacing(_ value: Double) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CILinedFlowLayout.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_LineSpacing(pThis, value))
+            }
+        }
+
+        public func get_LineHeight() throws -> Double {
+            var value: DOUBLE = 0.0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CILinedFlowLayout.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_LineHeight(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_LineHeight(_ value: Double) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CILinedFlowLayout.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_LineHeight(pThis, value))
+            }
+        }
+
+        public func get_ActualLineHeight() throws -> Double {
+            var value: DOUBLE = 0.0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CILinedFlowLayout.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_ActualLineHeight(pThis, &value))
+            }
+            return value
+        }
+
+        public func get_RequestedRangeStartIndex() throws -> Int32 {
+            var value: INT32 = 0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CILinedFlowLayout.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_RequestedRangeStartIndex(pThis, &value))
+            }
+            return value
+        }
+
+        public func get_RequestedRangeLength() throws -> Int32 {
+            var value: INT32 = 0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CILinedFlowLayout.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_RequestedRangeLength(pThis, &value))
+            }
+            return value
+        }
+
+        public func InvalidateItemsInfo() throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CILinedFlowLayout.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.InvalidateItemsInfo(pThis))
+            }
+        }
+
+        public func LockItemToLine(_ itemIndex: Int32) throws -> Int32 {
+            var result: INT32 = 0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CILinedFlowLayout.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.LockItemToLine(pThis, itemIndex, &result))
+            }
+            return result
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CILinedFlowLayoutFactory: WindowsFoundation.IID = .init(
+        Data1: 0x507B841E, Data2: 0xFCDF, Data3: 0x5CEA, Data4: ( 0xB2,0x71,0x94,0xD7,0xA6,0xAF,0x35,0x5F ) // 507B841E-FCDF-5CEA-B271-94D7A6AF355F
+    ) 
+
+    public class ILinedFlowLayoutFactory: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CILinedFlowLayoutFactory }
+
+        public func CreateInstance(_ baseInterface: UnsealedWinRTClassWrapper<__IMPL_Microsoft_UI_Xaml_Controls.LinedFlowLayoutBridge.Composable>?, _ innerInterface: inout WindowsFoundation.IInspectable?) throws -> ILinedFlowLayout {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                let _baseInterface = baseInterface?.toIInspectableABI { $0 }
+                let (_innerInterface) = try ComPtrs.initialize { _innerInterfaceAbi in
+                    _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CILinedFlowLayoutFactory.self) { pThis in
+                        try CHECKED(pThis.pointee.lpVtbl.pointee.CreateInstance(pThis, _baseInterface, &_innerInterfaceAbi, &valueAbi))
+                    }
+                }
+                innerInterface = WindowsFoundation.IInspectable(_innerInterface!)
+            }
+            return ILinedFlowLayout(value!)
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CILinedFlowLayoutStatics: WindowsFoundation.IID = .init(
+        Data1: 0xE5ED0928, Data2: 0x228F, Data3: 0x5A4E, Data4: ( 0x80,0x11,0xBD,0x9C,0xDA,0x24,0xDC,0xA2 ) // E5ED0928-228F-5A4E-8011-BD9CDA24DCA2
+    ) 
+
+    public class ILinedFlowLayoutStatics: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CILinedFlowLayoutStatics }
+
+        public func get_ItemsJustificationProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CILinedFlowLayoutStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_ItemsJustificationProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_ItemsStretchProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CILinedFlowLayoutStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_ItemsStretchProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_MinItemSpacingProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CILinedFlowLayoutStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_MinItemSpacingProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_LineSpacingProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CILinedFlowLayoutStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_LineSpacingProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_LineHeightProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CILinedFlowLayoutStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_LineHeightProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_ActualLineHeightProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CILinedFlowLayoutStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_ActualLineHeightProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+    }
+
+}
 // MARK: - LinedFlowLayoutItemCollectionTransitionProvider
 
 /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.linedflowlayoutitemcollectiontransitionprovider)
@@ -35571,6 +41432,177 @@ extension __ABI_Microsoft_UI_Xaml_Controls {
                 innerInterface = WindowsFoundation.IInspectable(_innerInterface!)
             }
             return ILinedFlowLayoutItemCollectionTransitionProvider(value!)
+        }
+
+    }
+
+}
+// MARK: - LinedFlowLayoutItemsInfoRequestedEventArgs
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.linedflowlayoutitemsinforequestedeventargs)
+@MainActor
+public final class LinedFlowLayoutItemsInfoRequestedEventArgs : WinRTClass, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.ILinedFlowLayoutItemsInfoRequestedEventArgs
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CILinedFlowLayoutItemsInfoRequestedEventArgs
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.linedflowlayoutitemsinforequestedeventargs.setdesiredaspectratios)
+    public func setDesiredAspectRatios(_ values: [Double]) throws {
+        try _default.SetDesiredAspectRatios(values)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.linedflowlayoutitemsinforequestedeventargs.setminwidths)
+    public func setMinWidths(_ values: [Double]) throws {
+        try _default.SetMinWidths(values)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.linedflowlayoutitemsinforequestedeventargs.setmaxwidths)
+    public func setMaxWidths(_ values: [Double]) throws {
+        try _default.SetMaxWidths(values)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.linedflowlayoutitemsinforequestedeventargs.itemsrangerequestedlength)
+    public var itemsRangeRequestedLength : Int32 {
+        get { try! _default.get_ItemsRangeRequestedLength() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.linedflowlayoutitemsinforequestedeventargs.itemsrangestartindex)
+    public var itemsRangeStartIndex : Int32 {
+        get { try! _default.get_ItemsRangeStartIndex() }
+        set { try! _default.put_ItemsRangeStartIndex(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.linedflowlayoutitemsinforequestedeventargs.maxwidth)
+    public var maxWidth : Double {
+        get { try! _default.get_MaxWidth() }
+        set { try! _default.put_MaxWidth(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.linedflowlayoutitemsinforequestedeventargs.minwidth)
+    public var minWidth : Double {
+        get { try! _default.get_MinWidth() }
+        set { try! _default.put_MinWidth(newValue) }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - LinedFlowLayoutItemsInfoRequestedEventArgs Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Controls {
+    public enum LinedFlowLayoutItemsInfoRequestedEventArgsBridge: AbiBridge {
+        public typealias SwiftProjection = LinedFlowLayoutItemsInfoRequestedEventArgs
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CILinedFlowLayoutItemsInfoRequestedEventArgs
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CControls_CILinedFlowLayoutItemsInfoRequestedEventArgs>?) -> LinedFlowLayoutItemsInfoRequestedEventArgs? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class LinedFlowLayoutItemsInfoRequestedEventArgsMaker: MakeFromAbi {
+    public typealias SwiftType = LinedFlowLayoutItemsInfoRequestedEventArgs
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return LinedFlowLayoutItemsInfoRequestedEventArgs(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Controls {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CILinedFlowLayoutItemsInfoRequestedEventArgs: WindowsFoundation.IID = .init(
+        Data1: 0xD69A3096, Data2: 0xC1D3, Data3: 0x57E5, Data4: ( 0x8A,0xF7,0x3F,0x70,0x88,0xB1,0x95,0x8B ) // D69A3096-C1D3-57E5-8AF7-3F7088B1958B
+    ) 
+
+    public class ILinedFlowLayoutItemsInfoRequestedEventArgs: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CILinedFlowLayoutItemsInfoRequestedEventArgs }
+
+        public func get_ItemsRangeStartIndex() throws -> Int32 {
+            var value: INT32 = 0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CILinedFlowLayoutItemsInfoRequestedEventArgs.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_ItemsRangeStartIndex(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_ItemsRangeStartIndex(_ value: Int32) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CILinedFlowLayoutItemsInfoRequestedEventArgs.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_ItemsRangeStartIndex(pThis, value))
+            }
+        }
+
+        public func get_ItemsRangeRequestedLength() throws -> Int32 {
+            var value: INT32 = 0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CILinedFlowLayoutItemsInfoRequestedEventArgs.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_ItemsRangeRequestedLength(pThis, &value))
+            }
+            return value
+        }
+
+        public func get_MinWidth() throws -> Double {
+            var value: DOUBLE = 0.0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CILinedFlowLayoutItemsInfoRequestedEventArgs.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_MinWidth(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_MinWidth(_ value: Double) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CILinedFlowLayoutItemsInfoRequestedEventArgs.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_MinWidth(pThis, value))
+            }
+        }
+
+        public func get_MaxWidth() throws -> Double {
+            var value: DOUBLE = 0.0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CILinedFlowLayoutItemsInfoRequestedEventArgs.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_MaxWidth(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_MaxWidth(_ value: Double) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CILinedFlowLayoutItemsInfoRequestedEventArgs.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_MaxWidth(pThis, value))
+            }
+        }
+
+        public func SetDesiredAspectRatios(_ values: [Double]) throws {
+            try values.toABI { _values in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CILinedFlowLayoutItemsInfoRequestedEventArgs.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.SetDesiredAspectRatios(pThis, _values.count, _values.start))
+                }
+            }
+        }
+
+        public func SetMinWidths(_ values: [Double]) throws {
+            try values.toABI { _values in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CILinedFlowLayoutItemsInfoRequestedEventArgs.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.SetMinWidths(pThis, _values.count, _values.start))
+                }
+            }
+        }
+
+        public func SetMaxWidths(_ values: [Double]) throws {
+            try values.toABI { _values in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CILinedFlowLayoutItemsInfoRequestedEventArgs.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.SetMaxWidths(pThis, _values.count, _values.start))
+                }
+            }
         }
 
     }
@@ -35910,6 +41942,490 @@ extension __ABI_Microsoft_UI_Xaml_Controls {
             }
             return IListBoxItem(value!)
         }
+
+    }
+
+}
+// MARK: - ListPickerFlyout
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.listpickerflyout)
+@MainActor
+public final class ListPickerFlyout : WinUI.PickerFlyoutBase, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IListPickerFlyout
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIListPickerFlyout
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi: fromAbi)
+    }
+
+    private static nonisolated let _defaultFactory: WindowsFoundation.IActivationFactory = try! RoGetActivationFactory("Microsoft.UI.Xaml.Controls.ListPickerFlyout")
+    nonisolated override public init() {
+        super.init(fromAbi: try! Self._defaultFactory.ActivateInstance())
+    }
+
+    private static nonisolated let _IListPickerFlyoutStatics: __ABI_Microsoft_UI_Xaml_Controls.IListPickerFlyoutStatics = try! RoGetActivationFactory("Microsoft.UI.Xaml.Controls.ListPickerFlyout")
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.listpickerflyout.displaymemberpathproperty)
+    public static var displayMemberPathProperty : WinUI.DependencyProperty! {
+        get { try! _IListPickerFlyoutStatics.get_DisplayMemberPathProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.listpickerflyout.itemtemplateproperty)
+    public static var itemTemplateProperty : WinUI.DependencyProperty! {
+        get { try! _IListPickerFlyoutStatics.get_ItemTemplateProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.listpickerflyout.itemssourceproperty)
+    public static var itemsSourceProperty : WinUI.DependencyProperty! {
+        get { try! _IListPickerFlyoutStatics.get_ItemsSourceProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.listpickerflyout.selectedindexproperty)
+    public static var selectedIndexProperty : WinUI.DependencyProperty! {
+        get { try! _IListPickerFlyoutStatics.get_SelectedIndexProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.listpickerflyout.selecteditemproperty)
+    public static var selectedItemProperty : WinUI.DependencyProperty! {
+        get { try! _IListPickerFlyoutStatics.get_SelectedItemProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.listpickerflyout.selectedvaluepathproperty)
+    public static var selectedValuePathProperty : WinUI.DependencyProperty! {
+        get { try! _IListPickerFlyoutStatics.get_SelectedValuePathProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.listpickerflyout.selectedvalueproperty)
+    public static var selectedValueProperty : WinUI.DependencyProperty! {
+        get { try! _IListPickerFlyoutStatics.get_SelectedValueProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.listpickerflyout.selectionmodeproperty)
+    public static var selectionModeProperty : WinUI.DependencyProperty! {
+        get { try! _IListPickerFlyoutStatics.get_SelectionModeProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.listpickerflyout.showatasync)
+    public func showAtAsync(_ target: WinUI.FrameworkElement!) throws -> WindowsFoundation.AnyIAsyncOperation<WindowsFoundation.AnyIVectorView<Any?>?>! {
+        try _default.ShowAtAsync(target)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.listpickerflyout.displaymemberpath)
+    public var displayMemberPath : String {
+        get { try! _default.get_DisplayMemberPath() }
+        set { try! _default.put_DisplayMemberPath(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.listpickerflyout.itemtemplate)
+    public var itemTemplate : WinUI.DataTemplate! {
+        get { try! _default.get_ItemTemplate() }
+        set { try! _default.put_ItemTemplate(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.listpickerflyout.itemssource)
+    public var itemsSource : Any! {
+        get { try! _default.get_ItemsSource() }
+        set { try! _default.put_ItemsSource(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.listpickerflyout.selectedindex)
+    public var selectedIndex : Int32 {
+        get { try! _default.get_SelectedIndex() }
+        set { try! _default.put_SelectedIndex(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.listpickerflyout.selecteditem)
+    public var selectedItem : Any! {
+        get { try! _default.get_SelectedItem() }
+        set { try! _default.put_SelectedItem(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.listpickerflyout.selecteditems)
+    public var selectedItems : WindowsFoundation.AnyIVector<Any?>! {
+        get { try! _default.get_SelectedItems() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.listpickerflyout.selectedvalue)
+    public var selectedValue : Any! {
+        get { try! _default.get_SelectedValue() }
+        set { try! _default.put_SelectedValue(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.listpickerflyout.selectedvaluepath)
+    public var selectedValuePath : String {
+        get { try! _default.get_SelectedValuePath() }
+        set { try! _default.put_SelectedValuePath(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.listpickerflyout.selectionmode)
+    public var selectionMode : ListPickerFlyoutSelectionMode {
+        get { try! _default.get_SelectionMode() }
+        set { try! _default.put_SelectionMode(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.listpickerflyout.itemspicked)
+    public lazy var itemsPicked : Event<TypedEventHandler<ListPickerFlyout?, ItemsPickedEventArgs?>> = {
+      .init(
+        add: { [weak self] handler in
+          try! MainActor.assumeIsolated {
+            guard let this = self?._default else { return .init() }
+            return try this.add_ItemsPicked(handler)
+          }
+        },
+        remove: { [weak self] token in
+          try? MainActor.assumeIsolated {
+            try self?._default.remove_ItemsPicked(token)
+          }
+        }
+      )
+    }()
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - ListPickerFlyout Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Controls {
+    public enum ListPickerFlyoutBridge: AbiBridge {
+        public typealias SwiftProjection = ListPickerFlyout
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIListPickerFlyout
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CControls_CIListPickerFlyout>?) -> ListPickerFlyout? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class ListPickerFlyoutMaker: MakeFromAbi {
+    public typealias SwiftType = ListPickerFlyout
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return ListPickerFlyout(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Controls {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIListPickerFlyout: WindowsFoundation.IID = .init(
+        Data1: 0xB0154A37, Data2: 0x07C1, Data3: 0x50ED, Data4: ( 0x83,0x4C,0x32,0xD3,0xFB,0xDA,0x5C,0x5F ) // B0154A37-07C1-50ED-834C-32D3FBDA5C5F
+    ) 
+
+    public class IListPickerFlyout: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIListPickerFlyout }
+
+        public func get_ItemsSource() throws -> Any? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIListPickerFlyout.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_ItemsSource(pThis, &valueAbi))
+                }
+            }
+            return __ABI_.AnyWrapper.unwrapFrom(abi: value)
+        }
+
+        public func put_ItemsSource(_ value: Any?) throws {
+            let valueWrapper = __ABI_.AnyWrapper(value)
+            let _value = try! valueWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIListPickerFlyout.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_ItemsSource(pThis, _value))
+            }
+        }
+
+        public func get_ItemTemplate() throws -> WinUI.DataTemplate? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIListPickerFlyout.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_ItemTemplate(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DataTemplateBridge.from(abi: value)
+        }
+
+        public func put_ItemTemplate(_ value: WinUI.DataTemplate?) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIListPickerFlyout.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_ItemTemplate(pThis, RawPointer(value)))
+            }
+        }
+
+        public func get_DisplayMemberPath() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIListPickerFlyout.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_DisplayMemberPath(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func put_DisplayMemberPath(_ value: String) throws {
+            let _value = try! HString(value)
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIListPickerFlyout.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_DisplayMemberPath(pThis, _value.get()))
+            }
+        }
+
+        public func get_SelectionMode() throws -> WinUI.ListPickerFlyoutSelectionMode {
+            var value: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CListPickerFlyoutSelectionMode = .init(0)
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIListPickerFlyout.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_SelectionMode(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_SelectionMode(_ value: WinUI.ListPickerFlyoutSelectionMode) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIListPickerFlyout.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_SelectionMode(pThis, value))
+            }
+        }
+
+        public func get_SelectedIndex() throws -> Int32 {
+            var value: INT32 = 0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIListPickerFlyout.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_SelectedIndex(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_SelectedIndex(_ value: Int32) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIListPickerFlyout.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_SelectedIndex(pThis, value))
+            }
+        }
+
+        public func get_SelectedItem() throws -> Any? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIListPickerFlyout.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_SelectedItem(pThis, &valueAbi))
+                }
+            }
+            return __ABI_.AnyWrapper.unwrapFrom(abi: value)
+        }
+
+        public func put_SelectedItem(_ value: Any?) throws {
+            let valueWrapper = __ABI_.AnyWrapper(value)
+            let _value = try! valueWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIListPickerFlyout.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_SelectedItem(pThis, _value))
+            }
+        }
+
+        public func get_SelectedValue() throws -> Any? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIListPickerFlyout.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_SelectedValue(pThis, &valueAbi))
+                }
+            }
+            return __ABI_.AnyWrapper.unwrapFrom(abi: value)
+        }
+
+        public func put_SelectedValue(_ value: Any?) throws {
+            let valueWrapper = __ABI_.AnyWrapper(value)
+            let _value = try! valueWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIListPickerFlyout.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_SelectedValue(pThis, _value))
+            }
+        }
+
+        public func get_SelectedValuePath() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIListPickerFlyout.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_SelectedValuePath(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func put_SelectedValuePath(_ value: String) throws {
+            let _value = try! HString(value)
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIListPickerFlyout.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_SelectedValuePath(pThis, _value.get()))
+            }
+        }
+
+        public func get_SelectedItems() throws -> WindowsFoundation.AnyIVector<Any?>? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIListPickerFlyout.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_SelectedItems(pThis, &valueAbi))
+                }
+            }
+            return WinUI.__x_ABI_C__FIVector_1_IInspectableWrapper.unwrapFrom(abi: value)
+        }
+
+        public func add_ItemsPicked(_ handler: TypedEventHandler<WinUI.ListPickerFlyout?, WinUI.ItemsPickedEventArgs?>?) throws -> EventRegistrationToken {
+            var token: EventRegistrationToken = .init()
+            let handlerWrapper = WinUI.__x_ABI_C__FITypedEventHandler_2___x_ABI_CMicrosoft__CUI__CXaml__CControls__CListPickerFlyout___x_ABI_CMicrosoft__CUI__CXaml__CControls__CItemsPickedEventArgsWrapper(handler)
+            let _handler = try! handlerWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIListPickerFlyout.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.add_ItemsPicked(pThis, _handler, &token))
+            }
+            return token
+        }
+
+        public func remove_ItemsPicked(_ token: EventRegistrationToken) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIListPickerFlyout.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.remove_ItemsPicked(pThis, token))
+            }
+        }
+
+        public func ShowAtAsync(_ target: WinUI.FrameworkElement?) throws -> WindowsFoundation.AnyIAsyncOperation<WindowsFoundation.AnyIVectorView<Any?>?>? {
+            let (operation) = try ComPtrs.initialize { operationAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIListPickerFlyout.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.ShowAtAsync(pThis, RawPointer(target), &operationAbi))
+                }
+            }
+            return WinUI.__x_ABI_C__FIAsyncOperation_1___x_ABI_C__FIVectorView_1_IInspectableWrapper.unwrapFrom(abi: operation)
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIListPickerFlyoutStatics: WindowsFoundation.IID = .init(
+        Data1: 0x9E485154, Data2: 0x489D, Data3: 0x5542, Data4: ( 0x8E,0x62,0x3C,0x91,0xA1,0x18,0x14,0xB5 ) // 9E485154-489D-5542-8E62-3C91A11814B5
+    ) 
+
+    public class IListPickerFlyoutStatics: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIListPickerFlyoutStatics }
+
+        public func get_ItemsSourceProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIListPickerFlyoutStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_ItemsSourceProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_ItemTemplateProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIListPickerFlyoutStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_ItemTemplateProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_DisplayMemberPathProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIListPickerFlyoutStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_DisplayMemberPathProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_SelectionModeProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIListPickerFlyoutStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_SelectionModeProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_SelectedIndexProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIListPickerFlyoutStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_SelectedIndexProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_SelectedItemProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIListPickerFlyoutStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_SelectedItemProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_SelectedValueProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIListPickerFlyoutStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_SelectedValueProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_SelectedValuePathProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIListPickerFlyoutStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_SelectedValuePathProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+    }
+
+}
+// MARK: - ListPickerFlyoutPresenter
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.listpickerflyoutpresenter)
+@MainActor
+public final class ListPickerFlyoutPresenter : WinUI.Control, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IListPickerFlyoutPresenter
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIListPickerFlyoutPresenter
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi: fromAbi)
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - ListPickerFlyoutPresenter Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Controls {
+    public enum ListPickerFlyoutPresenterBridge: AbiBridge {
+        public typealias SwiftProjection = ListPickerFlyoutPresenter
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIListPickerFlyoutPresenter
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CControls_CIListPickerFlyoutPresenter>?) -> ListPickerFlyoutPresenter? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class ListPickerFlyoutPresenterMaker: MakeFromAbi {
+    public typealias SwiftType = ListPickerFlyoutPresenter
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return ListPickerFlyoutPresenter(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Controls {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIListPickerFlyoutPresenter: WindowsFoundation.IID = .init(
+        Data1: 0x7DCC91AB, Data2: 0x8694, Data3: 0x517B, Data4: ( 0xA4,0xE6,0x04,0x76,0x74,0x10,0xC6,0x0B ) // 7DCC91AB-8694-517B-A4E6-04767410C60B
+    ) 
+
+    public class IListPickerFlyoutPresenter: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIListPickerFlyoutPresenter }
 
     }
 
@@ -37315,6 +43831,117 @@ extension __ABI_Microsoft_UI_Xaml_Controls {
     }
 
 }
+// MARK: - ListViewHeaderItem
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.listviewheaderitem)
+@MainActor
+open class ListViewHeaderItem : WinUI.ListViewBaseHeaderItem, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IListViewHeaderItem
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIListViewHeaderItem
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override open func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi: fromAbi)
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init<Composable: ComposableImpl>(
+        composing: Composable.Type,
+        _ createCallback: (UnsealedWinRTClassWrapper<Composable>?, inout WindowsFoundation.IInspectable?) -> Composable.Default.SwiftABI)
+    {
+        super.init(composing: composing, createCallback)
+    }
+    nonisolated override open func queryInterface(_ iid: WindowsFoundation.IID) -> IUnknownRef? {
+        return super.queryInterface(iid)
+    }
+    private static nonisolated(unsafe) var _IListViewHeaderItemFactory : __ABI_Microsoft_UI_Xaml_Controls.IListViewHeaderItemFactory =  try! RoGetActivationFactory("Microsoft.UI.Xaml.Controls.ListViewHeaderItem")
+
+    nonisolated public init() {
+        super.init(composing: __IMPL_Microsoft_UI_Xaml_Controls.ListViewHeaderItemBridge.Composable.self) { baseInterface, innerInterface in 
+            try! Self._IListViewHeaderItemFactory.CreateInstance(baseInterface, &innerInterface)
+        }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - ListViewHeaderItem Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Controls {
+    public enum ListViewHeaderItemBridge: ComposableBridge {
+        public typealias SwiftProjection = ListViewHeaderItem
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIListViewHeaderItem
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CControls_CIListViewHeaderItem>?) -> ListViewHeaderItem? {
+            guard let abi = abi else { return nil }
+            return UnsealedWinRTClassWrapper<Composable>.unwrapFrom(base: abi)
+        }
+        public enum IContentControlOverrides : ComposableImpl {
+            public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIContentControlOverrides
+            public typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IContentControlOverrides
+            public typealias Class = ListViewHeaderItem
+            public typealias SwiftProjection = WinRTClassWeakReference<Class>
+            public enum Default : AbiInterface {
+                public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIListViewHeaderItem
+                public typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IListViewHeaderItem
+            }
+        }
+        @_spi(WinRTInternal)
+        public typealias Composable = IContentControlOverrides
+    }
+
+}
+@_spi(WinRTInternal)
+public class ListViewHeaderItemMaker: MakeFromAbi {
+    public typealias SwiftType = ListViewHeaderItem
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return ListViewHeaderItem(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Controls {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIListViewHeaderItem: WindowsFoundation.IID = .init(
+        Data1: 0xE94366C8, Data2: 0x64F5, Data3: 0x5930, Data4: ( 0xA3,0x25,0xB2,0x3A,0xAC,0xDB,0xCE,0x89 ) // E94366C8-64F5-5930-A325-B23AACDBCE89
+    ) 
+
+    public class IListViewHeaderItem: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIListViewHeaderItem }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIListViewHeaderItemFactory: WindowsFoundation.IID = .init(
+        Data1: 0x78F29D6A, Data2: 0xC5A4, Data3: 0x5D86, Data4: ( 0x99,0x62,0x91,0x02,0x0C,0xE6,0x13,0x13 ) // 78F29D6A-C5A4-5D86-9962-91020CE61313
+    ) 
+
+    public class IListViewHeaderItemFactory: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIListViewHeaderItemFactory }
+
+        public func CreateInstance(_ baseInterface: UnsealedWinRTClassWrapper<__IMPL_Microsoft_UI_Xaml_Controls.ListViewHeaderItemBridge.Composable>?, _ innerInterface: inout WindowsFoundation.IInspectable?) throws -> IListViewHeaderItem {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                let _baseInterface = baseInterface?.toIInspectableABI { $0 }
+                let (_innerInterface) = try ComPtrs.initialize { _innerInterfaceAbi in
+                    _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIListViewHeaderItemFactory.self) { pThis in
+                        try CHECKED(pThis.pointee.lpVtbl.pointee.CreateInstance(pThis, _baseInterface, &_innerInterfaceAbi, &valueAbi))
+                    }
+                }
+                innerInterface = WindowsFoundation.IInspectable(_innerInterface!)
+            }
+            return IListViewHeaderItem(value!)
+        }
+
+    }
+
+}
 // MARK: - ListViewItem
 
 /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.listviewitem)
@@ -37436,6 +44063,1168 @@ extension __ABI_Microsoft_UI_Xaml_Controls {
             }
             return IListViewItem(value!)
         }
+
+    }
+
+}
+// MARK: - ListViewPersistenceHelper
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.listviewpersistencehelper)
+@MainActor
+public final class ListViewPersistenceHelper : WinRTClass, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IListViewPersistenceHelper
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIListViewPersistenceHelper
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    private static nonisolated let _IListViewPersistenceHelperStatics: __ABI_Microsoft_UI_Xaml_Controls.IListViewPersistenceHelperStatics = try! RoGetActivationFactory("Microsoft.UI.Xaml.Controls.ListViewPersistenceHelper")
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.listviewpersistencehelper.getrelativescrollposition)
+    public static func getRelativeScrollPosition(_ listViewBase: ListViewBase!, _ itemToKeyHandler: ListViewItemToKeyHandler!) throws -> String {
+        return try _IListViewPersistenceHelperStatics.GetRelativeScrollPosition(listViewBase, itemToKeyHandler)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.listviewpersistencehelper.setrelativescrollpositionasync)
+    public static func setRelativeScrollPositionAsync(_ listViewBase: ListViewBase!, _ relativeScrollPosition: String, _ keyToItemHandler: ListViewKeyToItemHandler!) throws -> WindowsFoundation.AnyIAsyncAction! {
+        return try _IListViewPersistenceHelperStatics.SetRelativeScrollPositionAsync(listViewBase, relativeScrollPosition, keyToItemHandler)
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - ListViewPersistenceHelper Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Controls {
+    public enum ListViewPersistenceHelperBridge: AbiBridge {
+        public typealias SwiftProjection = ListViewPersistenceHelper
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIListViewPersistenceHelper
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CControls_CIListViewPersistenceHelper>?) -> ListViewPersistenceHelper? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class ListViewPersistenceHelperMaker: MakeFromAbi {
+    public typealias SwiftType = ListViewPersistenceHelper
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return ListViewPersistenceHelper(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Controls {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIListViewPersistenceHelper: WindowsFoundation.IID = .init(
+        Data1: 0x07DE9AD4, Data2: 0xED8E, Data3: 0x5E05, Data4: ( 0x90,0x39,0x03,0x1B,0x4D,0xDF,0x72,0x37 ) // 07DE9AD4-ED8E-5E05-9039-031B4DDF7237
+    ) 
+
+    public class IListViewPersistenceHelper: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIListViewPersistenceHelper }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIListViewPersistenceHelperStatics: WindowsFoundation.IID = .init(
+        Data1: 0x36B862BB, Data2: 0x3882, Data3: 0x59D8, Data4: ( 0x91,0x18,0x90,0x4D,0xE3,0xFE,0x00,0xC2 ) // 36B862BB-3882-59D8-9118-904DE3FE00C2
+    ) 
+
+    public class IListViewPersistenceHelperStatics: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIListViewPersistenceHelperStatics }
+
+        public func GetRelativeScrollPosition(_ listViewBase: WinUI.ListViewBase?, _ itemToKeyHandler: WinUI.ListViewItemToKeyHandler?) throws -> String {
+            var result: HSTRING?
+            defer {
+                WindowsDeleteString(result)
+            }
+            let itemToKeyHandlerWrapper = __ABI_Microsoft_UI_Xaml_Controls.ListViewItemToKeyHandlerWrapper(itemToKeyHandler)
+            let _itemToKeyHandler = try! itemToKeyHandlerWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIListViewPersistenceHelperStatics.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.GetRelativeScrollPosition(pThis, RawPointer(listViewBase), _itemToKeyHandler, &result))
+            }
+            return .init(from: result)
+        }
+
+        public func SetRelativeScrollPositionAsync(_ listViewBase: WinUI.ListViewBase?, _ relativeScrollPosition: String, _ keyToItemHandler: WinUI.ListViewKeyToItemHandler?) throws -> WindowsFoundation.AnyIAsyncAction? {
+            let (operation) = try ComPtrs.initialize { operationAbi in
+                let _relativeScrollPosition = try! HString(relativeScrollPosition)
+                let keyToItemHandlerWrapper = __ABI_Microsoft_UI_Xaml_Controls.ListViewKeyToItemHandlerWrapper(keyToItemHandler)
+                let _keyToItemHandler = try! keyToItemHandlerWrapper?.toABI { $0 }
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIListViewPersistenceHelperStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.SetRelativeScrollPositionAsync(pThis, RawPointer(listViewBase), _relativeScrollPosition.get(), _keyToItemHandler, &operationAbi))
+                }
+            }
+            return __ABI_Windows_Foundation.IAsyncActionWrapper.unwrapFrom(abi: operation)
+        }
+
+    }
+
+}
+// MARK: - MapControl
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.mapcontrol)
+@MainActor
+open class MapControl : WinUI.Control, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IMapControl
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMapControl
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override open func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi: fromAbi)
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init<Composable: ComposableImpl>(
+        composing: Composable.Type,
+        _ createCallback: (UnsealedWinRTClassWrapper<Composable>?, inout WindowsFoundation.IInspectable?) -> Composable.Default.SwiftABI)
+    {
+        super.init(composing: composing, createCallback)
+    }
+    nonisolated override open func queryInterface(_ iid: WindowsFoundation.IID) -> IUnknownRef? {
+        return super.queryInterface(iid)
+    }
+    private static nonisolated(unsafe) var _IMapControlFactory : __ABI_Microsoft_UI_Xaml_Controls.IMapControlFactory =  try! RoGetActivationFactory("Microsoft.UI.Xaml.Controls.MapControl")
+
+    nonisolated override public init() {
+        super.init(composing: __IMPL_Microsoft_UI_Xaml_Controls.MapControlBridge.Composable.self) { baseInterface, innerInterface in 
+            try! Self._IMapControlFactory.CreateInstance(baseInterface, &innerInterface)
+        }
+    }
+
+    private static nonisolated let _IMapControlStatics: __ABI_Microsoft_UI_Xaml_Controls.IMapControlStatics = try! RoGetActivationFactory("Microsoft.UI.Xaml.Controls.MapControl")
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.mapcontrol.centerproperty)
+    public class var centerProperty : WinUI.DependencyProperty! {
+        get { try! _IMapControlStatics.get_CenterProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.mapcontrol.interactivecontrolsvisibleproperty)
+    public class var interactiveControlsVisibleProperty : WinUI.DependencyProperty! {
+        get { try! _IMapControlStatics.get_InteractiveControlsVisibleProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.mapcontrol.layersproperty)
+    public class var layersProperty : WinUI.DependencyProperty! {
+        get { try! _IMapControlStatics.get_LayersProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.mapcontrol.mapservicetokenproperty)
+    public class var mapServiceTokenProperty : WinUI.DependencyProperty! {
+        get { try! _IMapControlStatics.get_MapServiceTokenProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.mapcontrol.zoomlevelproperty)
+    public class var zoomLevelProperty : WinUI.DependencyProperty! {
+        get { try! _IMapControlStatics.get_ZoomLevelProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.mapcontrol.center)
+    public var center : UWP.Geopoint! {
+        get { try! _default.get_Center() }
+        set { try! _default.put_Center(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.mapcontrol.interactivecontrolsvisible)
+    public var interactiveControlsVisible : Bool {
+        get { try! _default.get_InteractiveControlsVisible() }
+        set { try! _default.put_InteractiveControlsVisible(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.mapcontrol.layers)
+    public var layers : WindowsFoundation.AnyIVector<MapLayer?>! {
+        get { try! _default.get_Layers() }
+        set { try! _default.put_Layers(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.mapcontrol.mapservicetoken)
+    public var mapServiceToken : String {
+        get { try! _default.get_MapServiceToken() }
+        set { try! _default.put_MapServiceToken(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.mapcontrol.zoomlevel)
+    public var zoomLevel : Double {
+        get { try! _default.get_ZoomLevel() }
+        set { try! _default.put_ZoomLevel(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.mapcontrol.mapelementclick)
+    public lazy var mapElementClick : Event<TypedEventHandler<MapControl?, MapElementClickEventArgs?>> = {
+      .init(
+        add: { [weak self] handler in
+          try! MainActor.assumeIsolated {
+            guard let this = self?._default else { return .init() }
+            return try this.add_MapElementClick(handler)
+          }
+        },
+        remove: { [weak self] token in
+          try? MainActor.assumeIsolated {
+            try self?._default.remove_MapElementClick(token)
+          }
+        }
+      )
+    }()
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.mapcontrol.mapserviceerroroccurred)
+    public lazy var mapServiceErrorOccurred : Event<TypedEventHandler<MapControl?, MapControlMapServiceErrorOccurredEventArgs?>> = {
+      .init(
+        add: { [weak self] handler in
+          try! MainActor.assumeIsolated {
+            guard let this = self?._default else { return .init() }
+            return try this.add_MapServiceErrorOccurred(handler)
+          }
+        },
+        remove: { [weak self] token in
+          try? MainActor.assumeIsolated {
+            try self?._default.remove_MapServiceErrorOccurred(token)
+          }
+        }
+      )
+    }()
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - MapControl Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Controls {
+    public enum MapControlBridge: ComposableBridge {
+        public typealias SwiftProjection = MapControl
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMapControl
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMapControl>?) -> MapControl? {
+            guard let abi = abi else { return nil }
+            return UnsealedWinRTClassWrapper<Composable>.unwrapFrom(base: abi)
+        }
+        public enum IControlOverrides : ComposableImpl {
+            public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIControlOverrides
+            public typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IControlOverrides
+            public typealias Class = MapControl
+            public typealias SwiftProjection = WinRTClassWeakReference<Class>
+            public enum Default : AbiInterface {
+                public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMapControl
+                public typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IMapControl
+            }
+        }
+        @_spi(WinRTInternal)
+        public typealias Composable = IControlOverrides
+    }
+
+}
+@_spi(WinRTInternal)
+public class MapControlMaker: MakeFromAbi {
+    public typealias SwiftType = MapControl
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return MapControl(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Controls {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMapControl: WindowsFoundation.IID = .init(
+        Data1: 0x85C67AF2, Data2: 0x2B9C, Data3: 0x55AB, Data4: ( 0xAE,0x1F,0x63,0x5D,0xA7,0x13,0xD6,0x8F ) // 85C67AF2-2B9C-55AB-AE1F-635DA713D68F
+    ) 
+
+    public class IMapControl: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMapControl }
+
+        public func get_MapServiceToken() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMapControl.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_MapServiceToken(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func put_MapServiceToken(_ value: String) throws {
+            let _value = try! HString(value)
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMapControl.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_MapServiceToken(pThis, _value.get()))
+            }
+        }
+
+        public func get_Center() throws -> UWP.Geopoint? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMapControl.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_Center(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Windows_Devices_Geolocation.GeopointBridge.from(abi: value)
+        }
+
+        public func put_Center(_ value: UWP.Geopoint?) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMapControl.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_Center(pThis, RawPointer(value)))
+            }
+        }
+
+        public func get_Layers() throws -> WindowsFoundation.AnyIVector<WinUI.MapLayer?>? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMapControl.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_Layers(pThis, &valueAbi))
+                }
+            }
+            return WinUI.__x_ABI_C__FIVector_1___x_ABI_CMicrosoft__CUI__CXaml__CControls__CMapLayerWrapper.unwrapFrom(abi: value)
+        }
+
+        public func put_Layers(_ value: WindowsFoundation.AnyIVector<WinUI.MapLayer?>?) throws {
+            let valueWrapper = WinUI.__x_ABI_C__FIVector_1___x_ABI_CMicrosoft__CUI__CXaml__CControls__CMapLayerWrapper(value)
+            let _value = try! valueWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMapControl.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_Layers(pThis, _value))
+            }
+        }
+
+        public func get_ZoomLevel() throws -> Double {
+            var value: DOUBLE = 0.0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMapControl.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_ZoomLevel(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_ZoomLevel(_ value: Double) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMapControl.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_ZoomLevel(pThis, value))
+            }
+        }
+
+        public func get_InteractiveControlsVisible() throws -> Bool {
+            var value: boolean = 0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMapControl.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_InteractiveControlsVisible(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func put_InteractiveControlsVisible(_ value: Bool) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMapControl.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_InteractiveControlsVisible(pThis, .init(from: value)))
+            }
+        }
+
+        public func add_MapElementClick(_ handler: TypedEventHandler<WinUI.MapControl?, WinUI.MapElementClickEventArgs?>?) throws -> EventRegistrationToken {
+            var token: EventRegistrationToken = .init()
+            let handlerWrapper = WinUI.__x_ABI_C__FITypedEventHandler_2___x_ABI_CMicrosoft__CUI__CXaml__CControls__CMapControl___x_ABI_CMicrosoft__CUI__CXaml__CControls__CMapElementClickEventArgsWrapper(handler)
+            let _handler = try! handlerWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMapControl.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.add_MapElementClick(pThis, _handler, &token))
+            }
+            return token
+        }
+
+        public func remove_MapElementClick(_ token: EventRegistrationToken) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMapControl.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.remove_MapElementClick(pThis, token))
+            }
+        }
+
+        public func add_MapServiceErrorOccurred(_ handler: TypedEventHandler<WinUI.MapControl?, WinUI.MapControlMapServiceErrorOccurredEventArgs?>?) throws -> EventRegistrationToken {
+            var token: EventRegistrationToken = .init()
+            let handlerWrapper = WinUI.__x_ABI_C__FITypedEventHandler_2___x_ABI_CMicrosoft__CUI__CXaml__CControls__CMapControl___x_ABI_CMicrosoft__CUI__CXaml__CControls__CMapControlMapServiceErrorOccurredEventArgsWrapper(handler)
+            let _handler = try! handlerWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMapControl.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.add_MapServiceErrorOccurred(pThis, _handler, &token))
+            }
+            return token
+        }
+
+        public func remove_MapServiceErrorOccurred(_ token: EventRegistrationToken) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMapControl.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.remove_MapServiceErrorOccurred(pThis, token))
+            }
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMapControlFactory: WindowsFoundation.IID = .init(
+        Data1: 0xEDF8C301, Data2: 0x8E9A, Data3: 0x59B1, Data4: ( 0x91,0x79,0x99,0xD4,0x1B,0xEC,0x90,0xD9 ) // EDF8C301-8E9A-59B1-9179-99D41BEC90D9
+    ) 
+
+    public class IMapControlFactory: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMapControlFactory }
+
+        public func CreateInstance(_ baseInterface: UnsealedWinRTClassWrapper<__IMPL_Microsoft_UI_Xaml_Controls.MapControlBridge.Composable>?, _ innerInterface: inout WindowsFoundation.IInspectable?) throws -> IMapControl {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                let _baseInterface = baseInterface?.toIInspectableABI { $0 }
+                let (_innerInterface) = try ComPtrs.initialize { _innerInterfaceAbi in
+                    _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMapControlFactory.self) { pThis in
+                        try CHECKED(pThis.pointee.lpVtbl.pointee.CreateInstance(pThis, _baseInterface, &_innerInterfaceAbi, &valueAbi))
+                    }
+                }
+                innerInterface = WindowsFoundation.IInspectable(_innerInterface!)
+            }
+            return IMapControl(value!)
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMapControlStatics: WindowsFoundation.IID = .init(
+        Data1: 0x56E19652, Data2: 0x9C6A, Data3: 0x5DCD, Data4: ( 0x85,0x0E,0x97,0xD3,0x72,0x5E,0x74,0x23 ) // 56E19652-9C6A-5DCD-850E-97D3725E7423
+    ) 
+
+    public class IMapControlStatics: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMapControlStatics }
+
+        public func get_LayersProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMapControlStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_LayersProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_MapServiceTokenProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMapControlStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_MapServiceTokenProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_CenterProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMapControlStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_CenterProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_ZoomLevelProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMapControlStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_ZoomLevelProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_InteractiveControlsVisibleProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMapControlStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_InteractiveControlsVisibleProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+    }
+
+}
+// MARK: - MapControlMapServiceErrorOccurredEventArgs
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.mapcontrolmapserviceerroroccurredeventargs)
+@MainActor
+public final class MapControlMapServiceErrorOccurredEventArgs : WinRTClass, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IMapControlMapServiceErrorOccurredEventArgs
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMapControlMapServiceErrorOccurredEventArgs
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.mapcontrolmapserviceerroroccurredeventargs.diagnosticmessage)
+    public var diagnosticMessage : String {
+        get { try! _default.get_DiagnosticMessage() }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - MapControlMapServiceErrorOccurredEventArgs Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Controls {
+    public enum MapControlMapServiceErrorOccurredEventArgsBridge: AbiBridge {
+        public typealias SwiftProjection = MapControlMapServiceErrorOccurredEventArgs
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMapControlMapServiceErrorOccurredEventArgs
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMapControlMapServiceErrorOccurredEventArgs>?) -> MapControlMapServiceErrorOccurredEventArgs? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class MapControlMapServiceErrorOccurredEventArgsMaker: MakeFromAbi {
+    public typealias SwiftType = MapControlMapServiceErrorOccurredEventArgs
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return MapControlMapServiceErrorOccurredEventArgs(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Controls {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMapControlMapServiceErrorOccurredEventArgs: WindowsFoundation.IID = .init(
+        Data1: 0xB5493C70, Data2: 0x799C, Data3: 0x59C0, Data4: ( 0xB8,0x23,0xAE,0xD5,0x26,0x81,0x94,0xA9 ) // B5493C70-799C-59C0-B823-AED5268194A9
+    ) 
+
+    public class IMapControlMapServiceErrorOccurredEventArgs: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMapControlMapServiceErrorOccurredEventArgs }
+
+        public func get_DiagnosticMessage() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMapControlMapServiceErrorOccurredEventArgs.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_DiagnosticMessage(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+    }
+
+}
+// MARK: - MapElement
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.mapelement)
+@MainActor
+open class MapElement : WinUI.DependencyObject, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IMapElement
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMapElement
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override open func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi: fromAbi)
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init<Composable: ComposableImpl>(
+        composing: Composable.Type,
+        _ createCallback: (UnsealedWinRTClassWrapper<Composable>?, inout WindowsFoundation.IInspectable?) -> Composable.Default.SwiftABI)
+    {
+        super.init(composing: composing, createCallback)
+    }
+    nonisolated override open func queryInterface(_ iid: WindowsFoundation.IID) -> IUnknownRef? {
+        return super.queryInterface(iid)
+    }
+    private static nonisolated(unsafe) var _IMapElementFactory : __ABI_Microsoft_UI_Xaml_Controls.IMapElementFactory =  try! RoGetActivationFactory("Microsoft.UI.Xaml.Controls.MapElement")
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - MapElement Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Controls {
+    public enum MapElementBridge: ComposableBridge {
+        public typealias SwiftProjection = MapElement
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMapElement
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMapElement>?) -> MapElement? {
+            guard let abi = abi else { return nil }
+            return UnsealedWinRTClassWrapper<Composable>.unwrapFrom(base: abi)
+        }
+        public enum IMapElement : ComposableImpl {
+            public typealias CABI = C_IInspectable
+            public typealias SwiftABI = WindowsFoundation.IInspectable
+            public typealias Class = MapElement
+            public typealias SwiftProjection = WinRTClassWeakReference<Class>
+            public enum Default : AbiInterface {
+                public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMapElement
+                public typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IMapElement
+            }
+        }
+        @_spi(WinRTInternal)
+        public typealias Composable = IMapElement
+    }
+
+}
+@_spi(WinRTInternal)
+public class MapElementMaker: MakeFromAbi {
+    public typealias SwiftType = MapElement
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return MapElement(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Controls {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMapElement: WindowsFoundation.IID = .init(
+        Data1: 0x106FE452, Data2: 0x6421, Data3: 0x5F74, Data4: ( 0xB9,0x4B,0xDF,0x95,0xB5,0xD4,0x44,0x74 ) // 106FE452-6421-5F74-B94B-DF95B5D44474
+    ) 
+
+    public class IMapElement: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMapElement }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMapElementFactory: WindowsFoundation.IID = .init(
+        Data1: 0x3688073B, Data2: 0xC481, Data3: 0x5254, Data4: ( 0xAF,0x83,0x4B,0x92,0x8F,0x3B,0x58,0x06 ) // 3688073B-C481-5254-AF83-4B928F3B5806
+    ) 
+
+    public class IMapElementFactory: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMapElementFactory }
+
+    }
+
+}
+// MARK: - MapElementClickEventArgs
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.mapelementclickeventargs)
+@MainActor
+public final class MapElementClickEventArgs : WinRTClass, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IMapElementClickEventArgs
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMapElementClickEventArgs
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.mapelementclickeventargs.element)
+    public var element : MapElement! {
+        get { try! _default.get_Element() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.mapelementclickeventargs.location)
+    public var location : UWP.Geopoint! {
+        get { try! _default.get_Location() }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - MapElementClickEventArgs Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Controls {
+    public enum MapElementClickEventArgsBridge: AbiBridge {
+        public typealias SwiftProjection = MapElementClickEventArgs
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMapElementClickEventArgs
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMapElementClickEventArgs>?) -> MapElementClickEventArgs? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class MapElementClickEventArgsMaker: MakeFromAbi {
+    public typealias SwiftType = MapElementClickEventArgs
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return MapElementClickEventArgs(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Controls {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMapElementClickEventArgs: WindowsFoundation.IID = .init(
+        Data1: 0x24A3FD85, Data2: 0xFDEA, Data3: 0x591E, Data4: ( 0x92,0xEF,0x3D,0x56,0x17,0x9B,0x1B,0x19 ) // 24A3FD85-FDEA-591E-92EF-3D56179B1B19
+    ) 
+
+    public class IMapElementClickEventArgs: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMapElementClickEventArgs }
+
+        public func get_Location() throws -> UWP.Geopoint? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMapElementClickEventArgs.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_Location(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Windows_Devices_Geolocation.GeopointBridge.from(abi: value)
+        }
+
+        public func get_Element() throws -> WinUI.MapElement? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMapElementClickEventArgs.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_Element(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml_Controls.MapElementBridge.from(abi: value)
+        }
+
+    }
+
+}
+// MARK: - MapElementsLayer
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.mapelementslayer)
+@MainActor
+open class MapElementsLayer : WinUI.MapLayer, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IMapElementsLayer
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMapElementsLayer
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override open func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi: fromAbi)
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init<Composable: ComposableImpl>(
+        composing: Composable.Type,
+        _ createCallback: (UnsealedWinRTClassWrapper<Composable>?, inout WindowsFoundation.IInspectable?) -> Composable.Default.SwiftABI)
+    {
+        super.init(composing: composing, createCallback)
+    }
+    nonisolated override open func queryInterface(_ iid: WindowsFoundation.IID) -> IUnknownRef? {
+        return super.queryInterface(iid)
+    }
+    private static nonisolated(unsafe) var _IMapElementsLayerFactory : __ABI_Microsoft_UI_Xaml_Controls.IMapElementsLayerFactory =  try! RoGetActivationFactory("Microsoft.UI.Xaml.Controls.MapElementsLayer")
+
+    nonisolated public init() {
+        super.init(composing: __IMPL_Microsoft_UI_Xaml_Controls.MapElementsLayerBridge.Composable.self) { baseInterface, innerInterface in 
+            try! Self._IMapElementsLayerFactory.CreateInstance(baseInterface, &innerInterface)
+        }
+    }
+
+    private static nonisolated let _IMapElementsLayerStatics: __ABI_Microsoft_UI_Xaml_Controls.IMapElementsLayerStatics = try! RoGetActivationFactory("Microsoft.UI.Xaml.Controls.MapElementsLayer")
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.mapelementslayer.mapelementsproperty)
+    public class var mapElementsProperty : WinUI.DependencyProperty! {
+        get { try! _IMapElementsLayerStatics.get_MapElementsProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.mapelementslayer.mapelements)
+    public var mapElements : WindowsFoundation.AnyIVector<MapElement?>! {
+        get { try! _default.get_MapElements() }
+        set { try! _default.put_MapElements(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.mapelementslayer.mapelementclick)
+    public lazy var mapElementClick : Event<TypedEventHandler<MapElementsLayer?, MapElementClickEventArgs?>> = {
+      .init(
+        add: { [weak self] handler in
+          try! MainActor.assumeIsolated {
+            guard let this = self?._default else { return .init() }
+            return try this.add_MapElementClick(handler)
+          }
+        },
+        remove: { [weak self] token in
+          try? MainActor.assumeIsolated {
+            try self?._default.remove_MapElementClick(token)
+          }
+        }
+      )
+    }()
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - MapElementsLayer Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Controls {
+    public enum MapElementsLayerBridge: ComposableBridge {
+        public typealias SwiftProjection = MapElementsLayer
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMapElementsLayer
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMapElementsLayer>?) -> MapElementsLayer? {
+            guard let abi = abi else { return nil }
+            return UnsealedWinRTClassWrapper<Composable>.unwrapFrom(base: abi)
+        }
+        public enum IMapElementsLayer : ComposableImpl {
+            public typealias CABI = C_IInspectable
+            public typealias SwiftABI = WindowsFoundation.IInspectable
+            public typealias Class = MapElementsLayer
+            public typealias SwiftProjection = WinRTClassWeakReference<Class>
+            public enum Default : AbiInterface {
+                public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMapElementsLayer
+                public typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IMapElementsLayer
+            }
+        }
+        @_spi(WinRTInternal)
+        public typealias Composable = IMapElementsLayer
+    }
+
+}
+@_spi(WinRTInternal)
+public class MapElementsLayerMaker: MakeFromAbi {
+    public typealias SwiftType = MapElementsLayer
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return MapElementsLayer(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Controls {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMapElementsLayer: WindowsFoundation.IID = .init(
+        Data1: 0x623E70E1, Data2: 0xD55D, Data3: 0x594A, Data4: ( 0xA3,0xE2,0x97,0xB6,0xC8,0x97,0xD6,0xC0 ) // 623E70E1-D55D-594A-A3E2-97B6C897D6C0
+    ) 
+
+    public class IMapElementsLayer: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMapElementsLayer }
+
+        public func get_MapElements() throws -> WindowsFoundation.AnyIVector<WinUI.MapElement?>? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMapElementsLayer.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_MapElements(pThis, &valueAbi))
+                }
+            }
+            return WinUI.__x_ABI_C__FIVector_1___x_ABI_CMicrosoft__CUI__CXaml__CControls__CMapElementWrapper.unwrapFrom(abi: value)
+        }
+
+        public func put_MapElements(_ value: WindowsFoundation.AnyIVector<WinUI.MapElement?>?) throws {
+            let valueWrapper = WinUI.__x_ABI_C__FIVector_1___x_ABI_CMicrosoft__CUI__CXaml__CControls__CMapElementWrapper(value)
+            let _value = try! valueWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMapElementsLayer.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_MapElements(pThis, _value))
+            }
+        }
+
+        public func add_MapElementClick(_ handler: TypedEventHandler<WinUI.MapElementsLayer?, WinUI.MapElementClickEventArgs?>?) throws -> EventRegistrationToken {
+            var token: EventRegistrationToken = .init()
+            let handlerWrapper = WinUI.__x_ABI_C__FITypedEventHandler_2___x_ABI_CMicrosoft__CUI__CXaml__CControls__CMapElementsLayer___x_ABI_CMicrosoft__CUI__CXaml__CControls__CMapElementClickEventArgsWrapper(handler)
+            let _handler = try! handlerWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMapElementsLayer.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.add_MapElementClick(pThis, _handler, &token))
+            }
+            return token
+        }
+
+        public func remove_MapElementClick(_ token: EventRegistrationToken) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMapElementsLayer.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.remove_MapElementClick(pThis, token))
+            }
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMapElementsLayerFactory: WindowsFoundation.IID = .init(
+        Data1: 0xBFF4C348, Data2: 0xEE22, Data3: 0x56B0, Data4: ( 0xB8,0x9F,0xA1,0xA1,0x25,0x39,0x85,0x0E ) // BFF4C348-EE22-56B0-B89F-A1A12539850E
+    ) 
+
+    public class IMapElementsLayerFactory: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMapElementsLayerFactory }
+
+        public func CreateInstance(_ baseInterface: UnsealedWinRTClassWrapper<__IMPL_Microsoft_UI_Xaml_Controls.MapElementsLayerBridge.Composable>?, _ innerInterface: inout WindowsFoundation.IInspectable?) throws -> IMapElementsLayer {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                let _baseInterface = baseInterface?.toIInspectableABI { $0 }
+                let (_innerInterface) = try ComPtrs.initialize { _innerInterfaceAbi in
+                    _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMapElementsLayerFactory.self) { pThis in
+                        try CHECKED(pThis.pointee.lpVtbl.pointee.CreateInstance(pThis, _baseInterface, &_innerInterfaceAbi, &valueAbi))
+                    }
+                }
+                innerInterface = WindowsFoundation.IInspectable(_innerInterface!)
+            }
+            return IMapElementsLayer(value!)
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMapElementsLayerStatics: WindowsFoundation.IID = .init(
+        Data1: 0x0F07C4B8, Data2: 0xF7D8, Data3: 0x5AC9, Data4: ( 0xB2,0x3B,0x6C,0x19,0xC4,0x95,0x41,0xDC ) // 0F07C4B8-F7D8-5AC9-B23B-6C19C49541DC
+    ) 
+
+    public class IMapElementsLayerStatics: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMapElementsLayerStatics }
+
+        public func get_MapElementsProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMapElementsLayerStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_MapElementsProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+    }
+
+}
+// MARK: - MapIcon
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.mapicon)
+@MainActor
+open class MapIcon : WinUI.MapElement, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IMapIcon
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMapIcon
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override open func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi: fromAbi)
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init<Composable: ComposableImpl>(
+        composing: Composable.Type,
+        _ createCallback: (UnsealedWinRTClassWrapper<Composable>?, inout WindowsFoundation.IInspectable?) -> Composable.Default.SwiftABI)
+    {
+        super.init(composing: composing, createCallback)
+    }
+    nonisolated override open func queryInterface(_ iid: WindowsFoundation.IID) -> IUnknownRef? {
+        return super.queryInterface(iid)
+    }
+    private static nonisolated(unsafe) var _IMapIconFactory : __ABI_Microsoft_UI_Xaml_Controls.IMapIconFactory =  try! RoGetActivationFactory("Microsoft.UI.Xaml.Controls.MapIcon")
+
+    nonisolated public init() {
+        super.init(composing: __IMPL_Microsoft_UI_Xaml_Controls.MapIconBridge.Composable.self) { baseInterface, innerInterface in 
+            try! Self._IMapIconFactory.CreateInstance(baseInterface, &innerInterface)
+        }
+    }
+
+    private static nonisolated let _IMapIconStatics: __ABI_Microsoft_UI_Xaml_Controls.IMapIconStatics = try! RoGetActivationFactory("Microsoft.UI.Xaml.Controls.MapIcon")
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.mapicon.locationproperty)
+    public class var locationProperty : WinUI.DependencyProperty! {
+        get { try! _IMapIconStatics.get_LocationProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.mapicon.location)
+    public var location : UWP.Geopoint! {
+        get { try! _default.get_Location() }
+        set { try! _default.put_Location(newValue) }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - MapIcon Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Controls {
+    public enum MapIconBridge: ComposableBridge {
+        public typealias SwiftProjection = MapIcon
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMapIcon
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMapIcon>?) -> MapIcon? {
+            guard let abi = abi else { return nil }
+            return UnsealedWinRTClassWrapper<Composable>.unwrapFrom(base: abi)
+        }
+        public enum IMapIcon : ComposableImpl {
+            public typealias CABI = C_IInspectable
+            public typealias SwiftABI = WindowsFoundation.IInspectable
+            public typealias Class = MapIcon
+            public typealias SwiftProjection = WinRTClassWeakReference<Class>
+            public enum Default : AbiInterface {
+                public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMapIcon
+                public typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IMapIcon
+            }
+        }
+        @_spi(WinRTInternal)
+        public typealias Composable = IMapIcon
+    }
+
+}
+@_spi(WinRTInternal)
+public class MapIconMaker: MakeFromAbi {
+    public typealias SwiftType = MapIcon
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return MapIcon(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Controls {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMapIcon: WindowsFoundation.IID = .init(
+        Data1: 0xE54FCFCA, Data2: 0x360B, Data3: 0x5BEF, Data4: ( 0xA7,0xF5,0xB1,0xBA,0xA4,0x3F,0x12,0xF4 ) // E54FCFCA-360B-5BEF-A7F5-B1BAA43F12F4
+    ) 
+
+    public class IMapIcon: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMapIcon }
+
+        public func get_Location() throws -> UWP.Geopoint? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMapIcon.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_Location(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Windows_Devices_Geolocation.GeopointBridge.from(abi: value)
+        }
+
+        public func put_Location(_ value: UWP.Geopoint?) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMapIcon.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_Location(pThis, RawPointer(value)))
+            }
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMapIconFactory: WindowsFoundation.IID = .init(
+        Data1: 0xDAEE9683, Data2: 0x7218, Data3: 0x548F, Data4: ( 0xAE,0xAC,0xA1,0x36,0x10,0xE0,0x91,0x29 ) // DAEE9683-7218-548F-AEAC-A13610E09129
+    ) 
+
+    public class IMapIconFactory: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMapIconFactory }
+
+        public func CreateInstance(_ baseInterface: UnsealedWinRTClassWrapper<__IMPL_Microsoft_UI_Xaml_Controls.MapIconBridge.Composable>?, _ innerInterface: inout WindowsFoundation.IInspectable?) throws -> IMapIcon {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                let _baseInterface = baseInterface?.toIInspectableABI { $0 }
+                let (_innerInterface) = try ComPtrs.initialize { _innerInterfaceAbi in
+                    _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMapIconFactory.self) { pThis in
+                        try CHECKED(pThis.pointee.lpVtbl.pointee.CreateInstance(pThis, _baseInterface, &_innerInterfaceAbi, &valueAbi))
+                    }
+                }
+                innerInterface = WindowsFoundation.IInspectable(_innerInterface!)
+            }
+            return IMapIcon(value!)
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMapIconStatics: WindowsFoundation.IID = .init(
+        Data1: 0xB8B61BE8, Data2: 0xE767, Data3: 0x50A5, Data4: ( 0x8D,0xE8,0x6F,0x3A,0xC2,0xDE,0xCD,0xA7 ) // B8B61BE8-E767-50A5-8DE8-6F3AC2DECDA7
+    ) 
+
+    public class IMapIconStatics: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMapIconStatics }
+
+        public func get_LocationProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMapIconStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_LocationProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+    }
+
+}
+// MARK: - MapLayer
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.maplayer)
+@MainActor
+open class MapLayer : WinUI.DependencyObject, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IMapLayer
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMapLayer
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override open func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi: fromAbi)
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init<Composable: ComposableImpl>(
+        composing: Composable.Type,
+        _ createCallback: (UnsealedWinRTClassWrapper<Composable>?, inout WindowsFoundation.IInspectable?) -> Composable.Default.SwiftABI)
+    {
+        super.init(composing: composing, createCallback)
+    }
+    nonisolated override open func queryInterface(_ iid: WindowsFoundation.IID) -> IUnknownRef? {
+        return super.queryInterface(iid)
+    }
+    private static nonisolated(unsafe) var _IMapLayerFactory : __ABI_Microsoft_UI_Xaml_Controls.IMapLayerFactory =  try! RoGetActivationFactory("Microsoft.UI.Xaml.Controls.MapLayer")
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - MapLayer Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Controls {
+    public enum MapLayerBridge: ComposableBridge {
+        public typealias SwiftProjection = MapLayer
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMapLayer
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMapLayer>?) -> MapLayer? {
+            guard let abi = abi else { return nil }
+            return UnsealedWinRTClassWrapper<Composable>.unwrapFrom(base: abi)
+        }
+        public enum IMapLayer : ComposableImpl {
+            public typealias CABI = C_IInspectable
+            public typealias SwiftABI = WindowsFoundation.IInspectable
+            public typealias Class = MapLayer
+            public typealias SwiftProjection = WinRTClassWeakReference<Class>
+            public enum Default : AbiInterface {
+                public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMapLayer
+                public typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IMapLayer
+            }
+        }
+        @_spi(WinRTInternal)
+        public typealias Composable = IMapLayer
+    }
+
+}
+@_spi(WinRTInternal)
+public class MapLayerMaker: MakeFromAbi {
+    public typealias SwiftType = MapLayer
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return MapLayer(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Controls {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMapLayer: WindowsFoundation.IID = .init(
+        Data1: 0x88DCE7F9, Data2: 0xDF75, Data3: 0x5549, Data4: ( 0x8A,0xB8,0x03,0x76,0x5C,0x34,0xB4,0x49 ) // 88DCE7F9-DF75-5549-8AB8-03765C34B449
+    ) 
+
+    public class IMapLayer: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMapLayer }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMapLayerFactory: WindowsFoundation.IID = .init(
+        Data1: 0x2B44C746, Data2: 0xD7BA, Data3: 0x583E, Data4: ( 0xA2,0x38,0x78,0x56,0x4C,0x1D,0xD3,0x29 ) // 2B44C746-D7BA-583E-A238-78564C1DD329
+    ) 
+
+    public class IMapLayerFactory: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMapLayerFactory }
 
     }
 
@@ -37821,6 +45610,230 @@ extension __ABI_Microsoft_UI_Xaml_Controls {
             let (value) = try ComPtrs.initialize { valueAbi in
                 _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMediaPlayerElementStatics.self) { pThis in
                     try CHECKED(pThis.pointee.lpVtbl.pointee.get_MediaPlayerProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+    }
+
+}
+// MARK: - MediaPlayerPresenter
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.mediaplayerpresenter)
+@MainActor
+open class MediaPlayerPresenter : WinUI.FrameworkElement, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IMediaPlayerPresenter
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMediaPlayerPresenter
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override open func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi: fromAbi)
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init<Composable: ComposableImpl>(
+        composing: Composable.Type,
+        _ createCallback: (UnsealedWinRTClassWrapper<Composable>?, inout WindowsFoundation.IInspectable?) -> Composable.Default.SwiftABI)
+    {
+        super.init(composing: composing, createCallback)
+    }
+    nonisolated override open func queryInterface(_ iid: WindowsFoundation.IID) -> IUnknownRef? {
+        return super.queryInterface(iid)
+    }
+    private static nonisolated(unsafe) var _IMediaPlayerPresenterFactory : __ABI_Microsoft_UI_Xaml_Controls.IMediaPlayerPresenterFactory =  try! RoGetActivationFactory("Microsoft.UI.Xaml.Controls.MediaPlayerPresenter")
+
+    nonisolated override public init() {
+        super.init(composing: __IMPL_Microsoft_UI_Xaml_Controls.MediaPlayerPresenterBridge.Composable.self) { baseInterface, innerInterface in 
+            try! Self._IMediaPlayerPresenterFactory.CreateInstance(baseInterface, &innerInterface)
+        }
+    }
+
+    private static nonisolated let _IMediaPlayerPresenterStatics: __ABI_Microsoft_UI_Xaml_Controls.IMediaPlayerPresenterStatics = try! RoGetActivationFactory("Microsoft.UI.Xaml.Controls.MediaPlayerPresenter")
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.mediaplayerpresenter.isfullwindowproperty)
+    public class var isFullWindowProperty : WinUI.DependencyProperty! {
+        get { try! _IMediaPlayerPresenterStatics.get_IsFullWindowProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.mediaplayerpresenter.mediaplayerproperty)
+    public class var mediaPlayerProperty : WinUI.DependencyProperty! {
+        get { try! _IMediaPlayerPresenterStatics.get_MediaPlayerProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.mediaplayerpresenter.stretchproperty)
+    public class var stretchProperty : WinUI.DependencyProperty! {
+        get { try! _IMediaPlayerPresenterStatics.get_StretchProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.mediaplayerpresenter.isfullwindow)
+    public var isFullWindow : Bool {
+        get { try! _default.get_IsFullWindow() }
+        set { try! _default.put_IsFullWindow(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.mediaplayerpresenter.mediaplayer)
+    public var mediaPlayer : UWP.MediaPlayer! {
+        get { try! _default.get_MediaPlayer() }
+        set { try! _default.put_MediaPlayer(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.mediaplayerpresenter.stretch)
+    public var stretch : WinUI.Stretch {
+        get { try! _default.get_Stretch() }
+        set { try! _default.put_Stretch(newValue) }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - MediaPlayerPresenter Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Controls {
+    public enum MediaPlayerPresenterBridge: ComposableBridge {
+        public typealias SwiftProjection = MediaPlayerPresenter
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMediaPlayerPresenter
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMediaPlayerPresenter>?) -> MediaPlayerPresenter? {
+            guard let abi = abi else { return nil }
+            return UnsealedWinRTClassWrapper<Composable>.unwrapFrom(base: abi)
+        }
+        public enum IFrameworkElementOverrides : ComposableImpl {
+            public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CIFrameworkElementOverrides
+            public typealias SwiftABI = __ABI_Microsoft_UI_Xaml.IFrameworkElementOverrides
+            public typealias Class = MediaPlayerPresenter
+            public typealias SwiftProjection = WinRTClassWeakReference<Class>
+            public enum Default : AbiInterface {
+                public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMediaPlayerPresenter
+                public typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IMediaPlayerPresenter
+            }
+        }
+        @_spi(WinRTInternal)
+        public typealias Composable = IFrameworkElementOverrides
+    }
+
+}
+@_spi(WinRTInternal)
+public class MediaPlayerPresenterMaker: MakeFromAbi {
+    public typealias SwiftType = MediaPlayerPresenter
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return MediaPlayerPresenter(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Controls {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMediaPlayerPresenter: WindowsFoundation.IID = .init(
+        Data1: 0xB6A01245, Data2: 0xA73C, Data3: 0x51BA, Data4: ( 0x8E,0x1A,0x34,0x47,0xBB,0x27,0x7E,0x40 ) // B6A01245-A73C-51BA-8E1A-3447BB277E40
+    ) 
+
+    public class IMediaPlayerPresenter: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMediaPlayerPresenter }
+
+        public func get_MediaPlayer() throws -> UWP.MediaPlayer? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMediaPlayerPresenter.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_MediaPlayer(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Windows_Media_Playback.MediaPlayerBridge.from(abi: value)
+        }
+
+        public func put_MediaPlayer(_ value: UWP.MediaPlayer?) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMediaPlayerPresenter.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_MediaPlayer(pThis, RawPointer(value)))
+            }
+        }
+
+        public func get_Stretch() throws -> WinUI.Stretch {
+            var value: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CStretch = .init(0)
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMediaPlayerPresenter.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Stretch(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_Stretch(_ value: WinUI.Stretch) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMediaPlayerPresenter.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_Stretch(pThis, value))
+            }
+        }
+
+        public func get_IsFullWindow() throws -> Bool {
+            var value: boolean = 0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMediaPlayerPresenter.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_IsFullWindow(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func put_IsFullWindow(_ value: Bool) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMediaPlayerPresenter.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_IsFullWindow(pThis, .init(from: value)))
+            }
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMediaPlayerPresenterFactory: WindowsFoundation.IID = .init(
+        Data1: 0x3A96E3F8, Data2: 0xEC04, Data3: 0x5922, Data4: ( 0x90,0x1C,0x11,0xBA,0x36,0x07,0xCF,0x93 ) // 3A96E3F8-EC04-5922-901C-11BA3607CF93
+    ) 
+
+    public class IMediaPlayerPresenterFactory: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMediaPlayerPresenterFactory }
+
+        public func CreateInstance(_ baseInterface: UnsealedWinRTClassWrapper<__IMPL_Microsoft_UI_Xaml_Controls.MediaPlayerPresenterBridge.Composable>?, _ innerInterface: inout WindowsFoundation.IInspectable?) throws -> IMediaPlayerPresenter {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                let _baseInterface = baseInterface?.toIInspectableABI { $0 }
+                let (_innerInterface) = try ComPtrs.initialize { _innerInterfaceAbi in
+                    _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMediaPlayerPresenterFactory.self) { pThis in
+                        try CHECKED(pThis.pointee.lpVtbl.pointee.CreateInstance(pThis, _baseInterface, &_innerInterfaceAbi, &valueAbi))
+                    }
+                }
+                innerInterface = WindowsFoundation.IInspectable(_innerInterface!)
+            }
+            return IMediaPlayerPresenter(value!)
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMediaPlayerPresenterStatics: WindowsFoundation.IID = .init(
+        Data1: 0x5A14B68F, Data2: 0x1E03, Data3: 0x5604, Data4: ( 0xBC,0xD6,0x7C,0x74,0x03,0x61,0x95,0x13 ) // 5A14B68F-1E03-5604-BCD6-7C7403619513
+    ) 
+
+    public class IMediaPlayerPresenterStatics: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMediaPlayerPresenterStatics }
+
+        public func get_MediaPlayerProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMediaPlayerPresenterStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_MediaPlayerProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_StretchProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMediaPlayerPresenterStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_StretchProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_IsFullWindowProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMediaPlayerPresenterStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_IsFullWindowProperty(pThis, &valueAbi))
                 }
             }
             return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
@@ -38855,6 +46868,116 @@ extension __ABI_Microsoft_UI_Xaml_Controls {
     }
 
 }
+// MARK: - MediaTransportControlsHelper
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.mediatransportcontrolshelper)
+@MainActor
+public final class MediaTransportControlsHelper : WinRTClass, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IMediaTransportControlsHelper
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMediaTransportControlsHelper
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    private static nonisolated let _IMediaTransportControlsHelperStatics: __ABI_Microsoft_UI_Xaml_Controls.IMediaTransportControlsHelperStatics = try! RoGetActivationFactory("Microsoft.UI.Xaml.Controls.MediaTransportControlsHelper")
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.mediatransportcontrolshelper.getdropoutorder)
+    public static func getDropoutOrder(_ element: WinUI.UIElement!) throws -> Int32? {
+        return try _IMediaTransportControlsHelperStatics.GetDropoutOrder(element)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.mediatransportcontrolshelper.setdropoutorder)
+    public static func setDropoutOrder(_ element: WinUI.UIElement!, _ value: Int32?) throws {
+        try _IMediaTransportControlsHelperStatics.SetDropoutOrder(element, value)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.mediatransportcontrolshelper.dropoutorderproperty)
+    public static var dropoutOrderProperty : WinUI.DependencyProperty! {
+        get { try! _IMediaTransportControlsHelperStatics.get_DropoutOrderProperty() }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - MediaTransportControlsHelper Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Controls {
+    public enum MediaTransportControlsHelperBridge: AbiBridge {
+        public typealias SwiftProjection = MediaTransportControlsHelper
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMediaTransportControlsHelper
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMediaTransportControlsHelper>?) -> MediaTransportControlsHelper? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class MediaTransportControlsHelperMaker: MakeFromAbi {
+    public typealias SwiftType = MediaTransportControlsHelper
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return MediaTransportControlsHelper(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Controls {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMediaTransportControlsHelper: WindowsFoundation.IID = .init(
+        Data1: 0x89D393BA, Data2: 0x0E04, Data3: 0x5E24, Data4: ( 0xB4,0x56,0xAB,0x05,0x42,0x95,0x91,0xE4 ) // 89D393BA-0E04-5E24-B456-AB05429591E4
+    ) 
+
+    public class IMediaTransportControlsHelper: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMediaTransportControlsHelper }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMediaTransportControlsHelperStatics: WindowsFoundation.IID = .init(
+        Data1: 0xF1BF86F5, Data2: 0xBC62, Data3: 0x5722, Data4: ( 0xBE,0xBD,0xA0,0x01,0x02,0xD8,0x57,0xD3 ) // F1BF86F5-BC62-5722-BEBD-A00102D857D3
+    ) 
+
+    public class IMediaTransportControlsHelperStatics: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMediaTransportControlsHelperStatics }
+
+        public func get_DropoutOrderProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMediaTransportControlsHelperStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_DropoutOrderProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func GetDropoutOrder(_ element: WinUI.UIElement?) throws -> Int32? {
+            let (result) = try ComPtrs.initialize { resultAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMediaTransportControlsHelperStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.GetDropoutOrder(pThis, RawPointer(element), &resultAbi))
+                }
+            }
+            return WinUI.__x_ABI_C__FIReference_1_intWrapper.unwrapFrom(abi: result)
+        }
+
+        public func SetDropoutOrder(_ element: WinUI.UIElement?, _ value: Int32?) throws {
+            let valueWrapper = WinUI.__x_ABI_C__FIReference_1_intWrapper(value)
+            let _value = try! valueWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMediaTransportControlsHelperStatics.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.SetDropoutOrder(pThis, RawPointer(element), _value))
+            }
+        }
+
+    }
+
+}
 // MARK: - MenuBar
 
 /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.menubar)
@@ -39186,6 +47309,117 @@ extension __ABI_Microsoft_UI_Xaml_Controls {
                 }
             }
             return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+    }
+
+}
+// MARK: - MenuBarItemFlyout
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.menubaritemflyout)
+@MainActor
+open class MenuBarItemFlyout : WinUI.MenuFlyout, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IMenuBarItemFlyout
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMenuBarItemFlyout
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override open func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi: fromAbi)
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init<Composable: ComposableImpl>(
+        composing: Composable.Type,
+        _ createCallback: (UnsealedWinRTClassWrapper<Composable>?, inout WindowsFoundation.IInspectable?) -> Composable.Default.SwiftABI)
+    {
+        super.init(composing: composing, createCallback)
+    }
+    nonisolated override open func queryInterface(_ iid: WindowsFoundation.IID) -> IUnknownRef? {
+        return super.queryInterface(iid)
+    }
+    private static nonisolated(unsafe) var _IMenuBarItemFlyoutFactory : __ABI_Microsoft_UI_Xaml_Controls.IMenuBarItemFlyoutFactory =  try! RoGetActivationFactory("Microsoft.UI.Xaml.Controls.MenuBarItemFlyout")
+
+    nonisolated override public init() {
+        super.init(composing: __IMPL_Microsoft_UI_Xaml_Controls.MenuBarItemFlyoutBridge.Composable.self) { baseInterface, innerInterface in 
+            try! Self._IMenuBarItemFlyoutFactory.CreateInstance(baseInterface, &innerInterface)
+        }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - MenuBarItemFlyout Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Controls {
+    public enum MenuBarItemFlyoutBridge: ComposableBridge {
+        public typealias SwiftProjection = MenuBarItemFlyout
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMenuBarItemFlyout
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMenuBarItemFlyout>?) -> MenuBarItemFlyout? {
+            guard let abi = abi else { return nil }
+            return UnsealedWinRTClassWrapper<Composable>.unwrapFrom(base: abi)
+        }
+        public enum IFlyoutBaseOverrides : ComposableImpl {
+            public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CPrimitives_CIFlyoutBaseOverrides
+            public typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls_Primitives.IFlyoutBaseOverrides
+            public typealias Class = MenuBarItemFlyout
+            public typealias SwiftProjection = WinRTClassWeakReference<Class>
+            public enum Default : AbiInterface {
+                public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMenuBarItemFlyout
+                public typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IMenuBarItemFlyout
+            }
+        }
+        @_spi(WinRTInternal)
+        public typealias Composable = IFlyoutBaseOverrides
+    }
+
+}
+@_spi(WinRTInternal)
+public class MenuBarItemFlyoutMaker: MakeFromAbi {
+    public typealias SwiftType = MenuBarItemFlyout
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return MenuBarItemFlyout(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Controls {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMenuBarItemFlyout: WindowsFoundation.IID = .init(
+        Data1: 0xA412AE4F, Data2: 0xC3BC, Data3: 0x5679, Data4: ( 0x8D,0x5F,0x86,0x5E,0xB9,0x7E,0x83,0xCD ) // A412AE4F-C3BC-5679-8D5F-865EB97E83CD
+    ) 
+
+    public class IMenuBarItemFlyout: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMenuBarItemFlyout }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMenuBarItemFlyoutFactory: WindowsFoundation.IID = .init(
+        Data1: 0xF895123E, Data2: 0xED54, Data3: 0x5A96, Data4: ( 0x84,0x18,0xF3,0x5E,0x48,0x50,0x5D,0x43 ) // F895123E-ED54-5A96-8418-F35E48505D43
+    ) 
+
+    public class IMenuBarItemFlyoutFactory: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMenuBarItemFlyoutFactory }
+
+        public func CreateInstance(_ baseInterface: UnsealedWinRTClassWrapper<__IMPL_Microsoft_UI_Xaml_Controls.MenuBarItemFlyoutBridge.Composable>?, _ innerInterface: inout WindowsFoundation.IInspectable?) throws -> IMenuBarItemFlyout {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                let _baseInterface = baseInterface?.toIInspectableABI { $0 }
+                let (_innerInterface) = try ComPtrs.initialize { _innerInterfaceAbi in
+                    _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMenuBarItemFlyoutFactory.self) { pThis in
+                        try CHECKED(pThis.pointee.lpVtbl.pointee.CreateInstance(pThis, _baseInterface, &_innerInterfaceAbi, &valueAbi))
+                    }
+                }
+                innerInterface = WindowsFoundation.IInspectable(_innerInterface!)
+            }
+            return IMenuBarItemFlyout(value!)
         }
 
     }
@@ -39813,6 +48047,231 @@ extension __ABI_Microsoft_UI_Xaml_Controls {
 
     public class IMenuFlyoutItemBaseFactory: WindowsFoundation.IInspectable, @unchecked Sendable {
         override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMenuFlyoutItemBaseFactory }
+
+    }
+
+}
+// MARK: - MenuFlyoutPresenter
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.menuflyoutpresenter)
+@MainActor
+open class MenuFlyoutPresenter : WinUI.ItemsControl, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IMenuFlyoutPresenter
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMenuFlyoutPresenter
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override open func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi: fromAbi)
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init<Composable: ComposableImpl>(
+        composing: Composable.Type,
+        _ createCallback: (UnsealedWinRTClassWrapper<Composable>?, inout WindowsFoundation.IInspectable?) -> Composable.Default.SwiftABI)
+    {
+        super.init(composing: composing, createCallback)
+    }
+    nonisolated override open func queryInterface(_ iid: WindowsFoundation.IID) -> IUnknownRef? {
+        return super.queryInterface(iid)
+    }
+    private static nonisolated(unsafe) var _IMenuFlyoutPresenterFactory : __ABI_Microsoft_UI_Xaml_Controls.IMenuFlyoutPresenterFactory =  try! RoGetActivationFactory("Microsoft.UI.Xaml.Controls.MenuFlyoutPresenter")
+
+    nonisolated override public init() {
+        super.init(composing: __IMPL_Microsoft_UI_Xaml_Controls.MenuFlyoutPresenterBridge.Composable.self) { baseInterface, innerInterface in 
+            try! Self._IMenuFlyoutPresenterFactory.CreateInstance(baseInterface, &innerInterface)
+        }
+    }
+
+    private static nonisolated let _IMenuFlyoutPresenterStatics: __ABI_Microsoft_UI_Xaml_Controls.IMenuFlyoutPresenterStatics = try! RoGetActivationFactory("Microsoft.UI.Xaml.Controls.MenuFlyoutPresenter")
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.menuflyoutpresenter.isdefaultshadowenabledproperty)
+    public class var isDefaultShadowEnabledProperty : WinUI.DependencyProperty! {
+        get { try! _IMenuFlyoutPresenterStatics.get_IsDefaultShadowEnabledProperty() }
+    }
+
+    private static nonisolated let _IMenuFlyoutPresenterStatics2: __ABI_Microsoft_UI_Xaml_Controls.IMenuFlyoutPresenterStatics2 = try! RoGetActivationFactory("Microsoft.UI.Xaml.Controls.MenuFlyoutPresenter")
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.menuflyoutpresenter.systembackdropproperty)
+    public class var systemBackdropProperty : WinUI.DependencyProperty! {
+        get { try! _IMenuFlyoutPresenterStatics2.get_SystemBackdropProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.menuflyoutpresenter.isdefaultshadowenabled)
+    public var isDefaultShadowEnabled : Bool {
+        get { try! _default.get_IsDefaultShadowEnabled() }
+        set { try! _default.put_IsDefaultShadowEnabled(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.menuflyoutpresenter.templatesettings)
+    public var templateSettings : WinUI.MenuFlyoutPresenterTemplateSettings! {
+        get { try! _default.get_TemplateSettings() }
+    }
+
+    private nonisolated(unsafe) lazy var _IMenuFlyoutPresenter2: __ABI_Microsoft_UI_Xaml_Controls.IMenuFlyoutPresenter2! = getInterfaceForCaching()
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.menuflyoutpresenter.systembackdrop)
+    public var systemBackdrop : WinUI.SystemBackdrop! {
+        get { try! _IMenuFlyoutPresenter2.get_SystemBackdrop() }
+        set { try! _IMenuFlyoutPresenter2.put_SystemBackdrop(newValue) }
+    }
+
+    deinit {
+        _default = nil
+        _IMenuFlyoutPresenter2 = nil
+    }
+}
+
+// MARK: - MenuFlyoutPresenter Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Controls {
+    public enum MenuFlyoutPresenterBridge: ComposableBridge {
+        public typealias SwiftProjection = MenuFlyoutPresenter
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMenuFlyoutPresenter
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMenuFlyoutPresenter>?) -> MenuFlyoutPresenter? {
+            guard let abi = abi else { return nil }
+            return UnsealedWinRTClassWrapper<Composable>.unwrapFrom(base: abi)
+        }
+        public enum IItemsControlOverrides : ComposableImpl {
+            public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIItemsControlOverrides
+            public typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IItemsControlOverrides
+            public typealias Class = MenuFlyoutPresenter
+            public typealias SwiftProjection = WinRTClassWeakReference<Class>
+            public enum Default : AbiInterface {
+                public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMenuFlyoutPresenter
+                public typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IMenuFlyoutPresenter
+            }
+        }
+        @_spi(WinRTInternal)
+        public typealias Composable = IItemsControlOverrides
+    }
+
+}
+@_spi(WinRTInternal)
+public class MenuFlyoutPresenterMaker: MakeFromAbi {
+    public typealias SwiftType = MenuFlyoutPresenter
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return MenuFlyoutPresenter(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Controls {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMenuFlyoutPresenter: WindowsFoundation.IID = .init(
+        Data1: 0x5C9B4644, Data2: 0xE292, Data3: 0x5436, Data4: ( 0x86,0xEC,0x1C,0x0E,0x29,0xF9,0x4C,0x2D ) // 5C9B4644-E292-5436-86EC-1C0E29F94C2D
+    ) 
+
+    public class IMenuFlyoutPresenter: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMenuFlyoutPresenter }
+
+        public func get_TemplateSettings() throws -> WinUI.MenuFlyoutPresenterTemplateSettings? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMenuFlyoutPresenter.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_TemplateSettings(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml_Controls_Primitives.MenuFlyoutPresenterTemplateSettingsBridge.from(abi: value)
+        }
+
+        public func get_IsDefaultShadowEnabled() throws -> Bool {
+            var value: boolean = 0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMenuFlyoutPresenter.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_IsDefaultShadowEnabled(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func put_IsDefaultShadowEnabled(_ value: Bool) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMenuFlyoutPresenter.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_IsDefaultShadowEnabled(pThis, .init(from: value)))
+            }
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMenuFlyoutPresenter2: WindowsFoundation.IID = .init(
+        Data1: 0x3E3AAF6B, Data2: 0x0CC9, Data3: 0x5D5C, Data4: ( 0x86,0xC1,0x05,0xF5,0x3F,0xAB,0x67,0xE8 ) // 3E3AAF6B-0CC9-5D5C-86C1-05F53FAB67E8
+    ) 
+
+    public class IMenuFlyoutPresenter2: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMenuFlyoutPresenter2 }
+
+        public func get_SystemBackdrop() throws -> WinUI.SystemBackdrop? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMenuFlyoutPresenter2.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_SystemBackdrop(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml_Media.SystemBackdropBridge.from(abi: value)
+        }
+
+        public func put_SystemBackdrop(_ value: WinUI.SystemBackdrop?) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMenuFlyoutPresenter2.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_SystemBackdrop(pThis, RawPointer(value)))
+            }
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMenuFlyoutPresenterFactory: WindowsFoundation.IID = .init(
+        Data1: 0x0DFB684D, Data2: 0xC60D, Data3: 0x5771, Data4: ( 0xB4,0x90,0x2C,0x86,0x12,0xC4,0x84,0x00 ) // 0DFB684D-C60D-5771-B490-2C8612C48400
+    ) 
+
+    public class IMenuFlyoutPresenterFactory: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMenuFlyoutPresenterFactory }
+
+        public func CreateInstance(_ baseInterface: UnsealedWinRTClassWrapper<__IMPL_Microsoft_UI_Xaml_Controls.MenuFlyoutPresenterBridge.Composable>?, _ innerInterface: inout WindowsFoundation.IInspectable?) throws -> IMenuFlyoutPresenter {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                let _baseInterface = baseInterface?.toIInspectableABI { $0 }
+                let (_innerInterface) = try ComPtrs.initialize { _innerInterfaceAbi in
+                    _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMenuFlyoutPresenterFactory.self) { pThis in
+                        try CHECKED(pThis.pointee.lpVtbl.pointee.CreateInstance(pThis, _baseInterface, &_innerInterfaceAbi, &valueAbi))
+                    }
+                }
+                innerInterface = WindowsFoundation.IInspectable(_innerInterface!)
+            }
+            return IMenuFlyoutPresenter(value!)
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMenuFlyoutPresenterStatics: WindowsFoundation.IID = .init(
+        Data1: 0x7DE3D28D, Data2: 0xBD8B, Data3: 0x5FED, Data4: ( 0xA2,0xE2,0xB9,0xBE,0xAE,0x56,0xFF,0x24 ) // 7DE3D28D-BD8B-5FED-A2E2-B9BEAE56FF24
+    ) 
+
+    public class IMenuFlyoutPresenterStatics: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMenuFlyoutPresenterStatics }
+
+        public func get_IsDefaultShadowEnabledProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMenuFlyoutPresenterStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_IsDefaultShadowEnabledProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMenuFlyoutPresenterStatics2: WindowsFoundation.IID = .init(
+        Data1: 0x61153DDF, Data2: 0x024D, Data3: 0x50B8, Data4: ( 0x96,0x84,0xB1,0x5B,0x8B,0x75,0x69,0x43 ) // 61153DDF-024D-50B8-9684-B15B8B756943
+    ) 
+
+    public class IMenuFlyoutPresenterStatics2: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMenuFlyoutPresenterStatics2 }
+
+        public func get_SystemBackdropProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIMenuFlyoutPresenterStatics2.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_SystemBackdropProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
 
     }
 
@@ -45725,6 +54184,627 @@ extension __ABI_Microsoft_UI_Xaml_Controls {
     }
 
 }
+// MARK: - ParallaxView
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.parallaxview)
+@MainActor
+open class ParallaxView : WinUI.FrameworkElement, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IParallaxView
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIParallaxView
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override open func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi: fromAbi)
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init<Composable: ComposableImpl>(
+        composing: Composable.Type,
+        _ createCallback: (UnsealedWinRTClassWrapper<Composable>?, inout WindowsFoundation.IInspectable?) -> Composable.Default.SwiftABI)
+    {
+        super.init(composing: composing, createCallback)
+    }
+    nonisolated override open func queryInterface(_ iid: WindowsFoundation.IID) -> IUnknownRef? {
+        return super.queryInterface(iid)
+    }
+    private static nonisolated(unsafe) var _IParallaxViewFactory : __ABI_Microsoft_UI_Xaml_Controls.IParallaxViewFactory =  try! RoGetActivationFactory("Microsoft.UI.Xaml.Controls.ParallaxView")
+
+    nonisolated override public init() {
+        super.init(composing: __IMPL_Microsoft_UI_Xaml_Controls.ParallaxViewBridge.Composable.self) { baseInterface, innerInterface in 
+            try! Self._IParallaxViewFactory.CreateInstance(baseInterface, &innerInterface)
+        }
+    }
+
+    private static nonisolated let _IParallaxViewStatics: __ABI_Microsoft_UI_Xaml_Controls.IParallaxViewStatics = try! RoGetActivationFactory("Microsoft.UI.Xaml.Controls.ParallaxView")
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.parallaxview.childproperty)
+    public class var childProperty : WinUI.DependencyProperty! {
+        get { try! _IParallaxViewStatics.get_ChildProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.parallaxview.horizontalshiftproperty)
+    public class var horizontalShiftProperty : WinUI.DependencyProperty! {
+        get { try! _IParallaxViewStatics.get_HorizontalShiftProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.parallaxview.horizontalsourceendoffsetproperty)
+    public class var horizontalSourceEndOffsetProperty : WinUI.DependencyProperty! {
+        get { try! _IParallaxViewStatics.get_HorizontalSourceEndOffsetProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.parallaxview.horizontalsourceoffsetkindproperty)
+    public class var horizontalSourceOffsetKindProperty : WinUI.DependencyProperty! {
+        get { try! _IParallaxViewStatics.get_HorizontalSourceOffsetKindProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.parallaxview.horizontalsourcestartoffsetproperty)
+    public class var horizontalSourceStartOffsetProperty : WinUI.DependencyProperty! {
+        get { try! _IParallaxViewStatics.get_HorizontalSourceStartOffsetProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.parallaxview.ishorizontalshiftclampedproperty)
+    public class var isHorizontalShiftClampedProperty : WinUI.DependencyProperty! {
+        get { try! _IParallaxViewStatics.get_IsHorizontalShiftClampedProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.parallaxview.isverticalshiftclampedproperty)
+    public class var isVerticalShiftClampedProperty : WinUI.DependencyProperty! {
+        get { try! _IParallaxViewStatics.get_IsVerticalShiftClampedProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.parallaxview.maxhorizontalshiftratioproperty)
+    public class var maxHorizontalShiftRatioProperty : WinUI.DependencyProperty! {
+        get { try! _IParallaxViewStatics.get_MaxHorizontalShiftRatioProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.parallaxview.maxverticalshiftratioproperty)
+    public class var maxVerticalShiftRatioProperty : WinUI.DependencyProperty! {
+        get { try! _IParallaxViewStatics.get_MaxVerticalShiftRatioProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.parallaxview.sourceproperty)
+    public class var sourceProperty : WinUI.DependencyProperty! {
+        get { try! _IParallaxViewStatics.get_SourceProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.parallaxview.verticalshiftproperty)
+    public class var verticalShiftProperty : WinUI.DependencyProperty! {
+        get { try! _IParallaxViewStatics.get_VerticalShiftProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.parallaxview.verticalsourceendoffsetproperty)
+    public class var verticalSourceEndOffsetProperty : WinUI.DependencyProperty! {
+        get { try! _IParallaxViewStatics.get_VerticalSourceEndOffsetProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.parallaxview.verticalsourceoffsetkindproperty)
+    public class var verticalSourceOffsetKindProperty : WinUI.DependencyProperty! {
+        get { try! _IParallaxViewStatics.get_VerticalSourceOffsetKindProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.parallaxview.verticalsourcestartoffsetproperty)
+    public class var verticalSourceStartOffsetProperty : WinUI.DependencyProperty! {
+        get { try! _IParallaxViewStatics.get_VerticalSourceStartOffsetProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.parallaxview.refreshautomatichorizontaloffsets)
+    public func refreshAutomaticHorizontalOffsets() throws {
+        try _default.RefreshAutomaticHorizontalOffsets()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.parallaxview.refreshautomaticverticaloffsets)
+    public func refreshAutomaticVerticalOffsets() throws {
+        try _default.RefreshAutomaticVerticalOffsets()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.parallaxview.child)
+    public var child : WinUI.UIElement! {
+        get { try! _default.get_Child() }
+        set { try! _default.put_Child(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.parallaxview.horizontalshift)
+    public var horizontalShift : Double {
+        get { try! _default.get_HorizontalShift() }
+        set { try! _default.put_HorizontalShift(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.parallaxview.horizontalsourceendoffset)
+    public var horizontalSourceEndOffset : Double {
+        get { try! _default.get_HorizontalSourceEndOffset() }
+        set { try! _default.put_HorizontalSourceEndOffset(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.parallaxview.horizontalsourceoffsetkind)
+    public var horizontalSourceOffsetKind : ParallaxSourceOffsetKind {
+        get { try! _default.get_HorizontalSourceOffsetKind() }
+        set { try! _default.put_HorizontalSourceOffsetKind(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.parallaxview.horizontalsourcestartoffset)
+    public var horizontalSourceStartOffset : Double {
+        get { try! _default.get_HorizontalSourceStartOffset() }
+        set { try! _default.put_HorizontalSourceStartOffset(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.parallaxview.ishorizontalshiftclamped)
+    public var isHorizontalShiftClamped : Bool {
+        get { try! _default.get_IsHorizontalShiftClamped() }
+        set { try! _default.put_IsHorizontalShiftClamped(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.parallaxview.isverticalshiftclamped)
+    public var isVerticalShiftClamped : Bool {
+        get { try! _default.get_IsVerticalShiftClamped() }
+        set { try! _default.put_IsVerticalShiftClamped(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.parallaxview.maxhorizontalshiftratio)
+    public var maxHorizontalShiftRatio : Double {
+        get { try! _default.get_MaxHorizontalShiftRatio() }
+        set { try! _default.put_MaxHorizontalShiftRatio(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.parallaxview.maxverticalshiftratio)
+    public var maxVerticalShiftRatio : Double {
+        get { try! _default.get_MaxVerticalShiftRatio() }
+        set { try! _default.put_MaxVerticalShiftRatio(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.parallaxview.source)
+    public var source : WinUI.UIElement! {
+        get { try! _default.get_Source() }
+        set { try! _default.put_Source(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.parallaxview.verticalshift)
+    public var verticalShift : Double {
+        get { try! _default.get_VerticalShift() }
+        set { try! _default.put_VerticalShift(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.parallaxview.verticalsourceendoffset)
+    public var verticalSourceEndOffset : Double {
+        get { try! _default.get_VerticalSourceEndOffset() }
+        set { try! _default.put_VerticalSourceEndOffset(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.parallaxview.verticalsourceoffsetkind)
+    public var verticalSourceOffsetKind : ParallaxSourceOffsetKind {
+        get { try! _default.get_VerticalSourceOffsetKind() }
+        set { try! _default.put_VerticalSourceOffsetKind(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.parallaxview.verticalsourcestartoffset)
+    public var verticalSourceStartOffset : Double {
+        get { try! _default.get_VerticalSourceStartOffset() }
+        set { try! _default.put_VerticalSourceStartOffset(newValue) }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - ParallaxView Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Controls {
+    public enum ParallaxViewBridge: ComposableBridge {
+        public typealias SwiftProjection = ParallaxView
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIParallaxView
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CControls_CIParallaxView>?) -> ParallaxView? {
+            guard let abi = abi else { return nil }
+            return UnsealedWinRTClassWrapper<Composable>.unwrapFrom(base: abi)
+        }
+        public enum IFrameworkElementOverrides : ComposableImpl {
+            public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CIFrameworkElementOverrides
+            public typealias SwiftABI = __ABI_Microsoft_UI_Xaml.IFrameworkElementOverrides
+            public typealias Class = ParallaxView
+            public typealias SwiftProjection = WinRTClassWeakReference<Class>
+            public enum Default : AbiInterface {
+                public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIParallaxView
+                public typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IParallaxView
+            }
+        }
+        @_spi(WinRTInternal)
+        public typealias Composable = IFrameworkElementOverrides
+    }
+
+}
+@_spi(WinRTInternal)
+public class ParallaxViewMaker: MakeFromAbi {
+    public typealias SwiftType = ParallaxView
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return ParallaxView(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Controls {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIParallaxView: WindowsFoundation.IID = .init(
+        Data1: 0xE6F4A919, Data2: 0x1116, Data3: 0x53AE, Data4: ( 0x96,0xC6,0xEF,0xDD,0xC5,0x97,0x86,0xF3 ) // E6F4A919-1116-53AE-96C6-EFDDC59786F3
+    ) 
+
+    public class IParallaxView: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIParallaxView }
+
+        public func get_Child() throws -> WinUI.UIElement? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIParallaxView.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_Child(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.UIElementBridge.from(abi: value)
+        }
+
+        public func put_Child(_ value: WinUI.UIElement?) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIParallaxView.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_Child(pThis, RawPointer(value)))
+            }
+        }
+
+        public func get_HorizontalShift() throws -> Double {
+            var value: DOUBLE = 0.0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIParallaxView.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_HorizontalShift(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_HorizontalShift(_ value: Double) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIParallaxView.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_HorizontalShift(pThis, value))
+            }
+        }
+
+        public func get_HorizontalSourceEndOffset() throws -> Double {
+            var value: DOUBLE = 0.0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIParallaxView.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_HorizontalSourceEndOffset(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_HorizontalSourceEndOffset(_ value: Double) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIParallaxView.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_HorizontalSourceEndOffset(pThis, value))
+            }
+        }
+
+        public func get_HorizontalSourceOffsetKind() throws -> WinUI.ParallaxSourceOffsetKind {
+            var value: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CParallaxSourceOffsetKind = .init(0)
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIParallaxView.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_HorizontalSourceOffsetKind(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_HorizontalSourceOffsetKind(_ value: WinUI.ParallaxSourceOffsetKind) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIParallaxView.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_HorizontalSourceOffsetKind(pThis, value))
+            }
+        }
+
+        public func get_HorizontalSourceStartOffset() throws -> Double {
+            var value: DOUBLE = 0.0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIParallaxView.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_HorizontalSourceStartOffset(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_HorizontalSourceStartOffset(_ value: Double) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIParallaxView.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_HorizontalSourceStartOffset(pThis, value))
+            }
+        }
+
+        public func get_IsHorizontalShiftClamped() throws -> Bool {
+            var value: boolean = 0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIParallaxView.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_IsHorizontalShiftClamped(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func put_IsHorizontalShiftClamped(_ value: Bool) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIParallaxView.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_IsHorizontalShiftClamped(pThis, .init(from: value)))
+            }
+        }
+
+        public func get_IsVerticalShiftClamped() throws -> Bool {
+            var value: boolean = 0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIParallaxView.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_IsVerticalShiftClamped(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func put_IsVerticalShiftClamped(_ value: Bool) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIParallaxView.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_IsVerticalShiftClamped(pThis, .init(from: value)))
+            }
+        }
+
+        public func get_MaxHorizontalShiftRatio() throws -> Double {
+            var value: DOUBLE = 0.0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIParallaxView.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_MaxHorizontalShiftRatio(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_MaxHorizontalShiftRatio(_ value: Double) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIParallaxView.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_MaxHorizontalShiftRatio(pThis, value))
+            }
+        }
+
+        public func get_MaxVerticalShiftRatio() throws -> Double {
+            var value: DOUBLE = 0.0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIParallaxView.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_MaxVerticalShiftRatio(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_MaxVerticalShiftRatio(_ value: Double) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIParallaxView.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_MaxVerticalShiftRatio(pThis, value))
+            }
+        }
+
+        public func get_Source() throws -> WinUI.UIElement? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIParallaxView.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_Source(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.UIElementBridge.from(abi: value)
+        }
+
+        public func put_Source(_ value: WinUI.UIElement?) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIParallaxView.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_Source(pThis, RawPointer(value)))
+            }
+        }
+
+        public func get_VerticalShift() throws -> Double {
+            var value: DOUBLE = 0.0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIParallaxView.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_VerticalShift(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_VerticalShift(_ value: Double) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIParallaxView.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_VerticalShift(pThis, value))
+            }
+        }
+
+        public func get_VerticalSourceEndOffset() throws -> Double {
+            var value: DOUBLE = 0.0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIParallaxView.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_VerticalSourceEndOffset(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_VerticalSourceEndOffset(_ value: Double) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIParallaxView.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_VerticalSourceEndOffset(pThis, value))
+            }
+        }
+
+        public func get_VerticalSourceOffsetKind() throws -> WinUI.ParallaxSourceOffsetKind {
+            var value: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CParallaxSourceOffsetKind = .init(0)
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIParallaxView.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_VerticalSourceOffsetKind(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_VerticalSourceOffsetKind(_ value: WinUI.ParallaxSourceOffsetKind) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIParallaxView.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_VerticalSourceOffsetKind(pThis, value))
+            }
+        }
+
+        public func get_VerticalSourceStartOffset() throws -> Double {
+            var value: DOUBLE = 0.0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIParallaxView.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_VerticalSourceStartOffset(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_VerticalSourceStartOffset(_ value: Double) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIParallaxView.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_VerticalSourceStartOffset(pThis, value))
+            }
+        }
+
+        public func RefreshAutomaticHorizontalOffsets() throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIParallaxView.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.RefreshAutomaticHorizontalOffsets(pThis))
+            }
+        }
+
+        public func RefreshAutomaticVerticalOffsets() throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIParallaxView.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.RefreshAutomaticVerticalOffsets(pThis))
+            }
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIParallaxViewFactory: WindowsFoundation.IID = .init(
+        Data1: 0x61DC973D, Data2: 0xC595, Data3: 0x5261, Data4: ( 0xA9,0xB7,0x35,0xF4,0x10,0x42,0xEB,0x00 ) // 61DC973D-C595-5261-A9B7-35F41042EB00
+    ) 
+
+    public class IParallaxViewFactory: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIParallaxViewFactory }
+
+        public func CreateInstance(_ baseInterface: UnsealedWinRTClassWrapper<__IMPL_Microsoft_UI_Xaml_Controls.ParallaxViewBridge.Composable>?, _ innerInterface: inout WindowsFoundation.IInspectable?) throws -> IParallaxView {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                let _baseInterface = baseInterface?.toIInspectableABI { $0 }
+                let (_innerInterface) = try ComPtrs.initialize { _innerInterfaceAbi in
+                    _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIParallaxViewFactory.self) { pThis in
+                        try CHECKED(pThis.pointee.lpVtbl.pointee.CreateInstance(pThis, _baseInterface, &_innerInterfaceAbi, &valueAbi))
+                    }
+                }
+                innerInterface = WindowsFoundation.IInspectable(_innerInterface!)
+            }
+            return IParallaxView(value!)
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIParallaxViewStatics: WindowsFoundation.IID = .init(
+        Data1: 0x69211861, Data2: 0x40BA, Data3: 0x5083, Data4: ( 0x88,0x35,0x41,0x6F,0x40,0xD4,0xC5,0xEB ) // 69211861-40BA-5083-8835-416F40D4C5EB
+    ) 
+
+    public class IParallaxViewStatics: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIParallaxViewStatics }
+
+        public func get_ChildProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIParallaxViewStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_ChildProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_HorizontalSourceEndOffsetProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIParallaxViewStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_HorizontalSourceEndOffsetProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_HorizontalSourceOffsetKindProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIParallaxViewStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_HorizontalSourceOffsetKindProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_HorizontalSourceStartOffsetProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIParallaxViewStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_HorizontalSourceStartOffsetProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_MaxHorizontalShiftRatioProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIParallaxViewStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_MaxHorizontalShiftRatioProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_HorizontalShiftProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIParallaxViewStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_HorizontalShiftProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_IsHorizontalShiftClampedProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIParallaxViewStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_IsHorizontalShiftClampedProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_IsVerticalShiftClampedProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIParallaxViewStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_IsVerticalShiftClampedProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_SourceProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIParallaxViewStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_SourceProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_VerticalSourceEndOffsetProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIParallaxViewStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_VerticalSourceEndOffsetProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_VerticalSourceOffsetKindProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIParallaxViewStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_VerticalSourceOffsetKindProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_VerticalSourceStartOffsetProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIParallaxViewStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_VerticalSourceStartOffsetProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_MaxVerticalShiftRatioProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIParallaxViewStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_MaxVerticalShiftRatioProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_VerticalShiftProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIParallaxViewStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_VerticalShiftProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+    }
+
+}
 // MARK: - PasswordBox
 
 /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.passwordbox)
@@ -46706,6 +55786,162 @@ extension __ABI_Microsoft_UI_Xaml_Controls {
     }
 
 }
+// MARK: - PathIconSource
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.pathiconsource)
+@MainActor
+open class PathIconSource : WinUI.IconSource, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IPathIconSource
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIPathIconSource
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override open func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi: fromAbi)
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init<Composable: ComposableImpl>(
+        composing: Composable.Type,
+        _ createCallback: (UnsealedWinRTClassWrapper<Composable>?, inout WindowsFoundation.IInspectable?) -> Composable.Default.SwiftABI)
+    {
+        super.init(composing: composing, createCallback)
+    }
+    nonisolated override open func queryInterface(_ iid: WindowsFoundation.IID) -> IUnknownRef? {
+        return super.queryInterface(iid)
+    }
+    private static nonisolated(unsafe) var _IPathIconSourceFactory : __ABI_Microsoft_UI_Xaml_Controls.IPathIconSourceFactory =  try! RoGetActivationFactory("Microsoft.UI.Xaml.Controls.PathIconSource")
+
+    nonisolated public init() {
+        super.init(composing: __IMPL_Microsoft_UI_Xaml_Controls.PathIconSourceBridge.Composable.self) { baseInterface, innerInterface in 
+            try! Self._IPathIconSourceFactory.CreateInstance(baseInterface, &innerInterface)
+        }
+    }
+
+    private static nonisolated let _IPathIconSourceStatics: __ABI_Microsoft_UI_Xaml_Controls.IPathIconSourceStatics = try! RoGetActivationFactory("Microsoft.UI.Xaml.Controls.PathIconSource")
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.pathiconsource.dataproperty)
+    public class var dataProperty : WinUI.DependencyProperty! {
+        get { try! _IPathIconSourceStatics.get_DataProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.pathiconsource.data)
+    public var data : WinUI.Geometry! {
+        get { try! _default.get_Data() }
+        set { try! _default.put_Data(newValue) }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - PathIconSource Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Controls {
+    public enum PathIconSourceBridge: ComposableBridge {
+        public typealias SwiftProjection = PathIconSource
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIPathIconSource
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CControls_CIPathIconSource>?) -> PathIconSource? {
+            guard let abi = abi else { return nil }
+            return UnsealedWinRTClassWrapper<Composable>.unwrapFrom(base: abi)
+        }
+        public enum IIconSourceOverrides : ComposableImpl {
+            public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIIconSourceOverrides
+            public typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IIconSourceOverrides
+            public typealias Class = PathIconSource
+            public typealias SwiftProjection = WinRTClassWeakReference<Class>
+            public enum Default : AbiInterface {
+                public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIPathIconSource
+                public typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IPathIconSource
+            }
+        }
+        @_spi(WinRTInternal)
+        public typealias Composable = IIconSourceOverrides
+    }
+
+}
+@_spi(WinRTInternal)
+public class PathIconSourceMaker: MakeFromAbi {
+    public typealias SwiftType = PathIconSource
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return PathIconSource(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Controls {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIPathIconSource: WindowsFoundation.IID = .init(
+        Data1: 0x7ACDC6A5, Data2: 0xF9AA, Data3: 0x5D7E, Data4: ( 0x86,0x45,0x3C,0x48,0x98,0x94,0x33,0xA0 ) // 7ACDC6A5-F9AA-5D7E-8645-3C48989433A0
+    ) 
+
+    public class IPathIconSource: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIPathIconSource }
+
+        public func get_Data() throws -> WinUI.Geometry? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIPathIconSource.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_Data(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml_Media.GeometryBridge.from(abi: value)
+        }
+
+        public func put_Data(_ value: WinUI.Geometry?) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIPathIconSource.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_Data(pThis, RawPointer(value)))
+            }
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIPathIconSourceFactory: WindowsFoundation.IID = .init(
+        Data1: 0x9FEFE31E, Data2: 0x5AB6, Data3: 0x5394, Data4: ( 0xA6,0xEF,0x67,0x2F,0x17,0x4D,0x33,0x3B ) // 9FEFE31E-5AB6-5394-A6EF-672F174D333B
+    ) 
+
+    public class IPathIconSourceFactory: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIPathIconSourceFactory }
+
+        public func CreateInstance(_ baseInterface: UnsealedWinRTClassWrapper<__IMPL_Microsoft_UI_Xaml_Controls.PathIconSourceBridge.Composable>?, _ innerInterface: inout WindowsFoundation.IInspectable?) throws -> IPathIconSource {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                let _baseInterface = baseInterface?.toIInspectableABI { $0 }
+                let (_innerInterface) = try ComPtrs.initialize { _innerInterfaceAbi in
+                    _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIPathIconSourceFactory.self) { pThis in
+                        try CHECKED(pThis.pointee.lpVtbl.pointee.CreateInstance(pThis, _baseInterface, &_innerInterfaceAbi, &valueAbi))
+                    }
+                }
+                innerInterface = WindowsFoundation.IInspectable(_innerInterface!)
+            }
+            return IPathIconSource(value!)
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIPathIconSourceStatics: WindowsFoundation.IID = .init(
+        Data1: 0x95DF636B, Data2: 0x0DC3, Data3: 0x5C94, Data4: ( 0xBA,0x43,0x89,0x80,0xFD,0x03,0x08,0x40 ) // 95DF636B-0DC3-5C94-BA43-8980FD030840
+    ) 
+
+    public class IPathIconSourceStatics: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIPathIconSourceStatics }
+
+        public func get_DataProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIPathIconSourceStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_DataProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+    }
+
+}
 // MARK: - PersonPicture
 
 /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.personpicture)
@@ -47285,6 +56521,319 @@ extension __ABI_Microsoft_UI_Xaml_Controls {
             }
             return __IMPL_Microsoft_UI_Xaml_Media.ImageBrushBridge.from(abi: value)
         }
+
+    }
+
+}
+// MARK: - PickerConfirmedEventArgs
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.pickerconfirmedeventargs)
+@MainActor
+public final class PickerConfirmedEventArgs : WinUI.DependencyObject, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IPickerConfirmedEventArgs
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIPickerConfirmedEventArgs
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi: fromAbi)
+    }
+
+    private static nonisolated let _defaultFactory: WindowsFoundation.IActivationFactory = try! RoGetActivationFactory("Microsoft.UI.Xaml.Controls.PickerConfirmedEventArgs")
+    nonisolated override public init() {
+        super.init(fromAbi: try! Self._defaultFactory.ActivateInstance())
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - PickerConfirmedEventArgs Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Controls {
+    public enum PickerConfirmedEventArgsBridge: AbiBridge {
+        public typealias SwiftProjection = PickerConfirmedEventArgs
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIPickerConfirmedEventArgs
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CControls_CIPickerConfirmedEventArgs>?) -> PickerConfirmedEventArgs? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class PickerConfirmedEventArgsMaker: MakeFromAbi {
+    public typealias SwiftType = PickerConfirmedEventArgs
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return PickerConfirmedEventArgs(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Controls {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIPickerConfirmedEventArgs: WindowsFoundation.IID = .init(
+        Data1: 0x002AC84D, Data2: 0x4CB1, Data3: 0x5A84, Data4: ( 0x94,0x60,0x7B,0x9F,0xB7,0x16,0x50,0x0B ) // 002AC84D-4CB1-5A84-9460-7B9FB716500B
+    ) 
+
+    public class IPickerConfirmedEventArgs: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIPickerConfirmedEventArgs }
+
+    }
+
+}
+// MARK: - PickerFlyout
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.pickerflyout)
+@MainActor
+public final class PickerFlyout : WinUI.PickerFlyoutBase, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IPickerFlyout
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIPickerFlyout
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi: fromAbi)
+    }
+
+    private static nonisolated let _defaultFactory: WindowsFoundation.IActivationFactory = try! RoGetActivationFactory("Microsoft.UI.Xaml.Controls.PickerFlyout")
+    nonisolated override public init() {
+        super.init(fromAbi: try! Self._defaultFactory.ActivateInstance())
+    }
+
+    private static nonisolated let _IPickerFlyoutStatics: __ABI_Microsoft_UI_Xaml_Controls.IPickerFlyoutStatics = try! RoGetActivationFactory("Microsoft.UI.Xaml.Controls.PickerFlyout")
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.pickerflyout.confirmationbuttonsvisibleproperty)
+    public static var confirmationButtonsVisibleProperty : WinUI.DependencyProperty! {
+        get { try! _IPickerFlyoutStatics.get_ConfirmationButtonsVisibleProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.pickerflyout.contentproperty)
+    public static var contentProperty : WinUI.DependencyProperty! {
+        get { try! _IPickerFlyoutStatics.get_ContentProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.pickerflyout.showatasync)
+    public func showAtAsync(_ target: WinUI.FrameworkElement!) throws -> WindowsFoundation.AnyIAsyncOperation<Bool>! {
+        try _default.ShowAtAsync(target)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.pickerflyout.confirmationbuttonsvisible)
+    public var confirmationButtonsVisible : Bool {
+        get { try! _default.get_ConfirmationButtonsVisible() }
+        set { try! _default.put_ConfirmationButtonsVisible(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.pickerflyout.content)
+    public var content : WinUI.UIElement! {
+        get { try! _default.get_Content() }
+        set { try! _default.put_Content(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.pickerflyout.confirmed)
+    public lazy var confirmed : Event<TypedEventHandler<PickerFlyout?, PickerConfirmedEventArgs?>> = {
+      .init(
+        add: { [weak self] handler in
+          try! MainActor.assumeIsolated {
+            guard let this = self?._default else { return .init() }
+            return try this.add_Confirmed(handler)
+          }
+        },
+        remove: { [weak self] token in
+          try? MainActor.assumeIsolated {
+            try self?._default.remove_Confirmed(token)
+          }
+        }
+      )
+    }()
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - PickerFlyout Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Controls {
+    public enum PickerFlyoutBridge: AbiBridge {
+        public typealias SwiftProjection = PickerFlyout
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIPickerFlyout
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CControls_CIPickerFlyout>?) -> PickerFlyout? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class PickerFlyoutMaker: MakeFromAbi {
+    public typealias SwiftType = PickerFlyout
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return PickerFlyout(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Controls {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIPickerFlyout: WindowsFoundation.IID = .init(
+        Data1: 0xF73F69A0, Data2: 0x92D3, Data3: 0x5144, Data4: ( 0x84,0x59,0xA7,0xA0,0x5A,0x53,0xBC,0xD2 ) // F73F69A0-92D3-5144-8459-A7A05A53BCD2
+    ) 
+
+    public class IPickerFlyout: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIPickerFlyout }
+
+        public func get_Content() throws -> WinUI.UIElement? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIPickerFlyout.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_Content(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.UIElementBridge.from(abi: value)
+        }
+
+        public func put_Content(_ value: WinUI.UIElement?) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIPickerFlyout.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_Content(pThis, RawPointer(value)))
+            }
+        }
+
+        public func get_ConfirmationButtonsVisible() throws -> Bool {
+            var value: boolean = 0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIPickerFlyout.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_ConfirmationButtonsVisible(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func put_ConfirmationButtonsVisible(_ value: Bool) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIPickerFlyout.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_ConfirmationButtonsVisible(pThis, .init(from: value)))
+            }
+        }
+
+        public func add_Confirmed(_ handler: TypedEventHandler<WinUI.PickerFlyout?, WinUI.PickerConfirmedEventArgs?>?) throws -> EventRegistrationToken {
+            var token: EventRegistrationToken = .init()
+            let handlerWrapper = WinUI.__x_ABI_C__FITypedEventHandler_2___x_ABI_CMicrosoft__CUI__CXaml__CControls__CPickerFlyout___x_ABI_CMicrosoft__CUI__CXaml__CControls__CPickerConfirmedEventArgsWrapper(handler)
+            let _handler = try! handlerWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIPickerFlyout.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.add_Confirmed(pThis, _handler, &token))
+            }
+            return token
+        }
+
+        public func remove_Confirmed(_ token: EventRegistrationToken) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIPickerFlyout.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.remove_Confirmed(pThis, token))
+            }
+        }
+
+        public func ShowAtAsync(_ target: WinUI.FrameworkElement?) throws -> WindowsFoundation.AnyIAsyncOperation<Bool>? {
+            let (operation) = try ComPtrs.initialize { operationAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIPickerFlyout.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.ShowAtAsync(pThis, RawPointer(target), &operationAbi))
+                }
+            }
+            return WinUI.__x_ABI_C__FIAsyncOperation_1_booleanWrapper.unwrapFrom(abi: operation)
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIPickerFlyoutStatics: WindowsFoundation.IID = .init(
+        Data1: 0xA8D33E85, Data2: 0xAEAA, Data3: 0x5079, Data4: ( 0x98,0x3B,0xCE,0x45,0xE4,0x68,0x67,0x2A ) // A8D33E85-AEAA-5079-983B-CE45E468672A
+    ) 
+
+    public class IPickerFlyoutStatics: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIPickerFlyoutStatics }
+
+        public func get_ContentProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIPickerFlyoutStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_ContentProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_ConfirmationButtonsVisibleProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIPickerFlyoutStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_ConfirmationButtonsVisibleProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+    }
+
+}
+// MARK: - PickerFlyoutPresenter
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.pickerflyoutpresenter)
+@MainActor
+public final class PickerFlyoutPresenter : WinUI.ContentControl, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IPickerFlyoutPresenter
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIPickerFlyoutPresenter
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi: fromAbi)
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - PickerFlyoutPresenter Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Controls {
+    public enum PickerFlyoutPresenterBridge: AbiBridge {
+        public typealias SwiftProjection = PickerFlyoutPresenter
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIPickerFlyoutPresenter
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CControls_CIPickerFlyoutPresenter>?) -> PickerFlyoutPresenter? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class PickerFlyoutPresenterMaker: MakeFromAbi {
+    public typealias SwiftType = PickerFlyoutPresenter
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return PickerFlyoutPresenter(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Controls {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIPickerFlyoutPresenter: WindowsFoundation.IID = .init(
+        Data1: 0x2181B3F9, Data2: 0x9F94, Data3: 0x5EBE, Data4: ( 0x9B,0x56,0xAA,0x10,0x6B,0x7E,0x02,0xCD ) // 2181B3F9-9F94-5EBE-9B56-AA106B7E02CD
+    ) 
+
+    public class IPickerFlyoutPresenter: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIPickerFlyoutPresenter }
 
     }
 
@@ -51100,6 +60649,686 @@ extension __ABI_Microsoft_UI_Xaml_Controls {
     }
 
 }
+// MARK: - RatingItemFontInfo
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.ratingitemfontinfo)
+@MainActor
+open class RatingItemFontInfo : WinUI.RatingItemInfo, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IRatingItemFontInfo
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingItemFontInfo
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override open func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi: fromAbi)
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init<Composable: ComposableImpl>(
+        composing: Composable.Type,
+        _ createCallback: (UnsealedWinRTClassWrapper<Composable>?, inout WindowsFoundation.IInspectable?) -> Composable.Default.SwiftABI)
+    {
+        super.init(composing: composing, createCallback)
+    }
+    nonisolated override open func queryInterface(_ iid: WindowsFoundation.IID) -> IUnknownRef? {
+        return super.queryInterface(iid)
+    }
+    private static nonisolated(unsafe) var _IRatingItemFontInfoFactory : __ABI_Microsoft_UI_Xaml_Controls.IRatingItemFontInfoFactory =  try! RoGetActivationFactory("Microsoft.UI.Xaml.Controls.RatingItemFontInfo")
+
+    nonisolated override public init() {
+        super.init(composing: __IMPL_Microsoft_UI_Xaml_Controls.RatingItemFontInfoBridge.Composable.self) { baseInterface, innerInterface in 
+            try! Self._IRatingItemFontInfoFactory.CreateInstance(baseInterface, &innerInterface)
+        }
+    }
+
+    private static nonisolated let _IRatingItemFontInfoStatics: __ABI_Microsoft_UI_Xaml_Controls.IRatingItemFontInfoStatics = try! RoGetActivationFactory("Microsoft.UI.Xaml.Controls.RatingItemFontInfo")
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.ratingitemfontinfo.disabledglyphproperty)
+    public class var disabledGlyphProperty : WinUI.DependencyProperty! {
+        get { try! _IRatingItemFontInfoStatics.get_DisabledGlyphProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.ratingitemfontinfo.glyphproperty)
+    public class var glyphProperty : WinUI.DependencyProperty! {
+        get { try! _IRatingItemFontInfoStatics.get_GlyphProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.ratingitemfontinfo.placeholderglyphproperty)
+    public class var placeholderGlyphProperty : WinUI.DependencyProperty! {
+        get { try! _IRatingItemFontInfoStatics.get_PlaceholderGlyphProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.ratingitemfontinfo.pointeroverglyphproperty)
+    public class var pointerOverGlyphProperty : WinUI.DependencyProperty! {
+        get { try! _IRatingItemFontInfoStatics.get_PointerOverGlyphProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.ratingitemfontinfo.pointeroverplaceholderglyphproperty)
+    public class var pointerOverPlaceholderGlyphProperty : WinUI.DependencyProperty! {
+        get { try! _IRatingItemFontInfoStatics.get_PointerOverPlaceholderGlyphProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.ratingitemfontinfo.unsetglyphproperty)
+    public class var unsetGlyphProperty : WinUI.DependencyProperty! {
+        get { try! _IRatingItemFontInfoStatics.get_UnsetGlyphProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.ratingitemfontinfo.disabledglyph)
+    public var disabledGlyph : String {
+        get { try! _default.get_DisabledGlyph() }
+        set { try! _default.put_DisabledGlyph(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.ratingitemfontinfo.glyph)
+    public var glyph : String {
+        get { try! _default.get_Glyph() }
+        set { try! _default.put_Glyph(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.ratingitemfontinfo.placeholderglyph)
+    public var placeholderGlyph : String {
+        get { try! _default.get_PlaceholderGlyph() }
+        set { try! _default.put_PlaceholderGlyph(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.ratingitemfontinfo.pointeroverglyph)
+    public var pointerOverGlyph : String {
+        get { try! _default.get_PointerOverGlyph() }
+        set { try! _default.put_PointerOverGlyph(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.ratingitemfontinfo.pointeroverplaceholderglyph)
+    public var pointerOverPlaceholderGlyph : String {
+        get { try! _default.get_PointerOverPlaceholderGlyph() }
+        set { try! _default.put_PointerOverPlaceholderGlyph(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.ratingitemfontinfo.unsetglyph)
+    public var unsetGlyph : String {
+        get { try! _default.get_UnsetGlyph() }
+        set { try! _default.put_UnsetGlyph(newValue) }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - RatingItemFontInfo Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Controls {
+    public enum RatingItemFontInfoBridge: ComposableBridge {
+        public typealias SwiftProjection = RatingItemFontInfo
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingItemFontInfo
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingItemFontInfo>?) -> RatingItemFontInfo? {
+            guard let abi = abi else { return nil }
+            return UnsealedWinRTClassWrapper<Composable>.unwrapFrom(base: abi)
+        }
+        public enum IRatingItemFontInfo : ComposableImpl {
+            public typealias CABI = C_IInspectable
+            public typealias SwiftABI = WindowsFoundation.IInspectable
+            public typealias Class = RatingItemFontInfo
+            public typealias SwiftProjection = WinRTClassWeakReference<Class>
+            public enum Default : AbiInterface {
+                public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingItemFontInfo
+                public typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IRatingItemFontInfo
+            }
+        }
+        @_spi(WinRTInternal)
+        public typealias Composable = IRatingItemFontInfo
+    }
+
+}
+@_spi(WinRTInternal)
+public class RatingItemFontInfoMaker: MakeFromAbi {
+    public typealias SwiftType = RatingItemFontInfo
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return RatingItemFontInfo(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Controls {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingItemFontInfo: WindowsFoundation.IID = .init(
+        Data1: 0x995A16DC, Data2: 0x3A0F, Data3: 0x5727, Data4: ( 0x9F,0x38,0x52,0xCF,0xC8,0x14,0x36,0x54 ) // 995A16DC-3A0F-5727-9F38-52CFC8143654
+    ) 
+
+    public class IRatingItemFontInfo: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingItemFontInfo }
+
+        public func get_DisabledGlyph() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingItemFontInfo.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_DisabledGlyph(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func put_DisabledGlyph(_ value: String) throws {
+            let _value = try! HString(value)
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingItemFontInfo.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_DisabledGlyph(pThis, _value.get()))
+            }
+        }
+
+        public func get_Glyph() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingItemFontInfo.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Glyph(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func put_Glyph(_ value: String) throws {
+            let _value = try! HString(value)
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingItemFontInfo.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_Glyph(pThis, _value.get()))
+            }
+        }
+
+        public func get_PointerOverGlyph() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingItemFontInfo.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_PointerOverGlyph(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func put_PointerOverGlyph(_ value: String) throws {
+            let _value = try! HString(value)
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingItemFontInfo.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_PointerOverGlyph(pThis, _value.get()))
+            }
+        }
+
+        public func get_PointerOverPlaceholderGlyph() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingItemFontInfo.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_PointerOverPlaceholderGlyph(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func put_PointerOverPlaceholderGlyph(_ value: String) throws {
+            let _value = try! HString(value)
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingItemFontInfo.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_PointerOverPlaceholderGlyph(pThis, _value.get()))
+            }
+        }
+
+        public func get_PlaceholderGlyph() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingItemFontInfo.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_PlaceholderGlyph(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func put_PlaceholderGlyph(_ value: String) throws {
+            let _value = try! HString(value)
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingItemFontInfo.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_PlaceholderGlyph(pThis, _value.get()))
+            }
+        }
+
+        public func get_UnsetGlyph() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingItemFontInfo.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_UnsetGlyph(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func put_UnsetGlyph(_ value: String) throws {
+            let _value = try! HString(value)
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingItemFontInfo.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_UnsetGlyph(pThis, _value.get()))
+            }
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingItemFontInfoFactory: WindowsFoundation.IID = .init(
+        Data1: 0x109C6541, Data2: 0x706E, Data3: 0x5FD7, Data4: ( 0xBA,0xAE,0x02,0x0B,0x24,0x89,0x9F,0x61 ) // 109C6541-706E-5FD7-BAAE-020B24899F61
+    ) 
+
+    public class IRatingItemFontInfoFactory: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingItemFontInfoFactory }
+
+        public func CreateInstance(_ baseInterface: UnsealedWinRTClassWrapper<__IMPL_Microsoft_UI_Xaml_Controls.RatingItemFontInfoBridge.Composable>?, _ innerInterface: inout WindowsFoundation.IInspectable?) throws -> IRatingItemFontInfo {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                let _baseInterface = baseInterface?.toIInspectableABI { $0 }
+                let (_innerInterface) = try ComPtrs.initialize { _innerInterfaceAbi in
+                    _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingItemFontInfoFactory.self) { pThis in
+                        try CHECKED(pThis.pointee.lpVtbl.pointee.CreateInstance(pThis, _baseInterface, &_innerInterfaceAbi, &valueAbi))
+                    }
+                }
+                innerInterface = WindowsFoundation.IInspectable(_innerInterface!)
+            }
+            return IRatingItemFontInfo(value!)
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingItemFontInfoStatics: WindowsFoundation.IID = .init(
+        Data1: 0xF600F780, Data2: 0xA5ED, Data3: 0x537F, Data4: ( 0x90,0xC2,0xEA,0xEE,0x8A,0x61,0xF8,0xA5 ) // F600F780-A5ED-537F-90C2-EAEE8A61F8A5
+    ) 
+
+    public class IRatingItemFontInfoStatics: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingItemFontInfoStatics }
+
+        public func get_DisabledGlyphProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingItemFontInfoStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_DisabledGlyphProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_GlyphProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingItemFontInfoStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_GlyphProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_PlaceholderGlyphProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingItemFontInfoStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_PlaceholderGlyphProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_PointerOverGlyphProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingItemFontInfoStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_PointerOverGlyphProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_PointerOverPlaceholderGlyphProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingItemFontInfoStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_PointerOverPlaceholderGlyphProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_UnsetGlyphProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingItemFontInfoStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_UnsetGlyphProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+    }
+
+}
+// MARK: - RatingItemImageInfo
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.ratingitemimageinfo)
+@MainActor
+open class RatingItemImageInfo : WinUI.RatingItemInfo, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IRatingItemImageInfo
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingItemImageInfo
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override open func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi: fromAbi)
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init<Composable: ComposableImpl>(
+        composing: Composable.Type,
+        _ createCallback: (UnsealedWinRTClassWrapper<Composable>?, inout WindowsFoundation.IInspectable?) -> Composable.Default.SwiftABI)
+    {
+        super.init(composing: composing, createCallback)
+    }
+    nonisolated override open func queryInterface(_ iid: WindowsFoundation.IID) -> IUnknownRef? {
+        return super.queryInterface(iid)
+    }
+    private static nonisolated(unsafe) var _IRatingItemImageInfoFactory : __ABI_Microsoft_UI_Xaml_Controls.IRatingItemImageInfoFactory =  try! RoGetActivationFactory("Microsoft.UI.Xaml.Controls.RatingItemImageInfo")
+
+    nonisolated override public init() {
+        super.init(composing: __IMPL_Microsoft_UI_Xaml_Controls.RatingItemImageInfoBridge.Composable.self) { baseInterface, innerInterface in 
+            try! Self._IRatingItemImageInfoFactory.CreateInstance(baseInterface, &innerInterface)
+        }
+    }
+
+    private static nonisolated let _IRatingItemImageInfoStatics: __ABI_Microsoft_UI_Xaml_Controls.IRatingItemImageInfoStatics = try! RoGetActivationFactory("Microsoft.UI.Xaml.Controls.RatingItemImageInfo")
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.ratingitemimageinfo.disabledimageproperty)
+    public class var disabledImageProperty : WinUI.DependencyProperty! {
+        get { try! _IRatingItemImageInfoStatics.get_DisabledImageProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.ratingitemimageinfo.imageproperty)
+    public class var imageProperty : WinUI.DependencyProperty! {
+        get { try! _IRatingItemImageInfoStatics.get_ImageProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.ratingitemimageinfo.placeholderimageproperty)
+    public class var placeholderImageProperty : WinUI.DependencyProperty! {
+        get { try! _IRatingItemImageInfoStatics.get_PlaceholderImageProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.ratingitemimageinfo.pointeroverimageproperty)
+    public class var pointerOverImageProperty : WinUI.DependencyProperty! {
+        get { try! _IRatingItemImageInfoStatics.get_PointerOverImageProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.ratingitemimageinfo.pointeroverplaceholderimageproperty)
+    public class var pointerOverPlaceholderImageProperty : WinUI.DependencyProperty! {
+        get { try! _IRatingItemImageInfoStatics.get_PointerOverPlaceholderImageProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.ratingitemimageinfo.unsetimageproperty)
+    public class var unsetImageProperty : WinUI.DependencyProperty! {
+        get { try! _IRatingItemImageInfoStatics.get_UnsetImageProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.ratingitemimageinfo.disabledimage)
+    public var disabledImage : WinUI.ImageSource! {
+        get { try! _default.get_DisabledImage() }
+        set { try! _default.put_DisabledImage(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.ratingitemimageinfo.image)
+    public var image : WinUI.ImageSource! {
+        get { try! _default.get_Image() }
+        set { try! _default.put_Image(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.ratingitemimageinfo.placeholderimage)
+    public var placeholderImage : WinUI.ImageSource! {
+        get { try! _default.get_PlaceholderImage() }
+        set { try! _default.put_PlaceholderImage(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.ratingitemimageinfo.pointeroverimage)
+    public var pointerOverImage : WinUI.ImageSource! {
+        get { try! _default.get_PointerOverImage() }
+        set { try! _default.put_PointerOverImage(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.ratingitemimageinfo.pointeroverplaceholderimage)
+    public var pointerOverPlaceholderImage : WinUI.ImageSource! {
+        get { try! _default.get_PointerOverPlaceholderImage() }
+        set { try! _default.put_PointerOverPlaceholderImage(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.ratingitemimageinfo.unsetimage)
+    public var unsetImage : WinUI.ImageSource! {
+        get { try! _default.get_UnsetImage() }
+        set { try! _default.put_UnsetImage(newValue) }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - RatingItemImageInfo Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Controls {
+    public enum RatingItemImageInfoBridge: ComposableBridge {
+        public typealias SwiftProjection = RatingItemImageInfo
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingItemImageInfo
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingItemImageInfo>?) -> RatingItemImageInfo? {
+            guard let abi = abi else { return nil }
+            return UnsealedWinRTClassWrapper<Composable>.unwrapFrom(base: abi)
+        }
+        public enum IRatingItemImageInfo : ComposableImpl {
+            public typealias CABI = C_IInspectable
+            public typealias SwiftABI = WindowsFoundation.IInspectable
+            public typealias Class = RatingItemImageInfo
+            public typealias SwiftProjection = WinRTClassWeakReference<Class>
+            public enum Default : AbiInterface {
+                public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingItemImageInfo
+                public typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IRatingItemImageInfo
+            }
+        }
+        @_spi(WinRTInternal)
+        public typealias Composable = IRatingItemImageInfo
+    }
+
+}
+@_spi(WinRTInternal)
+public class RatingItemImageInfoMaker: MakeFromAbi {
+    public typealias SwiftType = RatingItemImageInfo
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return RatingItemImageInfo(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Controls {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingItemImageInfo: WindowsFoundation.IID = .init(
+        Data1: 0xFCDAEBD2, Data2: 0x6FB5, Data3: 0x523F, Data4: ( 0x95,0x9E,0x35,0x16,0xBC,0x0B,0x72,0xB7 ) // FCDAEBD2-6FB5-523F-959E-3516BC0B72B7
+    ) 
+
+    public class IRatingItemImageInfo: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingItemImageInfo }
+
+        public func get_DisabledImage() throws -> WinUI.ImageSource? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingItemImageInfo.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_DisabledImage(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml_Media.ImageSourceBridge.from(abi: value)
+        }
+
+        public func put_DisabledImage(_ value: WinUI.ImageSource?) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingItemImageInfo.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_DisabledImage(pThis, RawPointer(value)))
+            }
+        }
+
+        public func get_Image() throws -> WinUI.ImageSource? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingItemImageInfo.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_Image(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml_Media.ImageSourceBridge.from(abi: value)
+        }
+
+        public func put_Image(_ value: WinUI.ImageSource?) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingItemImageInfo.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_Image(pThis, RawPointer(value)))
+            }
+        }
+
+        public func get_PlaceholderImage() throws -> WinUI.ImageSource? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingItemImageInfo.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_PlaceholderImage(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml_Media.ImageSourceBridge.from(abi: value)
+        }
+
+        public func put_PlaceholderImage(_ value: WinUI.ImageSource?) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingItemImageInfo.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_PlaceholderImage(pThis, RawPointer(value)))
+            }
+        }
+
+        public func get_PointerOverImage() throws -> WinUI.ImageSource? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingItemImageInfo.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_PointerOverImage(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml_Media.ImageSourceBridge.from(abi: value)
+        }
+
+        public func put_PointerOverImage(_ value: WinUI.ImageSource?) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingItemImageInfo.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_PointerOverImage(pThis, RawPointer(value)))
+            }
+        }
+
+        public func get_PointerOverPlaceholderImage() throws -> WinUI.ImageSource? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingItemImageInfo.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_PointerOverPlaceholderImage(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml_Media.ImageSourceBridge.from(abi: value)
+        }
+
+        public func put_PointerOverPlaceholderImage(_ value: WinUI.ImageSource?) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingItemImageInfo.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_PointerOverPlaceholderImage(pThis, RawPointer(value)))
+            }
+        }
+
+        public func get_UnsetImage() throws -> WinUI.ImageSource? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingItemImageInfo.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_UnsetImage(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml_Media.ImageSourceBridge.from(abi: value)
+        }
+
+        public func put_UnsetImage(_ value: WinUI.ImageSource?) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingItemImageInfo.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_UnsetImage(pThis, RawPointer(value)))
+            }
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingItemImageInfoFactory: WindowsFoundation.IID = .init(
+        Data1: 0x4ACC8CAC, Data2: 0xBCA8, Data3: 0x5380, Data4: ( 0x95,0xE4,0x34,0x5C,0x1B,0xE2,0x56,0xB2 ) // 4ACC8CAC-BCA8-5380-95E4-345C1BE256B2
+    ) 
+
+    public class IRatingItemImageInfoFactory: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingItemImageInfoFactory }
+
+        public func CreateInstance(_ baseInterface: UnsealedWinRTClassWrapper<__IMPL_Microsoft_UI_Xaml_Controls.RatingItemImageInfoBridge.Composable>?, _ innerInterface: inout WindowsFoundation.IInspectable?) throws -> IRatingItemImageInfo {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                let _baseInterface = baseInterface?.toIInspectableABI { $0 }
+                let (_innerInterface) = try ComPtrs.initialize { _innerInterfaceAbi in
+                    _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingItemImageInfoFactory.self) { pThis in
+                        try CHECKED(pThis.pointee.lpVtbl.pointee.CreateInstance(pThis, _baseInterface, &_innerInterfaceAbi, &valueAbi))
+                    }
+                }
+                innerInterface = WindowsFoundation.IInspectable(_innerInterface!)
+            }
+            return IRatingItemImageInfo(value!)
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingItemImageInfoStatics: WindowsFoundation.IID = .init(
+        Data1: 0xF582921D, Data2: 0x0431, Data3: 0x5E52, Data4: ( 0x96,0xD9,0x28,0x4D,0x82,0xDC,0x7C,0xBA ) // F582921D-0431-5E52-96D9-284D82DC7CBA
+    ) 
+
+    public class IRatingItemImageInfoStatics: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingItemImageInfoStatics }
+
+        public func get_DisabledImageProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingItemImageInfoStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_DisabledImageProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_ImageProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingItemImageInfoStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_ImageProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_PlaceholderImageProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingItemImageInfoStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_PlaceholderImageProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_PointerOverImageProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingItemImageInfoStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_PointerOverImageProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_PointerOverPlaceholderImageProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingItemImageInfoStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_PointerOverPlaceholderImageProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_UnsetImageProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRatingItemImageInfoStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_UnsetImageProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+    }
+
+}
 // MARK: - RatingItemInfo
 
 /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.ratingiteminfo)
@@ -51440,6 +61669,78 @@ extension __ABI_Microsoft_UI_Xaml_Controls {
                 }
             }
             return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+    }
+
+}
+// MARK: - RefreshInteractionRatioChangedEventArgs
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.refreshinteractionratiochangedeventargs)
+@MainActor
+public final class RefreshInteractionRatioChangedEventArgs : WinRTClass, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IRefreshInteractionRatioChangedEventArgs
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRefreshInteractionRatioChangedEventArgs
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.refreshinteractionratiochangedeventargs.interactionratio)
+    public var interactionRatio : Double {
+        get { try! _default.get_InteractionRatio() }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - RefreshInteractionRatioChangedEventArgs Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Controls {
+    public enum RefreshInteractionRatioChangedEventArgsBridge: AbiBridge {
+        public typealias SwiftProjection = RefreshInteractionRatioChangedEventArgs
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRefreshInteractionRatioChangedEventArgs
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRefreshInteractionRatioChangedEventArgs>?) -> RefreshInteractionRatioChangedEventArgs? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class RefreshInteractionRatioChangedEventArgsMaker: MakeFromAbi {
+    public typealias SwiftType = RefreshInteractionRatioChangedEventArgs
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return RefreshInteractionRatioChangedEventArgs(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Controls {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRefreshInteractionRatioChangedEventArgs: WindowsFoundation.IID = .init(
+        Data1: 0x790B70E0, Data2: 0xF199, Data3: 0x552B, Data4: ( 0xB1,0x26,0x6C,0xB4,0x5C,0x2D,0xE8,0xF9 ) // 790B70E0-F199-552B-B126-6CB45C2DE8F9
+    ) 
+
+    public class IRefreshInteractionRatioChangedEventArgs: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRefreshInteractionRatioChangedEventArgs }
+
+        public func get_InteractionRatio() throws -> Double {
+            var value: DOUBLE = 0.0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRefreshInteractionRatioChangedEventArgs.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_InteractionRatio(pThis, &value))
+            }
+            return value
         }
 
     }
@@ -52836,6 +63137,117 @@ extension __ABI_Microsoft_UI_Xaml_Controls {
                 }
             }
             return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+    }
+
+}
+// MARK: - RevealListViewItemPresenter
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.reveallistviewitempresenter)
+@MainActor
+open class RevealListViewItemPresenter : WinUI.ListViewItemPresenter, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IRevealListViewItemPresenter
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRevealListViewItemPresenter
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override open func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi: fromAbi)
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init<Composable: ComposableImpl>(
+        composing: Composable.Type,
+        _ createCallback: (UnsealedWinRTClassWrapper<Composable>?, inout WindowsFoundation.IInspectable?) -> Composable.Default.SwiftABI)
+    {
+        super.init(composing: composing, createCallback)
+    }
+    nonisolated override open func queryInterface(_ iid: WindowsFoundation.IID) -> IUnknownRef? {
+        return super.queryInterface(iid)
+    }
+    private static nonisolated(unsafe) var _IRevealListViewItemPresenterFactory : __ABI_Microsoft_UI_Xaml_Controls.IRevealListViewItemPresenterFactory =  try! RoGetActivationFactory("Microsoft.UI.Xaml.Controls.RevealListViewItemPresenter")
+
+    nonisolated override public init() {
+        super.init(composing: __IMPL_Microsoft_UI_Xaml_Controls.RevealListViewItemPresenterBridge.Composable.self) { baseInterface, innerInterface in 
+            try! Self._IRevealListViewItemPresenterFactory.CreateInstance(baseInterface, &innerInterface)
+        }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - RevealListViewItemPresenter Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Controls {
+    public enum RevealListViewItemPresenterBridge: ComposableBridge {
+        public typealias SwiftProjection = RevealListViewItemPresenter
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRevealListViewItemPresenter
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRevealListViewItemPresenter>?) -> RevealListViewItemPresenter? {
+            guard let abi = abi else { return nil }
+            return UnsealedWinRTClassWrapper<Composable>.unwrapFrom(base: abi)
+        }
+        public enum IContentPresenterOverrides : ComposableImpl {
+            public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIContentPresenterOverrides
+            public typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IContentPresenterOverrides
+            public typealias Class = RevealListViewItemPresenter
+            public typealias SwiftProjection = WinRTClassWeakReference<Class>
+            public enum Default : AbiInterface {
+                public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRevealListViewItemPresenter
+                public typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IRevealListViewItemPresenter
+            }
+        }
+        @_spi(WinRTInternal)
+        public typealias Composable = IContentPresenterOverrides
+    }
+
+}
+@_spi(WinRTInternal)
+public class RevealListViewItemPresenterMaker: MakeFromAbi {
+    public typealias SwiftType = RevealListViewItemPresenter
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return RevealListViewItemPresenter(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Controls {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRevealListViewItemPresenter: WindowsFoundation.IID = .init(
+        Data1: 0x365FDBAC, Data2: 0x3989, Data3: 0x559C, Data4: ( 0xBE,0xA9,0x76,0x45,0x61,0x88,0x1C,0x96 ) // 365FDBAC-3989-559C-BEA9-764561881C96
+    ) 
+
+    public class IRevealListViewItemPresenter: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRevealListViewItemPresenter }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRevealListViewItemPresenterFactory: WindowsFoundation.IID = .init(
+        Data1: 0xE730C53B, Data2: 0x8F94, Data3: 0x55B3, Data4: ( 0x8B,0xC1,0x98,0xF7,0x7C,0x57,0x66,0xBD ) // E730C53B-8F94-55B3-8BC1-98F77C5766BD
+    ) 
+
+    public class IRevealListViewItemPresenterFactory: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRevealListViewItemPresenterFactory }
+
+        public func CreateInstance(_ baseInterface: UnsealedWinRTClassWrapper<__IMPL_Microsoft_UI_Xaml_Controls.RevealListViewItemPresenterBridge.Composable>?, _ innerInterface: inout WindowsFoundation.IInspectable?) throws -> IRevealListViewItemPresenter {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                let _baseInterface = baseInterface?.toIInspectableABI { $0 }
+                let (_innerInterface) = try ComPtrs.initialize { _innerInterfaceAbi in
+                    _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIRevealListViewItemPresenterFactory.self) { pThis in
+                        try CHECKED(pThis.pointee.lpVtbl.pointee.CreateInstance(pThis, _baseInterface, &_innerInterfaceAbi, &valueAbi))
+                    }
+                }
+                innerInterface = WindowsFoundation.IInspectable(_innerInterface!)
+            }
+            return IRevealListViewItemPresenter(value!)
         }
 
     }
@@ -56365,6 +66777,456 @@ public class RowDefinitionCollectionMaker: MakeFromAbi {
 }
 @_spi(WinRTInternal)
 extension __ABI_Microsoft_UI_Xaml_Controls {
+}
+// MARK: - ScrollContentPresenter
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.scrollcontentpresenter)
+@MainActor
+public final class ScrollContentPresenter : WinUI.ContentPresenter, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IScrollContentPresenter
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIScrollContentPresenter
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi: fromAbi)
+    }
+
+    private static nonisolated let _defaultFactory: WindowsFoundation.IActivationFactory = try! RoGetActivationFactory("Microsoft.UI.Xaml.Controls.ScrollContentPresenter")
+    nonisolated override public init() {
+        super.init(fromAbi: try! Self._defaultFactory.ActivateInstance())
+    }
+
+    private static nonisolated let _IScrollContentPresenterStatics: __ABI_Microsoft_UI_Xaml_Controls.IScrollContentPresenterStatics = try! RoGetActivationFactory("Microsoft.UI.Xaml.Controls.ScrollContentPresenter")
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.scrollcontentpresenter.cancontentrenderoutsideboundsproperty)
+    public static var canContentRenderOutsideBoundsProperty : WinUI.DependencyProperty! {
+        get { try! _IScrollContentPresenterStatics.get_CanContentRenderOutsideBoundsProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.scrollcontentpresenter.sizescontenttotemplatedparentproperty)
+    public static var sizesContentToTemplatedParentProperty : WinUI.DependencyProperty! {
+        get { try! _IScrollContentPresenterStatics.get_SizesContentToTemplatedParentProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.scrollcontentpresenter.lineup)
+    public func lineUp() throws {
+        try _default.LineUp()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.scrollcontentpresenter.linedown)
+    public func lineDown() throws {
+        try _default.LineDown()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.scrollcontentpresenter.lineleft)
+    public func lineLeft() throws {
+        try _default.LineLeft()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.scrollcontentpresenter.lineright)
+    public func lineRight() throws {
+        try _default.LineRight()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.scrollcontentpresenter.pageup)
+    public func pageUp() throws {
+        try _default.PageUp()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.scrollcontentpresenter.pagedown)
+    public func pageDown() throws {
+        try _default.PageDown()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.scrollcontentpresenter.pageleft)
+    public func pageLeft() throws {
+        try _default.PageLeft()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.scrollcontentpresenter.pageright)
+    public func pageRight() throws {
+        try _default.PageRight()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.scrollcontentpresenter.mousewheelup)
+    public func mouseWheelUp() throws {
+        try _default.MouseWheelUp()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.scrollcontentpresenter.mousewheeldown)
+    public func mouseWheelDown() throws {
+        try _default.MouseWheelDown()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.scrollcontentpresenter.mousewheelleft)
+    public func mouseWheelLeft() throws {
+        try _default.MouseWheelLeft()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.scrollcontentpresenter.mousewheelright)
+    public func mouseWheelRight() throws {
+        try _default.MouseWheelRight()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.scrollcontentpresenter.sethorizontaloffset)
+    public func setHorizontalOffset(_ offset: Double) throws {
+        try _default.SetHorizontalOffset(offset)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.scrollcontentpresenter.setverticaloffset)
+    public func setVerticalOffset(_ offset: Double) throws {
+        try _default.SetVerticalOffset(offset)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.scrollcontentpresenter.makevisible)
+    public func makeVisible(_ visual: WinUI.UIElement!, _ rectangle: WindowsFoundation.Rect) throws -> WindowsFoundation.Rect {
+        try _default.MakeVisible(visual, rectangle)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.scrollcontentpresenter.cancontentrenderoutsidebounds)
+    public var canContentRenderOutsideBounds : Bool {
+        get { try! _default.get_CanContentRenderOutsideBounds() }
+        set { try! _default.put_CanContentRenderOutsideBounds(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.scrollcontentpresenter.canhorizontallyscroll)
+    public var canHorizontallyScroll : Bool {
+        get { try! _default.get_CanHorizontallyScroll() }
+        set { try! _default.put_CanHorizontallyScroll(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.scrollcontentpresenter.canverticallyscroll)
+    public var canVerticallyScroll : Bool {
+        get { try! _default.get_CanVerticallyScroll() }
+        set { try! _default.put_CanVerticallyScroll(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.scrollcontentpresenter.extentheight)
+    public var extentHeight : Double {
+        get { try! _default.get_ExtentHeight() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.scrollcontentpresenter.extentwidth)
+    public var extentWidth : Double {
+        get { try! _default.get_ExtentWidth() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.scrollcontentpresenter.horizontaloffset)
+    public var horizontalOffset : Double {
+        get { try! _default.get_HorizontalOffset() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.scrollcontentpresenter.scrollowner)
+    public var scrollOwner : Any! {
+        get { try! _default.get_ScrollOwner() }
+        set { try! _default.put_ScrollOwner(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.scrollcontentpresenter.sizescontenttotemplatedparent)
+    public var sizesContentToTemplatedParent : Bool {
+        get { try! _default.get_SizesContentToTemplatedParent() }
+        set { try! _default.put_SizesContentToTemplatedParent(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.scrollcontentpresenter.verticaloffset)
+    public var verticalOffset : Double {
+        get { try! _default.get_VerticalOffset() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.scrollcontentpresenter.viewportheight)
+    public var viewportHeight : Double {
+        get { try! _default.get_ViewportHeight() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.scrollcontentpresenter.viewportwidth)
+    public var viewportWidth : Double {
+        get { try! _default.get_ViewportWidth() }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - ScrollContentPresenter Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Controls {
+    public enum ScrollContentPresenterBridge: AbiBridge {
+        public typealias SwiftProjection = ScrollContentPresenter
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIScrollContentPresenter
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CControls_CIScrollContentPresenter>?) -> ScrollContentPresenter? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class ScrollContentPresenterMaker: MakeFromAbi {
+    public typealias SwiftType = ScrollContentPresenter
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return ScrollContentPresenter(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Controls {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIScrollContentPresenter: WindowsFoundation.IID = .init(
+        Data1: 0x9A896EB9, Data2: 0x3189, Data3: 0x5C53, Data4: ( 0x91,0x2F,0xC4,0x70,0x89,0x63,0x31,0xB8 ) // 9A896EB9-3189-5C53-912F-C470896331B8
+    ) 
+
+    public class IScrollContentPresenter: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIScrollContentPresenter }
+
+        public func get_CanVerticallyScroll() throws -> Bool {
+            var value: boolean = 0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIScrollContentPresenter.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_CanVerticallyScroll(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func put_CanVerticallyScroll(_ value: Bool) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIScrollContentPresenter.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_CanVerticallyScroll(pThis, .init(from: value)))
+            }
+        }
+
+        public func get_CanHorizontallyScroll() throws -> Bool {
+            var value: boolean = 0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIScrollContentPresenter.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_CanHorizontallyScroll(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func put_CanHorizontallyScroll(_ value: Bool) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIScrollContentPresenter.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_CanHorizontallyScroll(pThis, .init(from: value)))
+            }
+        }
+
+        public func get_ExtentWidth() throws -> Double {
+            var value: DOUBLE = 0.0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIScrollContentPresenter.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_ExtentWidth(pThis, &value))
+            }
+            return value
+        }
+
+        public func get_ExtentHeight() throws -> Double {
+            var value: DOUBLE = 0.0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIScrollContentPresenter.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_ExtentHeight(pThis, &value))
+            }
+            return value
+        }
+
+        public func get_ViewportWidth() throws -> Double {
+            var value: DOUBLE = 0.0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIScrollContentPresenter.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_ViewportWidth(pThis, &value))
+            }
+            return value
+        }
+
+        public func get_ViewportHeight() throws -> Double {
+            var value: DOUBLE = 0.0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIScrollContentPresenter.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_ViewportHeight(pThis, &value))
+            }
+            return value
+        }
+
+        public func get_HorizontalOffset() throws -> Double {
+            var value: DOUBLE = 0.0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIScrollContentPresenter.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_HorizontalOffset(pThis, &value))
+            }
+            return value
+        }
+
+        public func get_VerticalOffset() throws -> Double {
+            var value: DOUBLE = 0.0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIScrollContentPresenter.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_VerticalOffset(pThis, &value))
+            }
+            return value
+        }
+
+        public func get_ScrollOwner() throws -> Any? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIScrollContentPresenter.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_ScrollOwner(pThis, &valueAbi))
+                }
+            }
+            return __ABI_.AnyWrapper.unwrapFrom(abi: value)
+        }
+
+        public func put_ScrollOwner(_ value: Any?) throws {
+            let valueWrapper = __ABI_.AnyWrapper(value)
+            let _value = try! valueWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIScrollContentPresenter.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_ScrollOwner(pThis, _value))
+            }
+        }
+
+        public func get_CanContentRenderOutsideBounds() throws -> Bool {
+            var value: boolean = 0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIScrollContentPresenter.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_CanContentRenderOutsideBounds(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func put_CanContentRenderOutsideBounds(_ value: Bool) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIScrollContentPresenter.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_CanContentRenderOutsideBounds(pThis, .init(from: value)))
+            }
+        }
+
+        public func get_SizesContentToTemplatedParent() throws -> Bool {
+            var value: boolean = 0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIScrollContentPresenter.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_SizesContentToTemplatedParent(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func put_SizesContentToTemplatedParent(_ value: Bool) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIScrollContentPresenter.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_SizesContentToTemplatedParent(pThis, .init(from: value)))
+            }
+        }
+
+        public func LineUp() throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIScrollContentPresenter.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.LineUp(pThis))
+            }
+        }
+
+        public func LineDown() throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIScrollContentPresenter.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.LineDown(pThis))
+            }
+        }
+
+        public func LineLeft() throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIScrollContentPresenter.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.LineLeft(pThis))
+            }
+        }
+
+        public func LineRight() throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIScrollContentPresenter.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.LineRight(pThis))
+            }
+        }
+
+        public func PageUp() throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIScrollContentPresenter.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.PageUp(pThis))
+            }
+        }
+
+        public func PageDown() throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIScrollContentPresenter.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.PageDown(pThis))
+            }
+        }
+
+        public func PageLeft() throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIScrollContentPresenter.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.PageLeft(pThis))
+            }
+        }
+
+        public func PageRight() throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIScrollContentPresenter.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.PageRight(pThis))
+            }
+        }
+
+        public func MouseWheelUp() throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIScrollContentPresenter.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.MouseWheelUp(pThis))
+            }
+        }
+
+        public func MouseWheelDown() throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIScrollContentPresenter.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.MouseWheelDown(pThis))
+            }
+        }
+
+        public func MouseWheelLeft() throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIScrollContentPresenter.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.MouseWheelLeft(pThis))
+            }
+        }
+
+        public func MouseWheelRight() throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIScrollContentPresenter.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.MouseWheelRight(pThis))
+            }
+        }
+
+        public func SetHorizontalOffset(_ offset: Double) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIScrollContentPresenter.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.SetHorizontalOffset(pThis, offset))
+            }
+        }
+
+        public func SetVerticalOffset(_ offset: Double) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIScrollContentPresenter.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.SetVerticalOffset(pThis, offset))
+            }
+        }
+
+        public func MakeVisible(_ visual: WinUI.UIElement?, _ rectangle: WindowsFoundation.Rect) throws -> WindowsFoundation.Rect {
+            var result: __x_ABI_CWindows_CFoundation_CRect = .init()
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIScrollContentPresenter.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.MakeVisible(pThis, RawPointer(visual), .from(swift: rectangle), &result))
+            }
+            return .from(abi: result)
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIScrollContentPresenterStatics: WindowsFoundation.IID = .init(
+        Data1: 0x4E93F295, Data2: 0xEF2E, Data3: 0x517B, Data4: ( 0xBB,0xF9,0xDE,0xDB,0x85,0x48,0x49,0xC8 ) // 4E93F295-EF2E-517B-BBF9-DEDB854849C8
+    ) 
+
+    public class IScrollContentPresenterStatics: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIScrollContentPresenterStatics }
+
+        public func get_CanContentRenderOutsideBoundsProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIScrollContentPresenterStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_CanContentRenderOutsideBoundsProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_SizesContentToTemplatedParentProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIScrollContentPresenterStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_SizesContentToTemplatedParentProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+    }
+
 }
 // MARK: - ScrollView
 
@@ -61066,6 +71928,127 @@ extension __ABI_Microsoft_UI_Xaml_Controls {
     }
 
 }
+// MARK: - SectionsInViewChangedEventArgs
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.sectionsinviewchangedeventargs)
+@MainActor
+open class SectionsInViewChangedEventArgs : WinRTClass, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.ISectionsInViewChangedEventArgs
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CISectionsInViewChangedEventArgs
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override open func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated public init<Composable: ComposableImpl>(
+        composing: Composable.Type,
+        _ createCallback: (UnsealedWinRTClassWrapper<Composable>?, inout WindowsFoundation.IInspectable?) -> Composable.Default.SwiftABI)
+    {
+        super.init()
+        MakeComposed(composing: composing, (self as! Composable.Class), createCallback)
+    }
+    nonisolated override open func queryInterface(_ iid: WindowsFoundation.IID) -> IUnknownRef? {
+        return super.queryInterface(iid)
+    }
+    private static nonisolated(unsafe) var _ISectionsInViewChangedEventArgsFactory : __ABI_Microsoft_UI_Xaml_Controls.ISectionsInViewChangedEventArgsFactory =  try! RoGetActivationFactory("Microsoft.UI.Xaml.Controls.SectionsInViewChangedEventArgs")
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.sectionsinviewchangedeventargs.addedsections)
+    public var addedSections : WindowsFoundation.AnyIVector<HubSection?>! {
+        get { try! _default.get_AddedSections() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.sectionsinviewchangedeventargs.removedsections)
+    public var removedSections : WindowsFoundation.AnyIVector<HubSection?>! {
+        get { try! _default.get_RemovedSections() }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - SectionsInViewChangedEventArgs Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Controls {
+    public enum SectionsInViewChangedEventArgsBridge: ComposableBridge {
+        public typealias SwiftProjection = SectionsInViewChangedEventArgs
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CISectionsInViewChangedEventArgs
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CControls_CISectionsInViewChangedEventArgs>?) -> SectionsInViewChangedEventArgs? {
+            guard let abi = abi else { return nil }
+            return UnsealedWinRTClassWrapper<Composable>.unwrapFrom(base: abi)
+        }
+        public enum ISectionsInViewChangedEventArgs : ComposableImpl {
+            public typealias CABI = C_IInspectable
+            public typealias SwiftABI = WindowsFoundation.IInspectable
+            public typealias Class = SectionsInViewChangedEventArgs
+            public typealias SwiftProjection = WinRTClassWeakReference<Class>
+            public enum Default : AbiInterface {
+                public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CISectionsInViewChangedEventArgs
+                public typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.ISectionsInViewChangedEventArgs
+            }
+        }
+        @_spi(WinRTInternal)
+        public typealias Composable = ISectionsInViewChangedEventArgs
+    }
+
+}
+@_spi(WinRTInternal)
+public class SectionsInViewChangedEventArgsMaker: MakeFromAbi {
+    public typealias SwiftType = SectionsInViewChangedEventArgs
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return SectionsInViewChangedEventArgs(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Controls {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CISectionsInViewChangedEventArgs: WindowsFoundation.IID = .init(
+        Data1: 0x5E727DA0, Data2: 0xB909, Data3: 0x536C, Data4: ( 0x86,0x56,0x28,0x01,0x7B,0x48,0xF5,0xA5 ) // 5E727DA0-B909-536C-8656-28017B48F5A5
+    ) 
+
+    public class ISectionsInViewChangedEventArgs: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CISectionsInViewChangedEventArgs }
+
+        public func get_AddedSections() throws -> WindowsFoundation.AnyIVector<WinUI.HubSection?>? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CISectionsInViewChangedEventArgs.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_AddedSections(pThis, &valueAbi))
+                }
+            }
+            return WinUI.__x_ABI_C__FIVector_1___x_ABI_CMicrosoft__CUI__CXaml__CControls__CHubSectionWrapper.unwrapFrom(abi: value)
+        }
+
+        public func get_RemovedSections() throws -> WindowsFoundation.AnyIVector<WinUI.HubSection?>? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CISectionsInViewChangedEventArgs.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_RemovedSections(pThis, &valueAbi))
+                }
+            }
+            return WinUI.__x_ABI_C__FIVector_1___x_ABI_CMicrosoft__CUI__CXaml__CControls__CHubSectionWrapper.unwrapFrom(abi: value)
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CISectionsInViewChangedEventArgsFactory: WindowsFoundation.IID = .init(
+        Data1: 0xDF5AB91F, Data2: 0xE316, Data3: 0x53CF, Data4: ( 0x96,0x36,0xA8,0x5B,0xDC,0x24,0xE8,0x5E ) // DF5AB91F-E316-53CF-9636-A85BDC24E85E
+    ) 
+
+    public class ISectionsInViewChangedEventArgsFactory: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CISectionsInViewChangedEventArgsFactory }
+
+    }
+
+}
 // MARK: - SelectionChangedEventArgs
 
 /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.selectionchangedeventargs)
@@ -64792,6 +75775,117 @@ extension ComposableImpl where CABI == __x_ABI_CMicrosoft_CUI_CXaml_CControls_CI
         return .init(lpVtbl: vtblPtr)
     }
 }
+// MARK: - SwapChainBackgroundPanel
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.swapchainbackgroundpanel)
+@MainActor
+open class SwapChainBackgroundPanel : WinUI.Grid, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.ISwapChainBackgroundPanel
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CISwapChainBackgroundPanel
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override open func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi: fromAbi)
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init<Composable: ComposableImpl>(
+        composing: Composable.Type,
+        _ createCallback: (UnsealedWinRTClassWrapper<Composable>?, inout WindowsFoundation.IInspectable?) -> Composable.Default.SwiftABI)
+    {
+        super.init(composing: composing, createCallback)
+    }
+    nonisolated override open func queryInterface(_ iid: WindowsFoundation.IID) -> IUnknownRef? {
+        return super.queryInterface(iid)
+    }
+    private static nonisolated(unsafe) var _ISwapChainBackgroundPanelFactory : __ABI_Microsoft_UI_Xaml_Controls.ISwapChainBackgroundPanelFactory =  try! RoGetActivationFactory("Microsoft.UI.Xaml.Controls.SwapChainBackgroundPanel")
+
+    nonisolated override public init() {
+        super.init(composing: __IMPL_Microsoft_UI_Xaml_Controls.SwapChainBackgroundPanelBridge.Composable.self) { baseInterface, innerInterface in 
+            try! Self._ISwapChainBackgroundPanelFactory.CreateInstance(baseInterface, &innerInterface)
+        }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - SwapChainBackgroundPanel Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Controls {
+    public enum SwapChainBackgroundPanelBridge: ComposableBridge {
+        public typealias SwiftProjection = SwapChainBackgroundPanel
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CISwapChainBackgroundPanel
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CControls_CISwapChainBackgroundPanel>?) -> SwapChainBackgroundPanel? {
+            guard let abi = abi else { return nil }
+            return UnsealedWinRTClassWrapper<Composable>.unwrapFrom(base: abi)
+        }
+        public enum IFrameworkElementOverrides : ComposableImpl {
+            public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CIFrameworkElementOverrides
+            public typealias SwiftABI = __ABI_Microsoft_UI_Xaml.IFrameworkElementOverrides
+            public typealias Class = SwapChainBackgroundPanel
+            public typealias SwiftProjection = WinRTClassWeakReference<Class>
+            public enum Default : AbiInterface {
+                public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CISwapChainBackgroundPanel
+                public typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.ISwapChainBackgroundPanel
+            }
+        }
+        @_spi(WinRTInternal)
+        public typealias Composable = IFrameworkElementOverrides
+    }
+
+}
+@_spi(WinRTInternal)
+public class SwapChainBackgroundPanelMaker: MakeFromAbi {
+    public typealias SwiftType = SwapChainBackgroundPanel
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return SwapChainBackgroundPanel(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Controls {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CISwapChainBackgroundPanel: WindowsFoundation.IID = .init(
+        Data1: 0x095A213F, Data2: 0xFFEA, Data3: 0x55FF, Data4: ( 0xB8,0x75,0xE6,0x98,0x25,0x4B,0xA6,0xDF ) // 095A213F-FFEA-55FF-B875-E698254BA6DF
+    ) 
+
+    public class ISwapChainBackgroundPanel: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CISwapChainBackgroundPanel }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CISwapChainBackgroundPanelFactory: WindowsFoundation.IID = .init(
+        Data1: 0x83ABAA33, Data2: 0x6D13, Data3: 0x5B13, Data4: ( 0x8E,0x92,0xEA,0x95,0x57,0x9B,0x6F,0xF3 ) // 83ABAA33-6D13-5B13-8E92-EA95579B6FF3
+    ) 
+
+    public class ISwapChainBackgroundPanelFactory: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CISwapChainBackgroundPanelFactory }
+
+        public func CreateInstance(_ baseInterface: UnsealedWinRTClassWrapper<__IMPL_Microsoft_UI_Xaml_Controls.SwapChainBackgroundPanelBridge.Composable>?, _ innerInterface: inout WindowsFoundation.IInspectable?) throws -> ISwapChainBackgroundPanel {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                let _baseInterface = baseInterface?.toIInspectableABI { $0 }
+                let (_innerInterface) = try ComPtrs.initialize { _innerInterfaceAbi in
+                    _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CISwapChainBackgroundPanelFactory.self) { pThis in
+                        try CHECKED(pThis.pointee.lpVtbl.pointee.CreateInstance(pThis, _baseInterface, &_innerInterfaceAbi, &valueAbi))
+                    }
+                }
+                innerInterface = WindowsFoundation.IInspectable(_innerInterface!)
+            }
+            return ISwapChainBackgroundPanel(value!)
+        }
+
+    }
+
+}
 // MARK: - SwapChainPanel
 
 /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.swapchainpanel)
@@ -66298,6 +77392,196 @@ extension __ABI_Microsoft_UI_Xaml_Controls {
             let (value) = try ComPtrs.initialize { valueAbi in
                 _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CISymbolIconSourceStatics.self) { pThis in
                     try CHECKED(pThis.pointee.lpVtbl.pointee.get_SymbolProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+    }
+
+}
+// MARK: - SystemBackdropElement
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.systembackdropelement)
+@MainActor
+open class SystemBackdropElement : WinUI.FrameworkElement, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.ISystemBackdropElement
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CISystemBackdropElement
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override open func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi: fromAbi)
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init<Composable: ComposableImpl>(
+        composing: Composable.Type,
+        _ createCallback: (UnsealedWinRTClassWrapper<Composable>?, inout WindowsFoundation.IInspectable?) -> Composable.Default.SwiftABI)
+    {
+        super.init(composing: composing, createCallback)
+    }
+    nonisolated override open func queryInterface(_ iid: WindowsFoundation.IID) -> IUnknownRef? {
+        return super.queryInterface(iid)
+    }
+    private static nonisolated(unsafe) var _ISystemBackdropElementFactory : __ABI_Microsoft_UI_Xaml_Controls.ISystemBackdropElementFactory =  try! RoGetActivationFactory("Microsoft.UI.Xaml.Controls.SystemBackdropElement")
+
+    nonisolated override public init() {
+        super.init(composing: __IMPL_Microsoft_UI_Xaml_Controls.SystemBackdropElementBridge.Composable.self) { baseInterface, innerInterface in 
+            try! Self._ISystemBackdropElementFactory.CreateInstance(baseInterface, &innerInterface)
+        }
+    }
+
+    private static nonisolated let _ISystemBackdropElementStatics: __ABI_Microsoft_UI_Xaml_Controls.ISystemBackdropElementStatics = try! RoGetActivationFactory("Microsoft.UI.Xaml.Controls.SystemBackdropElement")
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.systembackdropelement.cornerradiusproperty)
+    public class var cornerRadiusProperty : WinUI.DependencyProperty! {
+        get { try! _ISystemBackdropElementStatics.get_CornerRadiusProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.systembackdropelement.systembackdropproperty)
+    public class var systemBackdropProperty : WinUI.DependencyProperty! {
+        get { try! _ISystemBackdropElementStatics.get_SystemBackdropProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.systembackdropelement.cornerradius)
+    public var cornerRadius : WinUI.CornerRadius {
+        get { try! _default.get_CornerRadius() }
+        set { try! _default.put_CornerRadius(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.systembackdropelement.systembackdrop)
+    public var systemBackdrop : WinUI.SystemBackdrop! {
+        get { try! _default.get_SystemBackdrop() }
+        set { try! _default.put_SystemBackdrop(newValue) }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - SystemBackdropElement Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Controls {
+    public enum SystemBackdropElementBridge: ComposableBridge {
+        public typealias SwiftProjection = SystemBackdropElement
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CISystemBackdropElement
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CControls_CISystemBackdropElement>?) -> SystemBackdropElement? {
+            guard let abi = abi else { return nil }
+            return UnsealedWinRTClassWrapper<Composable>.unwrapFrom(base: abi)
+        }
+        public enum IFrameworkElementOverrides : ComposableImpl {
+            public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CIFrameworkElementOverrides
+            public typealias SwiftABI = __ABI_Microsoft_UI_Xaml.IFrameworkElementOverrides
+            public typealias Class = SystemBackdropElement
+            public typealias SwiftProjection = WinRTClassWeakReference<Class>
+            public enum Default : AbiInterface {
+                public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CISystemBackdropElement
+                public typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.ISystemBackdropElement
+            }
+        }
+        @_spi(WinRTInternal)
+        public typealias Composable = IFrameworkElementOverrides
+    }
+
+}
+@_spi(WinRTInternal)
+public class SystemBackdropElementMaker: MakeFromAbi {
+    public typealias SwiftType = SystemBackdropElement
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return SystemBackdropElement(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Controls {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CISystemBackdropElement: WindowsFoundation.IID = .init(
+        Data1: 0x6E741848, Data2: 0x7DC4, Data3: 0x5FE1, Data4: ( 0x9B,0xFB,0x94,0x22,0x49,0xE6,0x2A,0xE1 ) // 6E741848-7DC4-5FE1-9BFB-942249E62AE1
+    ) 
+
+    public class ISystemBackdropElement: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CISystemBackdropElement }
+
+        public func get_SystemBackdrop() throws -> WinUI.SystemBackdrop? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CISystemBackdropElement.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_SystemBackdrop(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml_Media.SystemBackdropBridge.from(abi: value)
+        }
+
+        public func put_SystemBackdrop(_ value: WinUI.SystemBackdrop?) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CISystemBackdropElement.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_SystemBackdrop(pThis, RawPointer(value)))
+            }
+        }
+
+        public func get_CornerRadius() throws -> WinUI.CornerRadius {
+            var value: __x_ABI_CMicrosoft_CUI_CXaml_CCornerRadius = .init()
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CISystemBackdropElement.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_CornerRadius(pThis, &value))
+            }
+            return .from(abi: value)
+        }
+
+        public func put_CornerRadius(_ value: WinUI.CornerRadius) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CISystemBackdropElement.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_CornerRadius(pThis, .from(swift: value)))
+            }
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CISystemBackdropElementFactory: WindowsFoundation.IID = .init(
+        Data1: 0x7937BEC0, Data2: 0x7C3C, Data3: 0x5BA9, Data4: ( 0x9F,0x3C,0x33,0xCB,0xC7,0xD7,0x2F,0xE0 ) // 7937BEC0-7C3C-5BA9-9F3C-33CBC7D72FE0
+    ) 
+
+    public class ISystemBackdropElementFactory: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CISystemBackdropElementFactory }
+
+        public func CreateInstance(_ baseInterface: UnsealedWinRTClassWrapper<__IMPL_Microsoft_UI_Xaml_Controls.SystemBackdropElementBridge.Composable>?, _ innerInterface: inout WindowsFoundation.IInspectable?) throws -> ISystemBackdropElement {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                let _baseInterface = baseInterface?.toIInspectableABI { $0 }
+                let (_innerInterface) = try ComPtrs.initialize { _innerInterfaceAbi in
+                    _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CISystemBackdropElementFactory.self) { pThis in
+                        try CHECKED(pThis.pointee.lpVtbl.pointee.CreateInstance(pThis, _baseInterface, &_innerInterfaceAbi, &valueAbi))
+                    }
+                }
+                innerInterface = WindowsFoundation.IInspectable(_innerInterface!)
+            }
+            return ISystemBackdropElement(value!)
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CISystemBackdropElementStatics: WindowsFoundation.IID = .init(
+        Data1: 0x8E5C7DD0, Data2: 0x16E8, Data3: 0x5C48, Data4: ( 0xBD,0xDD,0x50,0xCD,0x74,0x33,0x7C,0xBE ) // 8E5C7DD0-16E8-5C48-BDDD-50CD74337CBE
+    ) 
+
+    public class ISystemBackdropElementStatics: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CISystemBackdropElementStatics }
+
+        public func get_SystemBackdropProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CISystemBackdropElementStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_SystemBackdropProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_CornerRadiusProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CISystemBackdropElementStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_CornerRadiusProperty(pThis, &valueAbi))
                 }
             }
             return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
@@ -73587,6 +84871,117 @@ extension __ABI_Microsoft_UI_Xaml_Controls {
     }
 
 }
+// MARK: - TextCommandBarFlyout
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.textcommandbarflyout)
+@MainActor
+open class TextCommandBarFlyout : WinUI.CommandBarFlyout, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.ITextCommandBarFlyout
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CITextCommandBarFlyout
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override open func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi: fromAbi)
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init<Composable: ComposableImpl>(
+        composing: Composable.Type,
+        _ createCallback: (UnsealedWinRTClassWrapper<Composable>?, inout WindowsFoundation.IInspectable?) -> Composable.Default.SwiftABI)
+    {
+        super.init(composing: composing, createCallback)
+    }
+    nonisolated override open func queryInterface(_ iid: WindowsFoundation.IID) -> IUnknownRef? {
+        return super.queryInterface(iid)
+    }
+    private static nonisolated(unsafe) var _ITextCommandBarFlyoutFactory : __ABI_Microsoft_UI_Xaml_Controls.ITextCommandBarFlyoutFactory =  try! RoGetActivationFactory("Microsoft.UI.Xaml.Controls.TextCommandBarFlyout")
+
+    nonisolated override public init() {
+        super.init(composing: __IMPL_Microsoft_UI_Xaml_Controls.TextCommandBarFlyoutBridge.Composable.self) { baseInterface, innerInterface in 
+            try! Self._ITextCommandBarFlyoutFactory.CreateInstance(baseInterface, &innerInterface)
+        }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - TextCommandBarFlyout Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Controls {
+    public enum TextCommandBarFlyoutBridge: ComposableBridge {
+        public typealias SwiftProjection = TextCommandBarFlyout
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CITextCommandBarFlyout
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CControls_CITextCommandBarFlyout>?) -> TextCommandBarFlyout? {
+            guard let abi = abi else { return nil }
+            return UnsealedWinRTClassWrapper<Composable>.unwrapFrom(base: abi)
+        }
+        public enum IFlyoutBaseOverrides : ComposableImpl {
+            public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CPrimitives_CIFlyoutBaseOverrides
+            public typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls_Primitives.IFlyoutBaseOverrides
+            public typealias Class = TextCommandBarFlyout
+            public typealias SwiftProjection = WinRTClassWeakReference<Class>
+            public enum Default : AbiInterface {
+                public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CITextCommandBarFlyout
+                public typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.ITextCommandBarFlyout
+            }
+        }
+        @_spi(WinRTInternal)
+        public typealias Composable = IFlyoutBaseOverrides
+    }
+
+}
+@_spi(WinRTInternal)
+public class TextCommandBarFlyoutMaker: MakeFromAbi {
+    public typealias SwiftType = TextCommandBarFlyout
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return TextCommandBarFlyout(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Controls {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CITextCommandBarFlyout: WindowsFoundation.IID = .init(
+        Data1: 0x6D0F38A5, Data2: 0x0EB3, Data3: 0x5D73, Data4: ( 0x81,0x95,0xD2,0xD8,0x9B,0x76,0xB0,0xF7 ) // 6D0F38A5-0EB3-5D73-8195-D2D89B76B0F7
+    ) 
+
+    public class ITextCommandBarFlyout: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CITextCommandBarFlyout }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CITextCommandBarFlyoutFactory: WindowsFoundation.IID = .init(
+        Data1: 0x5C56A34F, Data2: 0x621F, Data3: 0x55F2, Data4: ( 0x8D,0x71,0x3E,0x3A,0x6E,0x69,0x06,0xBD ) // 5C56A34F-621F-55F2-8D71-3E3A6E6906BD
+    ) 
+
+    public class ITextCommandBarFlyoutFactory: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CITextCommandBarFlyoutFactory }
+
+        public func CreateInstance(_ baseInterface: UnsealedWinRTClassWrapper<__IMPL_Microsoft_UI_Xaml_Controls.TextCommandBarFlyoutBridge.Composable>?, _ innerInterface: inout WindowsFoundation.IInspectable?) throws -> ITextCommandBarFlyout {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                let _baseInterface = baseInterface?.toIInspectableABI { $0 }
+                let (_innerInterface) = try ComPtrs.initialize { _innerInterfaceAbi in
+                    _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CITextCommandBarFlyoutFactory.self) { pThis in
+                        try CHECKED(pThis.pointee.lpVtbl.pointee.CreateInstance(pThis, _baseInterface, &_innerInterfaceAbi, &valueAbi))
+                    }
+                }
+                innerInterface = WindowsFoundation.IInspectable(_innerInterface!)
+            }
+            return ITextCommandBarFlyout(value!)
+        }
+
+    }
+
+}
 // MARK: - TextCompositionChangedEventArgs
 
 /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.textcompositionchangedeventargs)
@@ -74079,6 +85474,96 @@ extension __ABI_Microsoft_UI_Xaml_Controls {
     }
 
 }
+// MARK: - TimePickedEventArgs
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.timepickedeventargs)
+@MainActor
+public final class TimePickedEventArgs : WinUI.DependencyObject, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.ITimePickedEventArgs
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CITimePickedEventArgs
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi: fromAbi)
+    }
+
+    private static nonisolated let _defaultFactory: WindowsFoundation.IActivationFactory = try! RoGetActivationFactory("Microsoft.UI.Xaml.Controls.TimePickedEventArgs")
+    nonisolated override public init() {
+        super.init(fromAbi: try! Self._defaultFactory.ActivateInstance())
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.timepickedeventargs.newtime)
+    public var newTime : WindowsFoundation.TimeSpan {
+        get { try! _default.get_NewTime() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.timepickedeventargs.oldtime)
+    public var oldTime : WindowsFoundation.TimeSpan {
+        get { try! _default.get_OldTime() }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - TimePickedEventArgs Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Controls {
+    public enum TimePickedEventArgsBridge: AbiBridge {
+        public typealias SwiftProjection = TimePickedEventArgs
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CITimePickedEventArgs
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CControls_CITimePickedEventArgs>?) -> TimePickedEventArgs? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class TimePickedEventArgsMaker: MakeFromAbi {
+    public typealias SwiftType = TimePickedEventArgs
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return TimePickedEventArgs(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Controls {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CITimePickedEventArgs: WindowsFoundation.IID = .init(
+        Data1: 0x9F85D661, Data2: 0xA9E0, Data3: 0x5E08, Data4: ( 0xA9,0x04,0x11,0x3B,0x74,0xCA,0x3C,0x59 ) // 9F85D661-A9E0-5E08-A904-113B74CA3C59
+    ) 
+
+    public class ITimePickedEventArgs: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CITimePickedEventArgs }
+
+        public func get_OldTime() throws -> WindowsFoundation.TimeSpan {
+            var value: __x_ABI_CWindows_CFoundation_CTimeSpan = .init()
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CITimePickedEventArgs.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_OldTime(pThis, &value))
+            }
+            return .from(abi: value)
+        }
+
+        public func get_NewTime() throws -> WindowsFoundation.TimeSpan {
+            var value: __x_ABI_CWindows_CFoundation_CTimeSpan = .init()
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CITimePickedEventArgs.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_NewTime(pThis, &value))
+            }
+            return .from(abi: value)
+        }
+
+    }
+
+}
 // MARK: - TimePicker
 
 /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.timepicker)
@@ -74507,6 +85992,336 @@ extension __ABI_Microsoft_UI_Xaml_Controls {
             let (value) = try ComPtrs.initialize { valueAbi in
                 _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CITimePickerStatics.self) { pThis in
                     try CHECKED(pThis.pointee.lpVtbl.pointee.get_SelectedTimeProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+    }
+
+}
+// MARK: - TimePickerFlyout
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.timepickerflyout)
+@MainActor
+public final class TimePickerFlyout : WinUI.PickerFlyoutBase, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.ITimePickerFlyout
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CITimePickerFlyout
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi: fromAbi)
+    }
+
+    private static nonisolated let _defaultFactory: WindowsFoundation.IActivationFactory = try! RoGetActivationFactory("Microsoft.UI.Xaml.Controls.TimePickerFlyout")
+    nonisolated override public init() {
+        super.init(fromAbi: try! Self._defaultFactory.ActivateInstance())
+    }
+
+    private static nonisolated let _ITimePickerFlyoutStatics: __ABI_Microsoft_UI_Xaml_Controls.ITimePickerFlyoutStatics = try! RoGetActivationFactory("Microsoft.UI.Xaml.Controls.TimePickerFlyout")
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.timepickerflyout.clockidentifierproperty)
+    public static var clockIdentifierProperty : WinUI.DependencyProperty! {
+        get { try! _ITimePickerFlyoutStatics.get_ClockIdentifierProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.timepickerflyout.minuteincrementproperty)
+    public static var minuteIncrementProperty : WinUI.DependencyProperty! {
+        get { try! _ITimePickerFlyoutStatics.get_MinuteIncrementProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.timepickerflyout.timeproperty)
+    public static var timeProperty : WinUI.DependencyProperty! {
+        get { try! _ITimePickerFlyoutStatics.get_TimeProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.timepickerflyout.showatasync)
+    public func showAtAsync(_ target: WinUI.FrameworkElement!) throws -> WindowsFoundation.AnyIAsyncOperation<WindowsFoundation.TimeSpan?>! {
+        try _default.ShowAtAsync(target)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.timepickerflyout.clockidentifier)
+    public var clockIdentifier : String {
+        get { try! _default.get_ClockIdentifier() }
+        set { try! _default.put_ClockIdentifier(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.timepickerflyout.minuteincrement)
+    public var minuteIncrement : Int32 {
+        get { try! _default.get_MinuteIncrement() }
+        set { try! _default.put_MinuteIncrement(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.timepickerflyout.time)
+    public var time : WindowsFoundation.TimeSpan {
+        get { try! _default.get_Time() }
+        set { try! _default.put_Time(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.timepickerflyout.timepicked)
+    public lazy var timePicked : Event<TypedEventHandler<TimePickerFlyout?, TimePickedEventArgs?>> = {
+      .init(
+        add: { [weak self] handler in
+          try! MainActor.assumeIsolated {
+            guard let this = self?._default else { return .init() }
+            return try this.add_TimePicked(handler)
+          }
+        },
+        remove: { [weak self] token in
+          try? MainActor.assumeIsolated {
+            try self?._default.remove_TimePicked(token)
+          }
+        }
+      )
+    }()
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - TimePickerFlyout Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Controls {
+    public enum TimePickerFlyoutBridge: AbiBridge {
+        public typealias SwiftProjection = TimePickerFlyout
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CITimePickerFlyout
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CControls_CITimePickerFlyout>?) -> TimePickerFlyout? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class TimePickerFlyoutMaker: MakeFromAbi {
+    public typealias SwiftType = TimePickerFlyout
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return TimePickerFlyout(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Controls {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CITimePickerFlyout: WindowsFoundation.IID = .init(
+        Data1: 0x479799DC, Data2: 0x700A, Data3: 0x5A9C, Data4: ( 0xBA,0x0B,0x9A,0xB2,0x58,0x7E,0xD2,0xE8 ) // 479799DC-700A-5A9C-BA0B-9AB2587ED2E8
+    ) 
+
+    public class ITimePickerFlyout: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CITimePickerFlyout }
+
+        public func get_ClockIdentifier() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CITimePickerFlyout.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_ClockIdentifier(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func put_ClockIdentifier(_ value: String) throws {
+            let _value = try! HString(value)
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CITimePickerFlyout.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_ClockIdentifier(pThis, _value.get()))
+            }
+        }
+
+        public func get_Time() throws -> WindowsFoundation.TimeSpan {
+            var value: __x_ABI_CWindows_CFoundation_CTimeSpan = .init()
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CITimePickerFlyout.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Time(pThis, &value))
+            }
+            return .from(abi: value)
+        }
+
+        public func put_Time(_ value: WindowsFoundation.TimeSpan) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CITimePickerFlyout.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_Time(pThis, .from(swift: value)))
+            }
+        }
+
+        public func get_MinuteIncrement() throws -> Int32 {
+            var value: INT32 = 0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CITimePickerFlyout.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_MinuteIncrement(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_MinuteIncrement(_ value: Int32) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CITimePickerFlyout.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_MinuteIncrement(pThis, value))
+            }
+        }
+
+        public func add_TimePicked(_ handler: TypedEventHandler<WinUI.TimePickerFlyout?, WinUI.TimePickedEventArgs?>?) throws -> EventRegistrationToken {
+            var token: EventRegistrationToken = .init()
+            let handlerWrapper = WinUI.__x_ABI_C__FITypedEventHandler_2___x_ABI_CMicrosoft__CUI__CXaml__CControls__CTimePickerFlyout___x_ABI_CMicrosoft__CUI__CXaml__CControls__CTimePickedEventArgsWrapper(handler)
+            let _handler = try! handlerWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CITimePickerFlyout.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.add_TimePicked(pThis, _handler, &token))
+            }
+            return token
+        }
+
+        public func remove_TimePicked(_ token: EventRegistrationToken) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CITimePickerFlyout.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.remove_TimePicked(pThis, token))
+            }
+        }
+
+        public func ShowAtAsync(_ target: WinUI.FrameworkElement?) throws -> WindowsFoundation.AnyIAsyncOperation<WindowsFoundation.TimeSpan?>? {
+            let (operation) = try ComPtrs.initialize { operationAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CITimePickerFlyout.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.ShowAtAsync(pThis, RawPointer(target), &operationAbi))
+                }
+            }
+            return WinUI.__x_ABI_C__FIAsyncOperation_1___x_ABI_C__FIReference_1___x_ABI_CWindows__CFoundation__CTimeSpanWrapper.unwrapFrom(abi: operation)
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CITimePickerFlyoutStatics: WindowsFoundation.IID = .init(
+        Data1: 0x085A6A2D, Data2: 0x68F4, Data3: 0x5D4E, Data4: ( 0xB8,0x9C,0x47,0xCC,0x0D,0xD5,0x20,0xA8 ) // 085A6A2D-68F4-5D4E-B89C-47CC0DD520A8
+    ) 
+
+    public class ITimePickerFlyoutStatics: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CITimePickerFlyoutStatics }
+
+        public func get_ClockIdentifierProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CITimePickerFlyoutStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_ClockIdentifierProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_TimeProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CITimePickerFlyoutStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_TimeProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_MinuteIncrementProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CITimePickerFlyoutStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_MinuteIncrementProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+    }
+
+}
+// MARK: - TimePickerFlyoutPresenter
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.timepickerflyoutpresenter)
+@MainActor
+public final class TimePickerFlyoutPresenter : WinUI.Control, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.ITimePickerFlyoutPresenter
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CITimePickerFlyoutPresenter
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi: fromAbi)
+    }
+
+    private static nonisolated let _ITimePickerFlyoutPresenterStatics: __ABI_Microsoft_UI_Xaml_Controls.ITimePickerFlyoutPresenterStatics = try! RoGetActivationFactory("Microsoft.UI.Xaml.Controls.TimePickerFlyoutPresenter")
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.timepickerflyoutpresenter.isdefaultshadowenabledproperty)
+    public static var isDefaultShadowEnabledProperty : WinUI.DependencyProperty! {
+        get { try! _ITimePickerFlyoutPresenterStatics.get_IsDefaultShadowEnabledProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.timepickerflyoutpresenter.isdefaultshadowenabled)
+    public var isDefaultShadowEnabled : Bool {
+        get { try! _default.get_IsDefaultShadowEnabled() }
+        set { try! _default.put_IsDefaultShadowEnabled(newValue) }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - TimePickerFlyoutPresenter Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Controls {
+    public enum TimePickerFlyoutPresenterBridge: AbiBridge {
+        public typealias SwiftProjection = TimePickerFlyoutPresenter
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CITimePickerFlyoutPresenter
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CControls_CITimePickerFlyoutPresenter>?) -> TimePickerFlyoutPresenter? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class TimePickerFlyoutPresenterMaker: MakeFromAbi {
+    public typealias SwiftType = TimePickerFlyoutPresenter
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return TimePickerFlyoutPresenter(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Controls {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CITimePickerFlyoutPresenter: WindowsFoundation.IID = .init(
+        Data1: 0xA7439B37, Data2: 0x7A77, Data3: 0x5AEB, Data4: ( 0x80,0x6B,0xBC,0x72,0x60,0x05,0xDE,0x20 ) // A7439B37-7A77-5AEB-806B-BC726005DE20
+    ) 
+
+    public class ITimePickerFlyoutPresenter: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CITimePickerFlyoutPresenter }
+
+        public func get_IsDefaultShadowEnabled() throws -> Bool {
+            var value: boolean = 0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CITimePickerFlyoutPresenter.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_IsDefaultShadowEnabled(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func put_IsDefaultShadowEnabled(_ value: Bool) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CITimePickerFlyoutPresenter.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_IsDefaultShadowEnabled(pThis, .init(from: value)))
+            }
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CITimePickerFlyoutPresenterStatics: WindowsFoundation.IID = .init(
+        Data1: 0x0CD9D57D, Data2: 0x970F, Data3: 0x5DF3, Data4: ( 0xB2,0xAF,0x49,0xCF,0xF4,0x89,0x67,0x5E ) // 0CD9D57D-970F-5DF3-B2AF-49CFF489675E
+    ) 
+
+    public class ITimePickerFlyoutPresenterStatics: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CITimePickerFlyoutPresenterStatics }
+
+        public func get_IsDefaultShadowEnabledProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CITimePickerFlyoutPresenterStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_IsDefaultShadowEnabledProperty(pThis, &valueAbi))
                 }
             }
             return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
@@ -75215,6 +87030,117 @@ extension __ABI_Microsoft_UI_Xaml_Controls {
                 }
             }
             return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+    }
+
+}
+// MARK: - TitleBarAutomationPeer
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.titlebarautomationpeer)
+@MainActor
+open class TitleBarAutomationPeer : WinUI.FrameworkElementAutomationPeer, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.ITitleBarAutomationPeer
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CITitleBarAutomationPeer
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override open func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi: fromAbi)
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init<Composable: ComposableImpl>(
+        composing: Composable.Type,
+        _ createCallback: (UnsealedWinRTClassWrapper<Composable>?, inout WindowsFoundation.IInspectable?) -> Composable.Default.SwiftABI)
+    {
+        super.init(composing: composing, createCallback)
+    }
+    nonisolated override open func queryInterface(_ iid: WindowsFoundation.IID) -> IUnknownRef? {
+        return super.queryInterface(iid)
+    }
+    private static nonisolated(unsafe) var _ITitleBarAutomationPeerFactory : __ABI_Microsoft_UI_Xaml_Controls.ITitleBarAutomationPeerFactory =  try! RoGetActivationFactory("Microsoft.UI.Xaml.Controls.TitleBarAutomationPeer")
+
+    nonisolated public init(_ owner: TitleBar!) {
+        super.init(composing: __IMPL_Microsoft_UI_Xaml_Controls.TitleBarAutomationPeerBridge.Composable.self) { baseInterface, innerInterface in 
+            try! Self._ITitleBarAutomationPeerFactory.CreateInstance(owner, baseInterface, &innerInterface)
+        }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - TitleBarAutomationPeer Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Controls {
+    public enum TitleBarAutomationPeerBridge: ComposableBridge {
+        public typealias SwiftProjection = TitleBarAutomationPeer
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CITitleBarAutomationPeer
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CControls_CITitleBarAutomationPeer>?) -> TitleBarAutomationPeer? {
+            guard let abi = abi else { return nil }
+            return UnsealedWinRTClassWrapper<Composable>.unwrapFrom(base: abi)
+        }
+        public enum IAutomationPeerOverrides : ComposableImpl {
+            public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CAutomation_CPeers_CIAutomationPeerOverrides
+            public typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Automation_Peers.IAutomationPeerOverrides
+            public typealias Class = TitleBarAutomationPeer
+            public typealias SwiftProjection = WinRTClassWeakReference<Class>
+            public enum Default : AbiInterface {
+                public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CITitleBarAutomationPeer
+                public typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.ITitleBarAutomationPeer
+            }
+        }
+        @_spi(WinRTInternal)
+        public typealias Composable = IAutomationPeerOverrides
+    }
+
+}
+@_spi(WinRTInternal)
+public class TitleBarAutomationPeerMaker: MakeFromAbi {
+    public typealias SwiftType = TitleBarAutomationPeer
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return TitleBarAutomationPeer(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Controls {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CITitleBarAutomationPeer: WindowsFoundation.IID = .init(
+        Data1: 0x945F8144, Data2: 0x68F1, Data3: 0x5731, Data4: ( 0xB8,0x50,0x3D,0x0E,0x66,0x46,0x99,0xEA ) // 945F8144-68F1-5731-B850-3D0E664699EA
+    ) 
+
+    public class ITitleBarAutomationPeer: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CITitleBarAutomationPeer }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CITitleBarAutomationPeerFactory: WindowsFoundation.IID = .init(
+        Data1: 0xFD01DFD8, Data2: 0x41FF, Data3: 0x5A4F, Data4: ( 0x96,0xAB,0xC5,0x08,0x22,0x62,0xAE,0xCD ) // FD01DFD8-41FF-5A4F-96AB-C5082262AECD
+    ) 
+
+    public class ITitleBarAutomationPeerFactory: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CITitleBarAutomationPeerFactory }
+
+        public func CreateInstance(_ owner: WinUI.TitleBar?, _ baseInterface: UnsealedWinRTClassWrapper<__IMPL_Microsoft_UI_Xaml_Controls.TitleBarAutomationPeerBridge.Composable>?, _ innerInterface: inout WindowsFoundation.IInspectable?) throws -> ITitleBarAutomationPeer {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                let _baseInterface = baseInterface?.toIInspectableABI { $0 }
+                let (_innerInterface) = try ComPtrs.initialize { _innerInterfaceAbi in
+                    _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CITitleBarAutomationPeerFactory.self) { pThis in
+                        try CHECKED(pThis.pointee.lpVtbl.pointee.CreateInstance(pThis, RawPointer(owner), _baseInterface, &_innerInterfaceAbi, &valueAbi))
+                    }
+                }
+                innerInterface = WindowsFoundation.IInspectable(_innerInterface!)
+            }
+            return ITitleBarAutomationPeer(value!)
         }
 
     }
@@ -79328,6 +91254,495 @@ extension __ABI_Microsoft_UI_Xaml_Controls {
     }
 
 }
+// MARK: - TwoPaneView
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.twopaneview)
+@MainActor
+open class TwoPaneView : WinUI.Control, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.ITwoPaneView
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CITwoPaneView
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override open func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi: fromAbi)
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init<Composable: ComposableImpl>(
+        composing: Composable.Type,
+        _ createCallback: (UnsealedWinRTClassWrapper<Composable>?, inout WindowsFoundation.IInspectable?) -> Composable.Default.SwiftABI)
+    {
+        super.init(composing: composing, createCallback)
+    }
+    nonisolated override open func queryInterface(_ iid: WindowsFoundation.IID) -> IUnknownRef? {
+        return super.queryInterface(iid)
+    }
+    private static nonisolated(unsafe) var _ITwoPaneViewFactory : __ABI_Microsoft_UI_Xaml_Controls.ITwoPaneViewFactory =  try! RoGetActivationFactory("Microsoft.UI.Xaml.Controls.TwoPaneView")
+
+    nonisolated override public init() {
+        super.init(composing: __IMPL_Microsoft_UI_Xaml_Controls.TwoPaneViewBridge.Composable.self) { baseInterface, innerInterface in 
+            try! Self._ITwoPaneViewFactory.CreateInstance(baseInterface, &innerInterface)
+        }
+    }
+
+    private static nonisolated let _ITwoPaneViewStatics: __ABI_Microsoft_UI_Xaml_Controls.ITwoPaneViewStatics = try! RoGetActivationFactory("Microsoft.UI.Xaml.Controls.TwoPaneView")
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.twopaneview.mintallmodeheightproperty)
+    public class var minTallModeHeightProperty : WinUI.DependencyProperty! {
+        get { try! _ITwoPaneViewStatics.get_MinTallModeHeightProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.twopaneview.minwidemodewidthproperty)
+    public class var minWideModeWidthProperty : WinUI.DependencyProperty! {
+        get { try! _ITwoPaneViewStatics.get_MinWideModeWidthProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.twopaneview.modeproperty)
+    public class var modeProperty : WinUI.DependencyProperty! {
+        get { try! _ITwoPaneViewStatics.get_ModeProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.twopaneview.pane1lengthproperty)
+    public class var pane1LengthProperty : WinUI.DependencyProperty! {
+        get { try! _ITwoPaneViewStatics.get_Pane1LengthProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.twopaneview.pane1property)
+    public class var pane1Property : WinUI.DependencyProperty! {
+        get { try! _ITwoPaneViewStatics.get_Pane1Property() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.twopaneview.pane2lengthproperty)
+    public class var pane2LengthProperty : WinUI.DependencyProperty! {
+        get { try! _ITwoPaneViewStatics.get_Pane2LengthProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.twopaneview.pane2property)
+    public class var pane2Property : WinUI.DependencyProperty! {
+        get { try! _ITwoPaneViewStatics.get_Pane2Property() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.twopaneview.panepriorityproperty)
+    public class var panePriorityProperty : WinUI.DependencyProperty! {
+        get { try! _ITwoPaneViewStatics.get_PanePriorityProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.twopaneview.tallmodeconfigurationproperty)
+    public class var tallModeConfigurationProperty : WinUI.DependencyProperty! {
+        get { try! _ITwoPaneViewStatics.get_TallModeConfigurationProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.twopaneview.widemodeconfigurationproperty)
+    public class var wideModeConfigurationProperty : WinUI.DependencyProperty! {
+        get { try! _ITwoPaneViewStatics.get_WideModeConfigurationProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.twopaneview.mintallmodeheight)
+    public var minTallModeHeight : Double {
+        get { try! _default.get_MinTallModeHeight() }
+        set { try! _default.put_MinTallModeHeight(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.twopaneview.minwidemodewidth)
+    public var minWideModeWidth : Double {
+        get { try! _default.get_MinWideModeWidth() }
+        set { try! _default.put_MinWideModeWidth(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.twopaneview.mode)
+    public var mode : TwoPaneViewMode {
+        get { try! _default.get_Mode() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.twopaneview.pane1)
+    public var pane1 : WinUI.UIElement! {
+        get { try! _default.get_Pane1() }
+        set { try! _default.put_Pane1(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.twopaneview.pane1length)
+    public var pane1Length : WinUI.GridLength {
+        get { try! _default.get_Pane1Length() }
+        set { try! _default.put_Pane1Length(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.twopaneview.pane2)
+    public var pane2 : WinUI.UIElement! {
+        get { try! _default.get_Pane2() }
+        set { try! _default.put_Pane2(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.twopaneview.pane2length)
+    public var pane2Length : WinUI.GridLength {
+        get { try! _default.get_Pane2Length() }
+        set { try! _default.put_Pane2Length(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.twopaneview.panepriority)
+    public var panePriority : TwoPaneViewPriority {
+        get { try! _default.get_PanePriority() }
+        set { try! _default.put_PanePriority(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.twopaneview.tallmodeconfiguration)
+    public var tallModeConfiguration : TwoPaneViewTallModeConfiguration {
+        get { try! _default.get_TallModeConfiguration() }
+        set { try! _default.put_TallModeConfiguration(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.twopaneview.widemodeconfiguration)
+    public var wideModeConfiguration : TwoPaneViewWideModeConfiguration {
+        get { try! _default.get_WideModeConfiguration() }
+        set { try! _default.put_WideModeConfiguration(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.twopaneview.modechanged)
+    public lazy var modeChanged : Event<TypedEventHandler<TwoPaneView?, Any?>> = {
+      .init(
+        add: { [weak self] handler in
+          try! MainActor.assumeIsolated {
+            guard let this = self?._default else { return .init() }
+            return try this.add_ModeChanged(handler)
+          }
+        },
+        remove: { [weak self] token in
+          try? MainActor.assumeIsolated {
+            try self?._default.remove_ModeChanged(token)
+          }
+        }
+      )
+    }()
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - TwoPaneView Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Controls {
+    public enum TwoPaneViewBridge: ComposableBridge {
+        public typealias SwiftProjection = TwoPaneView
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CITwoPaneView
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CControls_CITwoPaneView>?) -> TwoPaneView? {
+            guard let abi = abi else { return nil }
+            return UnsealedWinRTClassWrapper<Composable>.unwrapFrom(base: abi)
+        }
+        public enum IControlOverrides : ComposableImpl {
+            public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIControlOverrides
+            public typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IControlOverrides
+            public typealias Class = TwoPaneView
+            public typealias SwiftProjection = WinRTClassWeakReference<Class>
+            public enum Default : AbiInterface {
+                public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CITwoPaneView
+                public typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.ITwoPaneView
+            }
+        }
+        @_spi(WinRTInternal)
+        public typealias Composable = IControlOverrides
+    }
+
+}
+@_spi(WinRTInternal)
+public class TwoPaneViewMaker: MakeFromAbi {
+    public typealias SwiftType = TwoPaneView
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return TwoPaneView(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Controls {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CITwoPaneView: WindowsFoundation.IID = .init(
+        Data1: 0x8D2E56D9, Data2: 0xC333, Data3: 0x5F15, Data4: ( 0x81,0xD1,0xB8,0xB2,0x7E,0x07,0x65,0x22 ) // 8D2E56D9-C333-5F15-81D1-B8B27E076522
+    ) 
+
+    public class ITwoPaneView: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CITwoPaneView }
+
+        public func get_Pane1() throws -> WinUI.UIElement? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CITwoPaneView.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_Pane1(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.UIElementBridge.from(abi: value)
+        }
+
+        public func put_Pane1(_ value: WinUI.UIElement?) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CITwoPaneView.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_Pane1(pThis, RawPointer(value)))
+            }
+        }
+
+        public func get_Pane2() throws -> WinUI.UIElement? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CITwoPaneView.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_Pane2(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.UIElementBridge.from(abi: value)
+        }
+
+        public func put_Pane2(_ value: WinUI.UIElement?) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CITwoPaneView.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_Pane2(pThis, RawPointer(value)))
+            }
+        }
+
+        public func get_Pane1Length() throws -> WinUI.GridLength {
+            var value: __x_ABI_CMicrosoft_CUI_CXaml_CGridLength = .init()
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CITwoPaneView.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Pane1Length(pThis, &value))
+            }
+            return .from(abi: value)
+        }
+
+        public func put_Pane1Length(_ value: WinUI.GridLength) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CITwoPaneView.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_Pane1Length(pThis, .from(swift: value)))
+            }
+        }
+
+        public func get_Pane2Length() throws -> WinUI.GridLength {
+            var value: __x_ABI_CMicrosoft_CUI_CXaml_CGridLength = .init()
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CITwoPaneView.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Pane2Length(pThis, &value))
+            }
+            return .from(abi: value)
+        }
+
+        public func put_Pane2Length(_ value: WinUI.GridLength) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CITwoPaneView.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_Pane2Length(pThis, .from(swift: value)))
+            }
+        }
+
+        public func get_PanePriority() throws -> WinUI.TwoPaneViewPriority {
+            var value: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CTwoPaneViewPriority = .init(0)
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CITwoPaneView.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_PanePriority(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_PanePriority(_ value: WinUI.TwoPaneViewPriority) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CITwoPaneView.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_PanePriority(pThis, value))
+            }
+        }
+
+        public func get_Mode() throws -> WinUI.TwoPaneViewMode {
+            var value: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CTwoPaneViewMode = .init(0)
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CITwoPaneView.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Mode(pThis, &value))
+            }
+            return value
+        }
+
+        public func get_WideModeConfiguration() throws -> WinUI.TwoPaneViewWideModeConfiguration {
+            var value: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CTwoPaneViewWideModeConfiguration = .init(0)
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CITwoPaneView.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_WideModeConfiguration(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_WideModeConfiguration(_ value: WinUI.TwoPaneViewWideModeConfiguration) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CITwoPaneView.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_WideModeConfiguration(pThis, value))
+            }
+        }
+
+        public func get_TallModeConfiguration() throws -> WinUI.TwoPaneViewTallModeConfiguration {
+            var value: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CTwoPaneViewTallModeConfiguration = .init(0)
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CITwoPaneView.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_TallModeConfiguration(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_TallModeConfiguration(_ value: WinUI.TwoPaneViewTallModeConfiguration) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CITwoPaneView.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_TallModeConfiguration(pThis, value))
+            }
+        }
+
+        public func get_MinWideModeWidth() throws -> Double {
+            var value: DOUBLE = 0.0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CITwoPaneView.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_MinWideModeWidth(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_MinWideModeWidth(_ value: Double) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CITwoPaneView.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_MinWideModeWidth(pThis, value))
+            }
+        }
+
+        public func get_MinTallModeHeight() throws -> Double {
+            var value: DOUBLE = 0.0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CITwoPaneView.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_MinTallModeHeight(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_MinTallModeHeight(_ value: Double) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CITwoPaneView.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_MinTallModeHeight(pThis, value))
+            }
+        }
+
+        public func add_ModeChanged(_ handler: TypedEventHandler<WinUI.TwoPaneView?, Any?>?) throws -> EventRegistrationToken {
+            var token: EventRegistrationToken = .init()
+            let handlerWrapper = WinUI.__x_ABI_C__FITypedEventHandler_2___x_ABI_CMicrosoft__CUI__CXaml__CControls__CTwoPaneView_IInspectableWrapper(handler)
+            let _handler = try! handlerWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CITwoPaneView.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.add_ModeChanged(pThis, _handler, &token))
+            }
+            return token
+        }
+
+        public func remove_ModeChanged(_ token: EventRegistrationToken) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CITwoPaneView.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.remove_ModeChanged(pThis, token))
+            }
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CITwoPaneViewFactory: WindowsFoundation.IID = .init(
+        Data1: 0x0F1AF0CD, Data2: 0xF3DC, Data3: 0x52F6, Data4: ( 0xB6,0x32,0x39,0x67,0x42,0x53,0x32,0x31 ) // 0F1AF0CD-F3DC-52F6-B632-396742533231
+    ) 
+
+    public class ITwoPaneViewFactory: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CITwoPaneViewFactory }
+
+        public func CreateInstance(_ baseInterface: UnsealedWinRTClassWrapper<__IMPL_Microsoft_UI_Xaml_Controls.TwoPaneViewBridge.Composable>?, _ innerInterface: inout WindowsFoundation.IInspectable?) throws -> ITwoPaneView {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                let _baseInterface = baseInterface?.toIInspectableABI { $0 }
+                let (_innerInterface) = try ComPtrs.initialize { _innerInterfaceAbi in
+                    _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CITwoPaneViewFactory.self) { pThis in
+                        try CHECKED(pThis.pointee.lpVtbl.pointee.CreateInstance(pThis, _baseInterface, &_innerInterfaceAbi, &valueAbi))
+                    }
+                }
+                innerInterface = WindowsFoundation.IInspectable(_innerInterface!)
+            }
+            return ITwoPaneView(value!)
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CITwoPaneViewStatics: WindowsFoundation.IID = .init(
+        Data1: 0x4FBD51C3, Data2: 0xCEE6, Data3: 0x58DE, Data4: ( 0xA5,0xE4,0x99,0xAB,0xAD,0x87,0x30,0x16 ) // 4FBD51C3-CEE6-58DE-A5E4-99ABAD873016
+    ) 
+
+    public class ITwoPaneViewStatics: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CITwoPaneViewStatics }
+
+        public func get_Pane1Property() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CITwoPaneViewStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_Pane1Property(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_Pane2Property() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CITwoPaneViewStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_Pane2Property(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_Pane1LengthProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CITwoPaneViewStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_Pane1LengthProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_Pane2LengthProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CITwoPaneViewStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_Pane2LengthProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_PanePriorityProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CITwoPaneViewStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_PanePriorityProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_ModeProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CITwoPaneViewStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_ModeProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_WideModeConfigurationProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CITwoPaneViewStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_WideModeConfigurationProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_TallModeConfigurationProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CITwoPaneViewStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_TallModeConfigurationProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_MinWideModeWidthProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CITwoPaneViewStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_MinWideModeWidthProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_MinTallModeHeightProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CITwoPaneViewStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_MinTallModeHeightProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+    }
+
+}
 // MARK: - UIElementCollection
 
 /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.uielementcollection)
@@ -81694,6 +94109,261 @@ extension ComposableImpl where CABI == __x_ABI_CMicrosoft_CUI_CXaml_CControls_CI
         return .init(lpVtbl: vtblPtr)
     }
 }
+// MARK: - VirtualizingStackPanel
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.virtualizingstackpanel)
+@MainActor
+public final class VirtualizingStackPanel : WinUI.OrientedVirtualizingPanel, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IVirtualizingStackPanel
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIVirtualizingStackPanel
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi: fromAbi)
+    }
+
+    private static nonisolated let _defaultFactory: WindowsFoundation.IActivationFactory = try! RoGetActivationFactory("Microsoft.UI.Xaml.Controls.VirtualizingStackPanel")
+    nonisolated public init() {
+        super.init(fromAbi: try! Self._defaultFactory.ActivateInstance())
+    }
+
+    private static nonisolated let _IVirtualizingStackPanelStatics: __ABI_Microsoft_UI_Xaml_Controls.IVirtualizingStackPanelStatics = try! RoGetActivationFactory("Microsoft.UI.Xaml.Controls.VirtualizingStackPanel")
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.virtualizingstackpanel.getvirtualizationmode)
+    public static func getVirtualizationMode(_ element: WinUI.DependencyObject!) throws -> VirtualizationMode {
+        return try _IVirtualizingStackPanelStatics.GetVirtualizationMode(element)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.virtualizingstackpanel.setvirtualizationmode)
+    public static func setVirtualizationMode(_ element: WinUI.DependencyObject!, _ value: VirtualizationMode) throws {
+        try _IVirtualizingStackPanelStatics.SetVirtualizationMode(element, value)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.virtualizingstackpanel.getisvirtualizing)
+    public static func getIsVirtualizing(_ o: WinUI.DependencyObject!) throws -> Bool {
+        return try _IVirtualizingStackPanelStatics.GetIsVirtualizing(o)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.virtualizingstackpanel.arescrollsnappointsregularproperty)
+    public static var areScrollSnapPointsRegularProperty : WinUI.DependencyProperty! {
+        get { try! _IVirtualizingStackPanelStatics.get_AreScrollSnapPointsRegularProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.virtualizingstackpanel.isvirtualizingproperty)
+    public static var isVirtualizingProperty : WinUI.DependencyProperty! {
+        get { try! _IVirtualizingStackPanelStatics.get_IsVirtualizingProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.virtualizingstackpanel.orientationproperty)
+    public static var orientationProperty : WinUI.DependencyProperty! {
+        get { try! _IVirtualizingStackPanelStatics.get_OrientationProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.virtualizingstackpanel.virtualizationmodeproperty)
+    public static var virtualizationModeProperty : WinUI.DependencyProperty! {
+        get { try! _IVirtualizingStackPanelStatics.get_VirtualizationModeProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.virtualizingstackpanel.arescrollsnappointsregular)
+    public var areScrollSnapPointsRegular : Bool {
+        get { try! _default.get_AreScrollSnapPointsRegular() }
+        set { try! _default.put_AreScrollSnapPointsRegular(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.virtualizingstackpanel.orientation)
+    public var orientation : Orientation {
+        get { try! _default.get_Orientation() }
+        set { try! _default.put_Orientation(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.virtualizingstackpanel.cleanupvirtualizeditemevent)
+    public lazy var cleanUpVirtualizedItemEvent : Event<CleanUpVirtualizedItemEventHandler> = {
+      .init(
+        add: { [weak self] handler in
+          try! MainActor.assumeIsolated {
+            guard let this = self?._default else { return .init() }
+            return try this.add_CleanUpVirtualizedItemEvent(handler)
+          }
+        },
+        remove: { [weak self] token in
+          try? MainActor.assumeIsolated {
+            try self?._default.remove_CleanUpVirtualizedItemEvent(token)
+          }
+        }
+      )
+    }()
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - VirtualizingStackPanel Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Controls {
+    public enum VirtualizingStackPanelBridge: AbiBridge {
+        public typealias SwiftProjection = VirtualizingStackPanel
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIVirtualizingStackPanel
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CControls_CIVirtualizingStackPanel>?) -> VirtualizingStackPanel? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class VirtualizingStackPanelMaker: MakeFromAbi {
+    public typealias SwiftType = VirtualizingStackPanel
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return VirtualizingStackPanel(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Controls {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIVirtualizingStackPanel: WindowsFoundation.IID = .init(
+        Data1: 0x7D6103DC, Data2: 0x2427, Data3: 0x5576, Data4: ( 0x9A,0x69,0xBF,0x53,0xE2,0xD7,0x18,0x0B ) // 7D6103DC-2427-5576-9A69-BF53E2D7180B
+    ) 
+
+    public class IVirtualizingStackPanel: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIVirtualizingStackPanel }
+
+        public func get_AreScrollSnapPointsRegular() throws -> Bool {
+            var value: boolean = 0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIVirtualizingStackPanel.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_AreScrollSnapPointsRegular(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func put_AreScrollSnapPointsRegular(_ value: Bool) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIVirtualizingStackPanel.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_AreScrollSnapPointsRegular(pThis, .init(from: value)))
+            }
+        }
+
+        public func get_Orientation() throws -> WinUI.Orientation {
+            var value: __x_ABI_CMicrosoft_CUI_CXaml_CControls_COrientation = .init(0)
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIVirtualizingStackPanel.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Orientation(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_Orientation(_ value: WinUI.Orientation) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIVirtualizingStackPanel.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_Orientation(pThis, value))
+            }
+        }
+
+        public func add_CleanUpVirtualizedItemEvent(_ handler: WinUI.CleanUpVirtualizedItemEventHandler?) throws -> EventRegistrationToken {
+            var token: EventRegistrationToken = .init()
+            let handlerWrapper = __ABI_Microsoft_UI_Xaml_Controls.CleanUpVirtualizedItemEventHandlerWrapper(handler)
+            let _handler = try! handlerWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIVirtualizingStackPanel.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.add_CleanUpVirtualizedItemEvent(pThis, _handler, &token))
+            }
+            return token
+        }
+
+        public func remove_CleanUpVirtualizedItemEvent(_ token: EventRegistrationToken) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIVirtualizingStackPanel.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.remove_CleanUpVirtualizedItemEvent(pThis, token))
+            }
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIVirtualizingStackPanelOverrides: WindowsFoundation.IID = .init(
+        Data1: 0x8FEE3E46, Data2: 0x6E2F, Data3: 0x5C0A, Data4: ( 0x9A,0x3B,0xC0,0xB6,0x59,0x81,0x88,0x01 ) // 8FEE3E46-6E2F-5C0A-9A3B-C0B659818801
+    ) 
+
+    public class IVirtualizingStackPanelOverrides: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIVirtualizingStackPanelOverrides }
+
+        public func OnCleanUpVirtualizedItem(_ e: WinUI.CleanUpVirtualizedItemEventArgs?) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIVirtualizingStackPanelOverrides.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.OnCleanUpVirtualizedItem(pThis, RawPointer(e)))
+            }
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIVirtualizingStackPanelStatics: WindowsFoundation.IID = .init(
+        Data1: 0x731CC881, Data2: 0xA71A, Data3: 0x5AF9, Data4: ( 0x98,0x5E,0x1E,0xDE,0x3D,0x88,0xC2,0x74 ) // 731CC881-A71A-5AF9-985E-1EDE3D88C274
+    ) 
+
+    public class IVirtualizingStackPanelStatics: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIVirtualizingStackPanelStatics }
+
+        public func get_AreScrollSnapPointsRegularProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIVirtualizingStackPanelStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_AreScrollSnapPointsRegularProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_OrientationProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIVirtualizingStackPanelStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_OrientationProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_VirtualizationModeProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIVirtualizingStackPanelStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_VirtualizationModeProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func GetVirtualizationMode(_ element: WinUI.DependencyObject?) throws -> WinUI.VirtualizationMode {
+            var result: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CVirtualizationMode = .init(0)
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIVirtualizingStackPanelStatics.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.GetVirtualizationMode(pThis, RawPointer(element), &result))
+            }
+            return result
+        }
+
+        public func SetVirtualizationMode(_ element: WinUI.DependencyObject?, _ value: WinUI.VirtualizationMode) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIVirtualizingStackPanelStatics.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.SetVirtualizationMode(pThis, RawPointer(element), value))
+            }
+        }
+
+        public func get_IsVirtualizingProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIVirtualizingStackPanelStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_IsVirtualizingProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func GetIsVirtualizing(_ o: WinUI.DependencyObject?) throws -> Bool {
+            var result: boolean = 0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIVirtualizingStackPanelStatics.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.GetIsVirtualizing(pThis, RawPointer(o), &result))
+            }
+            return .init(from: result)
+        }
+
+    }
+
+}
 // MARK: - WebView2
 
 /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.webview2)
@@ -82247,6 +94917,284 @@ extension __ABI_Microsoft_UI_Xaml_Controls {
             let (value) = try ComPtrs.initialize { valueAbi in
                 _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIWebView2Statics.self) { pThis in
                     try CHECKED(pThis.pointee.lpVtbl.pointee.get_DefaultBackgroundColorProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+    }
+
+}
+// MARK: - WrapGrid
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.wrapgrid)
+@MainActor
+public final class WrapGrid : WinUI.OrientedVirtualizingPanel, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Controls.IWrapGrid
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIWrapGrid
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi: fromAbi)
+    }
+
+    private static nonisolated let _defaultFactory: WindowsFoundation.IActivationFactory = try! RoGetActivationFactory("Microsoft.UI.Xaml.Controls.WrapGrid")
+    nonisolated public init() {
+        super.init(fromAbi: try! Self._defaultFactory.ActivateInstance())
+    }
+
+    private static nonisolated let _IWrapGridStatics: __ABI_Microsoft_UI_Xaml_Controls.IWrapGridStatics = try! RoGetActivationFactory("Microsoft.UI.Xaml.Controls.WrapGrid")
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.wrapgrid.horizontalchildrenalignmentproperty)
+    public static var horizontalChildrenAlignmentProperty : WinUI.DependencyProperty! {
+        get { try! _IWrapGridStatics.get_HorizontalChildrenAlignmentProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.wrapgrid.itemheightproperty)
+    public static var itemHeightProperty : WinUI.DependencyProperty! {
+        get { try! _IWrapGridStatics.get_ItemHeightProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.wrapgrid.itemwidthproperty)
+    public static var itemWidthProperty : WinUI.DependencyProperty! {
+        get { try! _IWrapGridStatics.get_ItemWidthProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.wrapgrid.maximumrowsorcolumnsproperty)
+    public static var maximumRowsOrColumnsProperty : WinUI.DependencyProperty! {
+        get { try! _IWrapGridStatics.get_MaximumRowsOrColumnsProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.wrapgrid.orientationproperty)
+    public static var orientationProperty : WinUI.DependencyProperty! {
+        get { try! _IWrapGridStatics.get_OrientationProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.wrapgrid.verticalchildrenalignmentproperty)
+    public static var verticalChildrenAlignmentProperty : WinUI.DependencyProperty! {
+        get { try! _IWrapGridStatics.get_VerticalChildrenAlignmentProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.wrapgrid.horizontalchildrenalignment)
+    public var horizontalChildrenAlignment : WinUI.HorizontalAlignment {
+        get { try! _default.get_HorizontalChildrenAlignment() }
+        set { try! _default.put_HorizontalChildrenAlignment(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.wrapgrid.itemheight)
+    public var itemHeight : Double {
+        get { try! _default.get_ItemHeight() }
+        set { try! _default.put_ItemHeight(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.wrapgrid.itemwidth)
+    public var itemWidth : Double {
+        get { try! _default.get_ItemWidth() }
+        set { try! _default.put_ItemWidth(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.wrapgrid.maximumrowsorcolumns)
+    public var maximumRowsOrColumns : Int32 {
+        get { try! _default.get_MaximumRowsOrColumns() }
+        set { try! _default.put_MaximumRowsOrColumns(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.wrapgrid.orientation)
+    public var orientation : Orientation {
+        get { try! _default.get_Orientation() }
+        set { try! _default.put_Orientation(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.wrapgrid.verticalchildrenalignment)
+    public var verticalChildrenAlignment : WinUI.VerticalAlignment {
+        get { try! _default.get_VerticalChildrenAlignment() }
+        set { try! _default.put_VerticalChildrenAlignment(newValue) }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - WrapGrid Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Controls {
+    public enum WrapGridBridge: AbiBridge {
+        public typealias SwiftProjection = WrapGrid
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIWrapGrid
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CControls_CIWrapGrid>?) -> WrapGrid? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class WrapGridMaker: MakeFromAbi {
+    public typealias SwiftType = WrapGrid
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return WrapGrid(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Controls {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIWrapGrid: WindowsFoundation.IID = .init(
+        Data1: 0x2E570B6A, Data2: 0xFF97, Data3: 0x53B8, Data4: ( 0xA8,0x87,0x34,0x8F,0x59,0xEE,0x05,0x44 ) // 2E570B6A-FF97-53B8-A887-348F59EE0544
+    ) 
+
+    public class IWrapGrid: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIWrapGrid }
+
+        public func get_ItemWidth() throws -> Double {
+            var value: DOUBLE = 0.0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIWrapGrid.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_ItemWidth(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_ItemWidth(_ value: Double) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIWrapGrid.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_ItemWidth(pThis, value))
+            }
+        }
+
+        public func get_ItemHeight() throws -> Double {
+            var value: DOUBLE = 0.0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIWrapGrid.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_ItemHeight(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_ItemHeight(_ value: Double) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIWrapGrid.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_ItemHeight(pThis, value))
+            }
+        }
+
+        public func get_Orientation() throws -> WinUI.Orientation {
+            var value: __x_ABI_CMicrosoft_CUI_CXaml_CControls_COrientation = .init(0)
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIWrapGrid.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Orientation(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_Orientation(_ value: WinUI.Orientation) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIWrapGrid.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_Orientation(pThis, value))
+            }
+        }
+
+        public func get_HorizontalChildrenAlignment() throws -> WinUI.HorizontalAlignment {
+            var value: __x_ABI_CMicrosoft_CUI_CXaml_CHorizontalAlignment = .init(0)
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIWrapGrid.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_HorizontalChildrenAlignment(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_HorizontalChildrenAlignment(_ value: WinUI.HorizontalAlignment) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIWrapGrid.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_HorizontalChildrenAlignment(pThis, value))
+            }
+        }
+
+        public func get_VerticalChildrenAlignment() throws -> WinUI.VerticalAlignment {
+            var value: __x_ABI_CMicrosoft_CUI_CXaml_CVerticalAlignment = .init(0)
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIWrapGrid.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_VerticalChildrenAlignment(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_VerticalChildrenAlignment(_ value: WinUI.VerticalAlignment) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIWrapGrid.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_VerticalChildrenAlignment(pThis, value))
+            }
+        }
+
+        public func get_MaximumRowsOrColumns() throws -> Int32 {
+            var value: INT32 = 0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIWrapGrid.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_MaximumRowsOrColumns(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_MaximumRowsOrColumns(_ value: Int32) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIWrapGrid.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_MaximumRowsOrColumns(pThis, value))
+            }
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIWrapGridStatics: WindowsFoundation.IID = .init(
+        Data1: 0x2FE223A8, Data2: 0x018A, Data3: 0x5D2F, Data4: ( 0x93,0x3B,0xA7,0x56,0x9F,0x82,0x4F,0x19 ) // 2FE223A8-018A-5D2F-933B-A7569F824F19
+    ) 
+
+    public class IWrapGridStatics: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CIWrapGridStatics }
+
+        public func get_ItemWidthProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIWrapGridStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_ItemWidthProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_ItemHeightProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIWrapGridStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_ItemHeightProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_OrientationProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIWrapGridStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_OrientationProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_HorizontalChildrenAlignmentProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIWrapGridStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_HorizontalChildrenAlignmentProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_VerticalChildrenAlignmentProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIWrapGridStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_VerticalChildrenAlignmentProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_MaximumRowsOrColumnsProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CIWrapGridStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_MaximumRowsOrColumnsProperty(pThis, &valueAbi))
                 }
             }
             return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)

@@ -2936,3 +2936,166 @@ extension __ABI_Microsoft_UI_Xaml_Automation_Peers {
     }
 
 }
+// MARK: - FrameworkElementAutomationPeer
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.automation.peers.frameworkelementautomationpeer)
+@MainActor
+open class FrameworkElementAutomationPeer : WinUI.AutomationPeer, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Automation_Peers.IFrameworkElementAutomationPeer
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CAutomation_CPeers_CIFrameworkElementAutomationPeer
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override open func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi: fromAbi)
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init<Composable: ComposableImpl>(
+        composing: Composable.Type,
+        _ createCallback: (UnsealedWinRTClassWrapper<Composable>?, inout WindowsFoundation.IInspectable?) -> Composable.Default.SwiftABI)
+    {
+        super.init(composing: composing, createCallback)
+    }
+    nonisolated override open func queryInterface(_ iid: WindowsFoundation.IID) -> IUnknownRef? {
+        return super.queryInterface(iid)
+    }
+    private static nonisolated(unsafe) var _IFrameworkElementAutomationPeerFactory : __ABI_Microsoft_UI_Xaml_Automation_Peers.IFrameworkElementAutomationPeerFactory =  try! RoGetActivationFactory("Microsoft.UI.Xaml.Automation.Peers.FrameworkElementAutomationPeer")
+
+    nonisolated public init(_ owner: WinUI.FrameworkElement!) {
+        super.init(composing: __IMPL_Microsoft_UI_Xaml_Automation_Peers.FrameworkElementAutomationPeerBridge.Composable.self) { baseInterface, innerInterface in 
+            try! Self._IFrameworkElementAutomationPeerFactory.CreateInstanceWithOwner(owner, baseInterface, &innerInterface)
+        }
+    }
+
+    private static nonisolated let _IFrameworkElementAutomationPeerStatics: __ABI_Microsoft_UI_Xaml_Automation_Peers.IFrameworkElementAutomationPeerStatics = try! RoGetActivationFactory("Microsoft.UI.Xaml.Automation.Peers.FrameworkElementAutomationPeer")
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.automation.peers.frameworkelementautomationpeer.fromelement)
+    public class func fromElement(_ element: WinUI.UIElement!) throws -> AutomationPeer! {
+        return try _IFrameworkElementAutomationPeerStatics.FromElement(element)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.automation.peers.frameworkelementautomationpeer.createpeerforelement)
+    public class func createPeerForElement(_ element: WinUI.UIElement!) throws -> AutomationPeer! {
+        return try _IFrameworkElementAutomationPeerStatics.CreatePeerForElement(element)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.automation.peers.frameworkelementautomationpeer.owner)
+    public var owner : WinUI.UIElement! {
+        get { try! _default.get_Owner() }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - FrameworkElementAutomationPeer Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Automation_Peers {
+    public enum FrameworkElementAutomationPeerBridge: ComposableBridge {
+        public typealias SwiftProjection = FrameworkElementAutomationPeer
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CAutomation_CPeers_CIFrameworkElementAutomationPeer
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CAutomation_CPeers_CIFrameworkElementAutomationPeer>?) -> FrameworkElementAutomationPeer? {
+            guard let abi = abi else { return nil }
+            return UnsealedWinRTClassWrapper<Composable>.unwrapFrom(base: abi)
+        }
+        public enum IAutomationPeerOverrides : ComposableImpl {
+            public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CAutomation_CPeers_CIAutomationPeerOverrides
+            public typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Automation_Peers.IAutomationPeerOverrides
+            public typealias Class = FrameworkElementAutomationPeer
+            public typealias SwiftProjection = WinRTClassWeakReference<Class>
+            public enum Default : AbiInterface {
+                public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CAutomation_CPeers_CIFrameworkElementAutomationPeer
+                public typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Automation_Peers.IFrameworkElementAutomationPeer
+            }
+        }
+        @_spi(WinRTInternal)
+        public typealias Composable = IAutomationPeerOverrides
+    }
+
+}
+@_spi(WinRTInternal)
+public class FrameworkElementAutomationPeerMaker: MakeFromAbi {
+    public typealias SwiftType = FrameworkElementAutomationPeer
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return FrameworkElementAutomationPeer(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Automation_Peers {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CAutomation_CPeers_CIFrameworkElementAutomationPeer: WindowsFoundation.IID = .init(
+        Data1: 0x7DAB4F24, Data2: 0x605C, Data3: 0x51CB, Data4: ( 0x87,0xDB,0x3E,0xED,0x1B,0x9F,0xB3,0x7B ) // 7DAB4F24-605C-51CB-87DB-3EED1B9FB37B
+    ) 
+
+    public class IFrameworkElementAutomationPeer: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CAutomation_CPeers_CIFrameworkElementAutomationPeer }
+
+        public func get_Owner() throws -> WinUI.UIElement? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CAutomation_CPeers_CIFrameworkElementAutomationPeer.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_Owner(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.UIElementBridge.from(abi: value)
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CAutomation_CPeers_CIFrameworkElementAutomationPeerFactory: WindowsFoundation.IID = .init(
+        Data1: 0x1682C3F8, Data2: 0x238D, Data3: 0x5C7E, Data4: ( 0xA5,0xA5,0x08,0xCC,0x3C,0x10,0xAC,0x7C ) // 1682C3F8-238D-5C7E-A5A5-08CC3C10AC7C
+    ) 
+
+    public class IFrameworkElementAutomationPeerFactory: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CAutomation_CPeers_CIFrameworkElementAutomationPeerFactory }
+
+        public func CreateInstanceWithOwner(_ owner: WinUI.FrameworkElement?, _ baseInterface: UnsealedWinRTClassWrapper<__IMPL_Microsoft_UI_Xaml_Automation_Peers.FrameworkElementAutomationPeerBridge.Composable>?, _ innerInterface: inout WindowsFoundation.IInspectable?) throws -> IFrameworkElementAutomationPeer {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                let _baseInterface = baseInterface?.toIInspectableABI { $0 }
+                let (_innerInterface) = try ComPtrs.initialize { _innerInterfaceAbi in
+                    _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CAutomation_CPeers_CIFrameworkElementAutomationPeerFactory.self) { pThis in
+                        try CHECKED(pThis.pointee.lpVtbl.pointee.CreateInstanceWithOwner(pThis, RawPointer(owner), _baseInterface, &_innerInterfaceAbi, &valueAbi))
+                    }
+                }
+                innerInterface = WindowsFoundation.IInspectable(_innerInterface!)
+            }
+            return IFrameworkElementAutomationPeer(value!)
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CAutomation_CPeers_CIFrameworkElementAutomationPeerStatics: WindowsFoundation.IID = .init(
+        Data1: 0x081F6FBE, Data2: 0x6500, Data3: 0x528A, Data4: ( 0xA5,0x06,0xF5,0xA4,0xD4,0x1D,0xDF,0x6C ) // 081F6FBE-6500-528A-A506-F5A4D41DDF6C
+    ) 
+
+    public class IFrameworkElementAutomationPeerStatics: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CAutomation_CPeers_CIFrameworkElementAutomationPeerStatics }
+
+        public func FromElement(_ element: WinUI.UIElement?) throws -> WinUI.AutomationPeer? {
+            let (result) = try ComPtrs.initialize { resultAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CAutomation_CPeers_CIFrameworkElementAutomationPeerStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.FromElement(pThis, RawPointer(element), &resultAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml_Automation_Peers.AutomationPeerBridge.from(abi: result)
+        }
+
+        public func CreatePeerForElement(_ element: WinUI.UIElement?) throws -> WinUI.AutomationPeer? {
+            let (result) = try ComPtrs.initialize { resultAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CAutomation_CPeers_CIFrameworkElementAutomationPeerStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.CreatePeerForElement(pThis, RawPointer(element), &resultAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml_Automation_Peers.AutomationPeerBridge.from(abi: result)
+        }
+
+    }
+
+}
