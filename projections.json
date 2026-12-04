@@ -15,6 +15,7 @@
 
     "Microsoft.UI.Xaml.Controls",
     "Microsoft.UI.Xaml.Controls.Primitives",
+    "Microsoft.UI.Xaml.Data",
 
     "Microsoft.UI.Xaml.Documents.Bold",
     "Microsoft.UI.Xaml.Documents.Hyperlink",

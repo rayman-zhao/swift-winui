@@ -46369,6 +46369,61 @@ internal class __x_ABI_C__FIEventHandler_1___x_ABI_CMicrosoft__CUI__CXaml__CCont
         return handler
     }
 }
+private var IID___x_ABI_C__FIEventHandler_1___x_ABI_CMicrosoft__CUI__CXaml__CData__CDataErrorsChangedEventArgs: WindowsFoundation.IID {
+    .init(Data1: 0xaba7f52e, Data2: 0x2991, Data3: 0x5bcd, Data4: ( 0xbc,0xb8,0x24,0x14,0x5b,0x8f,0x26,0x49 ))// aba7f52e-2991-5bcd-bcb8-24145b8f2649
+}
+
+internal extension WinRTDelegateBridge where CABI == __x_ABI_C__FIEventHandler_1___x_ABI_CMicrosoft__CUI__CXaml__CData__CDataErrorsChangedEventArgs {
+    static func makeAbi() -> CABI {
+        let vtblPtr = withUnsafeMutablePointer(to: &WinUI.__x_ABI_C__FIEventHandler_1___x_ABI_CMicrosoft__CUI__CXaml__CData__CDataErrorsChangedEventArgsVTable) { $0 }
+        return .init(lpVtbl:vtblPtr)
+    }
+}
+
+internal nonisolated(unsafe) var __x_ABI_C__FIEventHandler_1___x_ABI_CMicrosoft__CUI__CXaml__CData__CDataErrorsChangedEventArgsVTable: __x_ABI_C__FIEventHandler_1___x_ABI_CMicrosoft__CUI__CXaml__CData__CDataErrorsChangedEventArgsVtbl = .init(
+    QueryInterface: { __x_ABI_C__FIEventHandler_1___x_ABI_CMicrosoft__CUI__CXaml__CData__CDataErrorsChangedEventArgsWrapper.queryInterface($0, $1, $2) },
+    AddRef: { __x_ABI_C__FIEventHandler_1___x_ABI_CMicrosoft__CUI__CXaml__CData__CDataErrorsChangedEventArgsWrapper.addRef($0) },
+    Release: { __x_ABI_C__FIEventHandler_1___x_ABI_CMicrosoft__CUI__CXaml__CData__CDataErrorsChangedEventArgsWrapper.release($0) },
+    Invoke: {
+        do {
+            guard let __unwrapped__instance = __x_ABI_C__FIEventHandler_1___x_ABI_CMicrosoft__CUI__CXaml__CData__CDataErrorsChangedEventArgsWrapper.tryUnwrapFrom(raw: $0) else { return E_INVALIDARG }
+            nonisolated(unsafe) let sender: Any? = __ABI_.AnyWrapper.unwrapFrom(abi: ComPtr($1))
+            let args: WinUI.DataErrorsChangedEventArgs? = __IMPL_Microsoft_UI_Xaml_Data.DataErrorsChangedEventArgsBridge.from(abi: ComPtr($2))
+            try MainActor.assumeIsolated {
+                try __unwrapped__instance(sender, args)
+            }
+            return S_OK
+        } catch { return failWith(error: error) }
+    }
+)
+typealias __x_ABI_C__FIEventHandler_1___x_ABI_CMicrosoft__CUI__CXaml__CData__CDataErrorsChangedEventArgsWrapper = InterfaceWrapperBase<WinUI.__x_ABI_C__FIEventHandler_1___x_ABI_CMicrosoft__CUI__CXaml__CData__CDataErrorsChangedEventArgsBridge>
+public class EventHandlerDataErrorsChangedEventArgs: WindowsFoundation.IUnknown, @unchecked Sendable {
+    override public class var IID: WindowsFoundation.IID { IID___x_ABI_C__FIEventHandler_1___x_ABI_CMicrosoft__CUI__CXaml__CData__CDataErrorsChangedEventArgs }
+
+    open func Invoke(_ sender: Any?, _ args: WinUI.DataErrorsChangedEventArgs?) throws {
+        let senderWrapper = __ABI_.AnyWrapper(sender)
+        let _sender = try! senderWrapper?.toABI { $0 }
+        _ = try perform(as: __x_ABI_C__FIEventHandler_1___x_ABI_CMicrosoft__CUI__CXaml__CData__CDataErrorsChangedEventArgs.self) { pThis in
+            try CHECKED(pThis.pointee.lpVtbl.pointee.Invoke(pThis, _sender, RawPointer(args)))
+        }
+    }
+
+}
+
+internal class __x_ABI_C__FIEventHandler_1___x_ABI_CMicrosoft__CUI__CXaml__CData__CDataErrorsChangedEventArgsBridge : WinRTDelegateBridge {
+    internal typealias Handler = EventHandler<DataErrorsChangedEventArgs?>
+    internal typealias CABI = __x_ABI_C__FIEventHandler_1___x_ABI_CMicrosoft__CUI__CXaml__CData__CDataErrorsChangedEventArgs
+    internal typealias SwiftABI = WinUI.EventHandlerDataErrorsChangedEventArgs
+
+    internal static func from(abi: consuming ComPtr<CABI>?) -> Handler? {
+        guard let abi = abi else { return nil }
+        let _default = SwiftABI(abi)
+        let handler: Handler = { (sender, args) in
+            try _default.Invoke(sender, args)
+        }
+        return handler
+    }
+}
 private var IID___x_ABI_C__FIEventHandler_1___x_ABI_CMicrosoft__CUI__CXaml__CInput__CFocusManagerGotFocusEventArgs: WindowsFoundation.IID {
     .init(Data1: 0xa1d02c1d, Data2: 0xf665, Data3: 0x502c, Data4: ( 0x8d,0x06,0x8f,0x91,0x02,0x1c,0xcf,0x98 ))// a1d02c1d-f665-502c-8d06-8f91021ccf98
 }
@@ -58665,6 +58720,12 @@ internal class __x_ABI_C__FITypedEventHandler_2___x_ABI_CMicrosoft__CUI__CXaml__
 }
 public extension EventSource where Handler == EventHandler<Any?> {
     @MainActor func invoke(_ sender: Any!, _ args: Any!) throws {
+        for handler in currentHandlers { try handler(sender, args) }
+    }
+}
+
+public extension EventSource where Handler == EventHandler<DataErrorsChangedEventArgs?> {
+    @MainActor func invoke(_ sender: Any!, _ args: WinUI.DataErrorsChangedEventArgs!) throws {
         for handler in currentHandlers { try handler(sender, args) }
     }
 }

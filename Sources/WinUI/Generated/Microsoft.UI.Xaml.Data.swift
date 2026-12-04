@@ -91,6 +91,74 @@ extension __x_ABI_CMicrosoft_CUI_CXaml_CData_CLoadMoreItemsResult {
         .init(Count: swift.count)
     }
 }
+// MARK: - CurrentChangingEventHandler
+
+public typealias CurrentChangingEventHandler = @MainActor (Any?, CurrentChangingEventArgs?) throws -> ()
+
+// MARK: - CurrentChangingEventHandler Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Data {
+    public class CurrentChangingEventHandlerBridge : WinRTDelegateBridge {
+        public typealias Handler = CurrentChangingEventHandler
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CData_CICurrentChangingEventHandler
+        public typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Data.CurrentChangingEventHandler
+
+        public static func from(abi: consuming ComPtr<CABI>?) -> Handler? {
+            guard let abi = abi else { return nil }
+            let _default = SwiftABI(abi)
+            let handler: Handler = { (sender, e) in
+                try _default.Invoke(sender, e)
+            }
+            return handler
+        }
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Data {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CData_CICurrentChangingEventHandler: WindowsFoundation.IID = .init(
+        Data1: 0x3D2A98DD, Data2: 0x95B3, Data3: 0x5FD5, Data4: ( 0x93,0xB4,0xA1,0xA2,0x59,0x9F,0x22,0x5C ) // 3D2A98DD-95B3-5FD5-93B4-A1A2599F225C
+    ) 
+
+    public class CurrentChangingEventHandler: WindowsFoundation.IUnknown, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CData_CICurrentChangingEventHandler }
+
+        open func Invoke(_ sender: Any?, _ e: WinUI.CurrentChangingEventArgs?) throws {
+            let senderWrapper = __ABI_.AnyWrapper(sender)
+            let _sender = try! senderWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CData_CICurrentChangingEventHandler.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.Invoke(pThis, _sender, RawPointer(e)))
+            }
+        }
+
+    }
+
+
+    typealias CurrentChangingEventHandlerWrapper = InterfaceWrapperBase<__IMPL_Microsoft_UI_Xaml_Data.CurrentChangingEventHandlerBridge>
+    internal static nonisolated(unsafe) var CurrentChangingEventHandlerVTable: __x_ABI_CMicrosoft_CUI_CXaml_CData_CICurrentChangingEventHandlerVtbl = .init(
+        QueryInterface: { CurrentChangingEventHandlerWrapper.queryInterface($0, $1, $2) },
+        AddRef: { CurrentChangingEventHandlerWrapper.addRef($0) },
+        Release: { CurrentChangingEventHandlerWrapper.release($0) },
+        Invoke: {
+            do {
+                guard let __unwrapped__instance = CurrentChangingEventHandlerWrapper.tryUnwrapFrom(raw: $0) else { return E_INVALIDARG }
+                nonisolated(unsafe) let sender: Any? = __ABI_.AnyWrapper.unwrapFrom(abi: ComPtr($1))
+                let e: WinUI.CurrentChangingEventArgs? = __IMPL_Microsoft_UI_Xaml_Data.CurrentChangingEventArgsBridge.from(abi: ComPtr($2))
+                try MainActor.assumeIsolated {
+                    try __unwrapped__instance(sender, e)
+                }
+                return S_OK
+            } catch { return failWith(error: error) }
+        }
+    )
+}
+public extension WinRTDelegateBridge where CABI == __x_ABI_CMicrosoft_CUI_CXaml_CData_CICurrentChangingEventHandler {
+    static func makeAbi() -> CABI {
+        let vtblPtr = withUnsafeMutablePointer(to: &__ABI_Microsoft_UI_Xaml_Data.CurrentChangingEventHandlerVTable) { $0 }
+        return .init(lpVtbl:vtblPtr)
+    }
+}
+
 // MARK: - PropertyChangedEventHandler
 
 public typealias PropertyChangedEventHandler = @MainActor (Any?, PropertyChangedEventArgs?) throws -> ()
@@ -159,6 +227,929 @@ public extension WinRTDelegateBridge where CABI == __x_ABI_CMicrosoft_CUI_CXaml_
     }
 }
 
+// MARK: - ICollectionView
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.icollectionview)
+@MainActor public protocol ICollectionView : WindowsFoundation.IObservableVector<Any?>, WindowsFoundation.IVector<Any?>, WindowsFoundation.IIterable<Any?> {
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.icollectionview.movecurrentto)
+    func moveCurrentTo(_ item: Any!) throws -> Bool
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.icollectionview.movecurrenttoposition)
+    func moveCurrentToPosition(_ index: Int32) throws -> Bool
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.icollectionview.movecurrenttofirst)
+    func moveCurrentToFirst() throws -> Bool
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.icollectionview.movecurrenttolast)
+    func moveCurrentToLast() throws -> Bool
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.icollectionview.movecurrenttonext)
+    func moveCurrentToNext() throws -> Bool
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.icollectionview.movecurrenttoprevious)
+    func moveCurrentToPrevious() throws -> Bool
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.icollectionview.loadmoreitemsasync)
+    func loadMoreItemsAsync(_ count: UInt32) throws -> WindowsFoundation.AnyIAsyncOperation<WinUI.LoadMoreItemsResult>!
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.icollectionview.collectiongroups)
+    var collectionGroups: WindowsFoundation.AnyIObservableVector<Any?>! { get }
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.icollectionview.currentitem)
+    var currentItem: Any! { get }
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.icollectionview.currentposition)
+    var currentPosition: Int32 { get }
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.icollectionview.hasmoreitems)
+    var hasMoreItems: Bool { get }
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.icollectionview.iscurrentafterlast)
+    var isCurrentAfterLast: Bool { get }
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.icollectionview.iscurrentbeforefirst)
+    var isCurrentBeforeFirst: Bool { get }
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.icollectionview.currentchanged)
+    var currentChanged: Event<EventHandler<Any?>> { get }
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.icollectionview.currentchanging)
+    var currentChanging: Event<CurrentChangingEventHandler> { get }
+}
+
+public extension EventSource where Handler == CurrentChangingEventHandler {
+    @MainActor func invoke(_ sender: Any!, _ e: CurrentChangingEventArgs!) throws {
+        for handler in currentHandlers { try handler(sender, e) }
+    }
+}
+
+extension ICollectionView {
+    public nonisolated func queryInterface(_ iid: WindowsFoundation.IID) -> IUnknownRef? {
+        switch iid {
+            case __ABI_Microsoft_UI_Xaml_Data.ICollectionViewWrapper.IID:
+                let wrapper = __ABI_Microsoft_UI_Xaml_Data.ICollectionViewWrapper(self)
+                return wrapper!.queryInterface(iid)
+            case WinUI.__x_ABI_C__FIObservableVector_1_IInspectableWrapper.IID:
+                let wrapper = WinUI.__x_ABI_C__FIObservableVector_1_IInspectableWrapper(self)
+                return wrapper!.queryInterface(iid)
+            case WinUI.__x_ABI_C__FIVector_1_IInspectableWrapper.IID:
+                let wrapper = WinUI.__x_ABI_C__FIVector_1_IInspectableWrapper(self)
+                return wrapper!.queryInterface(iid)
+            case WinUI.__x_ABI_C__FIIterable_1_IInspectableWrapper.IID:
+                let wrapper = WinUI.__x_ABI_C__FIIterable_1_IInspectableWrapper(self)
+                return wrapper!.queryInterface(iid)
+            default: return nil
+        }
+    }
+}
+public typealias AnyICollectionView = any ICollectionView
+
+// MARK: - ICollectionView Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Data {
+    public enum ICollectionViewBridge : AbiInterfaceBridge {
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CData_CICollectionView
+        public typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Data.ICollectionView
+        public typealias SwiftProjection = AnyICollectionView
+        public static func from(abi: consuming ComPtr<CABI>?) -> SwiftProjection? {
+            guard let abi = abi else { return nil }
+            return ICollectionViewImpl(abi)
+        }
+
+        public static func makeAbi() -> CABI {
+            let vtblPtr = withUnsafeMutablePointer(to: &__ABI_Microsoft_UI_Xaml_Data.ICollectionViewVTable) { $0 }
+            return .init(lpVtbl: vtblPtr)
+        }
+    }
+
+    fileprivate class ICollectionViewImpl: ICollectionView, WinRTAbiImpl, @unchecked Sendable {
+        fileprivate typealias Bridge = ICollectionViewBridge
+        fileprivate let _default: Bridge.SwiftABI
+        fileprivate nonisolated var thisPtr: WindowsFoundation.IInspectable { _default }
+        nonisolated fileprivate init(_ fromAbi: consuming ComPtr<Bridge.CABI>) {
+            _default = Bridge.SwiftABI(fromAbi)
+        }
+
+        public typealias T = Any?
+        /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.icollectionview.movecurrentto)
+        fileprivate func moveCurrentTo(_ item: Any!) throws -> Bool {
+            try _default.MoveCurrentTo(item)
+        }
+
+        /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.icollectionview.movecurrenttoposition)
+        fileprivate func moveCurrentToPosition(_ index: Int32) throws -> Bool {
+            try _default.MoveCurrentToPosition(index)
+        }
+
+        /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.icollectionview.movecurrenttofirst)
+        fileprivate func moveCurrentToFirst() throws -> Bool {
+            try _default.MoveCurrentToFirst()
+        }
+
+        /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.icollectionview.movecurrenttolast)
+        fileprivate func moveCurrentToLast() throws -> Bool {
+            try _default.MoveCurrentToLast()
+        }
+
+        /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.icollectionview.movecurrenttonext)
+        fileprivate func moveCurrentToNext() throws -> Bool {
+            try _default.MoveCurrentToNext()
+        }
+
+        /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.icollectionview.movecurrenttoprevious)
+        fileprivate func moveCurrentToPrevious() throws -> Bool {
+            try _default.MoveCurrentToPrevious()
+        }
+
+        /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.icollectionview.loadmoreitemsasync)
+        fileprivate func loadMoreItemsAsync(_ count: UInt32) throws -> WindowsFoundation.AnyIAsyncOperation<LoadMoreItemsResult>! {
+            try _default.LoadMoreItemsAsync(count)
+        }
+
+        /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.icollectionview.collectiongroups)
+        fileprivate var collectionGroups : WindowsFoundation.AnyIObservableVector<Any?>! {
+            get { try! _default.get_CollectionGroups() }
+        }
+
+        /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.icollectionview.currentitem)
+        fileprivate var currentItem : Any! {
+            get { try! _default.get_CurrentItem() }
+        }
+
+        /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.icollectionview.currentposition)
+        fileprivate var currentPosition : Int32 {
+            get { try! _default.get_CurrentPosition() }
+        }
+
+        /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.icollectionview.hasmoreitems)
+        fileprivate var hasMoreItems : Bool {
+            get { try! _default.get_HasMoreItems() }
+        }
+
+        /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.icollectionview.iscurrentafterlast)
+        fileprivate var isCurrentAfterLast : Bool {
+            get { try! _default.get_IsCurrentAfterLast() }
+        }
+
+        /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.icollectionview.iscurrentbeforefirst)
+        fileprivate var isCurrentBeforeFirst : Bool {
+            get { try! _default.get_IsCurrentBeforeFirst() }
+        }
+
+        /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.icollectionview.currentchanged)
+        fileprivate lazy var currentChanged : Event<EventHandler<Any?>> = {
+          .init(
+            add: { [weak self] handler in
+              try! MainActor.assumeIsolated {
+                guard let this = self?._default else { return .init() }
+                return try this.add_CurrentChanged(handler)
+              }
+            },
+            remove: { [weak self] token in
+              try? MainActor.assumeIsolated {
+                try self?._default.remove_CurrentChanged(token)
+              }
+            }
+          )
+        }()
+
+        /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.icollectionview.currentchanging)
+        fileprivate lazy var currentChanging : Event<CurrentChangingEventHandler> = {
+          .init(
+            add: { [weak self] handler in
+              try! MainActor.assumeIsolated {
+                guard let this = self?._default else { return .init() }
+                return try this.add_CurrentChanging(handler)
+              }
+            },
+            remove: { [weak self] token in
+              try? MainActor.assumeIsolated {
+                try self?._default.remove_CurrentChanging(token)
+              }
+            }
+          )
+        }()
+
+        private nonisolated(unsafe) lazy var _IObservableVector: IObservableVectorAny! = getInterfaceForCaching()
+        /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.icollectionview.vectorchanged)
+        fileprivate nonisolated(unsafe) lazy var vectorChanged : Event<VectorChangedEventHandler<Any?>> = {
+          .init(
+            add: { [weak self] in
+              guard let this = self?._IObservableVector else { return .init() }
+              return try! this.add_VectorChanged($0)
+            },
+            remove: { [weak self] in
+             try? self?._IObservableVector.remove_VectorChanged($0)
+           }
+          )
+        }()
+
+        private nonisolated(unsafe) lazy var _IVector: IVectorAny! = getInterfaceForCaching()
+        /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.icollectionview.getat)
+        fileprivate nonisolated func getAt(_ index: UInt32) -> Any? {
+            try! _IVector.GetAt(index)
+        }
+
+        /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.icollectionview.getview)
+        fileprivate nonisolated func getView() -> WindowsFoundation.AnyIVectorView<Any?>? {
+            try! _IVector.GetView()
+        }
+
+        /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.icollectionview.indexof)
+        fileprivate nonisolated func indexOf(_ value: Any?, _ index: inout UInt32) -> Bool {
+            try! _IVector.IndexOf(value, &index)
+        }
+
+        /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.icollectionview.setat)
+        fileprivate nonisolated func setAt(_ index: UInt32, _ value: Any?) {
+            try! _IVector.SetAt(index, value)
+        }
+
+        /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.icollectionview.insertat)
+        fileprivate nonisolated func insertAt(_ index: UInt32, _ value: Any?) {
+            try! _IVector.InsertAt(index, value)
+        }
+
+        /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.icollectionview.removeat)
+        fileprivate nonisolated func removeAt(_ index: UInt32) {
+            try! _IVector.RemoveAt(index)
+        }
+
+        /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.icollectionview.append)
+        fileprivate nonisolated func append(_ value: Any?) {
+            try! _IVector.Append(value)
+        }
+
+        /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.icollectionview.removeatend)
+        fileprivate nonisolated func removeAtEnd() {
+            try! _IVector.RemoveAtEnd()
+        }
+
+        /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.icollectionview.clear)
+        fileprivate nonisolated func clear() {
+            try! _IVector.Clear()
+        }
+
+        /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.icollectionview.getmany)
+        fileprivate nonisolated func getMany(_ startIndex: UInt32, _ items: inout [Any?]) -> UInt32 {
+            try! _IVector.GetMany(startIndex, &items)
+        }
+
+        /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.icollectionview.replaceall)
+        fileprivate nonisolated func replaceAll(_ items: [Any?]) {
+            try! _IVector.ReplaceAll(items)
+        }
+
+        /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.icollectionview.size)
+        fileprivate nonisolated var size : UInt32 {
+            get { try! _IVector.get_Size() }
+        }
+
+        private nonisolated(unsafe) lazy var _IIterable: IIterableAny! = getInterfaceForCaching()
+        /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.icollectionview.first)
+        fileprivate nonisolated func first() -> WindowsFoundation.AnyIIterator<Any?>? {
+            try! _IIterable.First()
+        }
+
+    }
+
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Data {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CData_CICollectionView: WindowsFoundation.IID = .init(
+        Data1: 0xF8BB90D8, Data2: 0xE008, Data3: 0x5D65, Data4: ( 0x8C,0x97,0x7B,0xB7,0x90,0xA4,0x23,0x0C ) // F8BB90D8-E008-5D65-8C97-7BB790A4230C
+    ) 
+
+    public class ICollectionView: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CData_CICollectionView }
+
+        open func get_CurrentItem() throws -> Any? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CData_CICollectionView.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_CurrentItem(pThis, &valueAbi))
+                }
+            }
+            return __ABI_.AnyWrapper.unwrapFrom(abi: value)
+        }
+
+        open func get_CurrentPosition() throws -> Int32 {
+            var value: INT32 = 0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CData_CICollectionView.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_CurrentPosition(pThis, &value))
+            }
+            return value
+        }
+
+        open func get_IsCurrentAfterLast() throws -> Bool {
+            var value: boolean = 0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CData_CICollectionView.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_IsCurrentAfterLast(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        open func get_IsCurrentBeforeFirst() throws -> Bool {
+            var value: boolean = 0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CData_CICollectionView.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_IsCurrentBeforeFirst(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        open func get_CollectionGroups() throws -> WindowsFoundation.AnyIObservableVector<Any?>? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CData_CICollectionView.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_CollectionGroups(pThis, &valueAbi))
+                }
+            }
+            return WinUI.__x_ABI_C__FIObservableVector_1_IInspectableWrapper.unwrapFrom(abi: value)
+        }
+
+        open func get_HasMoreItems() throws -> Bool {
+            var value: boolean = 0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CData_CICollectionView.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_HasMoreItems(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        open func add_CurrentChanged(_ handler: EventHandler<Any?>?) throws -> EventRegistrationToken {
+            var token: EventRegistrationToken = .init()
+            let handlerWrapper = WinUI.__x_ABI_C__FIEventHandler_1_IInspectableWrapper(handler)
+            let _handler = try! handlerWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CData_CICollectionView.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.add_CurrentChanged(pThis, _handler, &token))
+            }
+            return token
+        }
+
+        open func remove_CurrentChanged(_ token: EventRegistrationToken) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CData_CICollectionView.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.remove_CurrentChanged(pThis, token))
+            }
+        }
+
+        open func add_CurrentChanging(_ handler: WinUI.CurrentChangingEventHandler?) throws -> EventRegistrationToken {
+            var token: EventRegistrationToken = .init()
+            let handlerWrapper = __ABI_Microsoft_UI_Xaml_Data.CurrentChangingEventHandlerWrapper(handler)
+            let _handler = try! handlerWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CData_CICollectionView.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.add_CurrentChanging(pThis, _handler, &token))
+            }
+            return token
+        }
+
+        open func remove_CurrentChanging(_ token: EventRegistrationToken) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CData_CICollectionView.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.remove_CurrentChanging(pThis, token))
+            }
+        }
+
+        open func MoveCurrentTo(_ item: Any?) throws -> Bool {
+            var result: boolean = 0
+            let itemWrapper = __ABI_.AnyWrapper(item)
+            let _item = try! itemWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CData_CICollectionView.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.MoveCurrentTo(pThis, _item, &result))
+            }
+            return .init(from: result)
+        }
+
+        open func MoveCurrentToPosition(_ index: Int32) throws -> Bool {
+            var result: boolean = 0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CData_CICollectionView.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.MoveCurrentToPosition(pThis, index, &result))
+            }
+            return .init(from: result)
+        }
+
+        open func MoveCurrentToFirst() throws -> Bool {
+            var result: boolean = 0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CData_CICollectionView.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.MoveCurrentToFirst(pThis, &result))
+            }
+            return .init(from: result)
+        }
+
+        open func MoveCurrentToLast() throws -> Bool {
+            var result: boolean = 0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CData_CICollectionView.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.MoveCurrentToLast(pThis, &result))
+            }
+            return .init(from: result)
+        }
+
+        open func MoveCurrentToNext() throws -> Bool {
+            var result: boolean = 0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CData_CICollectionView.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.MoveCurrentToNext(pThis, &result))
+            }
+            return .init(from: result)
+        }
+
+        open func MoveCurrentToPrevious() throws -> Bool {
+            var result: boolean = 0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CData_CICollectionView.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.MoveCurrentToPrevious(pThis, &result))
+            }
+            return .init(from: result)
+        }
+
+        open func LoadMoreItemsAsync(_ count: UInt32) throws -> WindowsFoundation.AnyIAsyncOperation<WinUI.LoadMoreItemsResult>? {
+            let (operation) = try ComPtrs.initialize { operationAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CData_CICollectionView.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.LoadMoreItemsAsync(pThis, count, &operationAbi))
+                }
+            }
+            return WinUI.__x_ABI_C__FIAsyncOperation_1___x_ABI_CMicrosoft__CUI__CXaml__CData__CLoadMoreItemsResultWrapper.unwrapFrom(abi: operation)
+        }
+
+    }
+
+    internal static nonisolated(unsafe) var ICollectionViewVTable: __x_ABI_CMicrosoft_CUI_CXaml_CData_CICollectionViewVtbl = .init(
+        QueryInterface: { ICollectionViewWrapper.queryInterface($0, $1, $2) },
+        AddRef: { ICollectionViewWrapper.addRef($0) },
+        Release: { ICollectionViewWrapper.release($0) },
+        GetIids: {
+            let size = MemoryLayout<WindowsFoundation.IID>.size
+            let iids = CoTaskMemAlloc(UInt64(size) * 6).assumingMemoryBound(to: WindowsFoundation.IID.self)
+            iids[0] = IUnknown.IID
+            iids[1] = IInspectable.IID
+            iids[2] = __ABI_Microsoft_UI_Xaml_Data.ICollectionViewWrapper.IID
+            iids[3] = WinUI.__x_ABI_C__FIObservableVector_1_IInspectableWrapper.IID
+            iids[4] = WinUI.__x_ABI_C__FIVector_1_IInspectableWrapper.IID
+            iids[5] = WinUI.__x_ABI_C__FIIterable_1_IInspectableWrapper.IID
+            $1!.pointee = 6
+            $2!.pointee = iids
+            return S_OK
+        },
+
+        GetRuntimeClassName: {
+            _ = $0
+            let hstring = try! HString("Microsoft.UI.Xaml.Data.ICollectionView").detach()
+            $1!.pointee = hstring
+            return S_OK
+        },
+
+        GetTrustLevel: {
+            _ = $0
+            $1!.pointee = TrustLevel(rawValue: 0)
+            return S_OK
+        },
+
+        get_CurrentItem: {
+            guard let __unwrapped__instance = ICollectionViewWrapper.tryUnwrapFrom(raw: $0) else { return E_INVALIDARG }
+            let __resultBox = AnyResultBox()
+            MainActor.assumeIsolated {
+                __resultBox.value = __unwrapped__instance.currentItem
+            }
+            let value: Any! = __resultBox.value
+            let valueWrapper = __ABI_.AnyWrapper(value)
+            valueWrapper?.copyTo($1)
+            return S_OK
+        },
+
+        get_CurrentPosition: {
+            guard let __unwrapped__instance = ICollectionViewWrapper.tryUnwrapFrom(raw: $0) else { return E_INVALIDARG }
+            let value = MainActor.assumeIsolated {
+                __unwrapped__instance.currentPosition
+            }
+            $1?.initialize(to: value)
+            return S_OK
+        },
+
+        get_IsCurrentAfterLast: {
+            guard let __unwrapped__instance = ICollectionViewWrapper.tryUnwrapFrom(raw: $0) else { return E_INVALIDARG }
+            let value = MainActor.assumeIsolated {
+                __unwrapped__instance.isCurrentAfterLast
+            }
+            $1?.initialize(to: .init(from: value))
+            return S_OK
+        },
+
+        get_IsCurrentBeforeFirst: {
+            guard let __unwrapped__instance = ICollectionViewWrapper.tryUnwrapFrom(raw: $0) else { return E_INVALIDARG }
+            let value = MainActor.assumeIsolated {
+                __unwrapped__instance.isCurrentBeforeFirst
+            }
+            $1?.initialize(to: .init(from: value))
+            return S_OK
+        },
+
+        get_CollectionGroups: {
+            guard let __unwrapped__instance = ICollectionViewWrapper.tryUnwrapFrom(raw: $0) else { return E_INVALIDARG }
+            let value = MainActor.assumeIsolated {
+                __unwrapped__instance.collectionGroups
+            }
+            let valueWrapper = WinUI.__x_ABI_C__FIObservableVector_1_IInspectableWrapper(value)
+            valueWrapper?.copyTo($1)
+            return S_OK
+        },
+
+        get_HasMoreItems: {
+            guard let __unwrapped__instance = ICollectionViewWrapper.tryUnwrapFrom(raw: $0) else { return E_INVALIDARG }
+            let value = MainActor.assumeIsolated {
+                __unwrapped__instance.hasMoreItems
+            }
+            $1?.initialize(to: .init(from: value))
+            return S_OK
+        },
+
+        add_CurrentChanged: {
+            guard let __unwrapped__instance = ICollectionViewWrapper.tryUnwrapFrom(raw: $0) else { return E_INVALIDARG }
+            guard let handler = WinUI.__x_ABI_C__FIEventHandler_1_IInspectableWrapper.unwrapFrom(abi: ComPtr($1)) else { return E_INVALIDARG }
+            let token = MainActor.assumeIsolated {
+                __unwrapped__instance.currentChanged.addHandler(handler)
+            }
+            $2?.initialize(to: .from(swift: token))
+            return S_OK
+        },
+
+        remove_CurrentChanged: {
+            guard let __unwrapped__instance = ICollectionViewWrapper.tryUnwrapFrom(raw: $0) else { return E_INVALIDARG }
+            let token: EventRegistrationToken = $1
+            MainActor.assumeIsolated {
+                __unwrapped__instance.currentChanged.removeHandler(token)
+            }
+            return S_OK
+        },
+
+        add_CurrentChanging: {
+            guard let __unwrapped__instance = ICollectionViewWrapper.tryUnwrapFrom(raw: $0) else { return E_INVALIDARG }
+            guard let handler = __ABI_Microsoft_UI_Xaml_Data.CurrentChangingEventHandlerWrapper.unwrapFrom(abi: ComPtr($1)) else { return E_INVALIDARG }
+            let token = MainActor.assumeIsolated {
+                __unwrapped__instance.currentChanging.addHandler(handler)
+            }
+            $2?.initialize(to: .from(swift: token))
+            return S_OK
+        },
+
+        remove_CurrentChanging: {
+            guard let __unwrapped__instance = ICollectionViewWrapper.tryUnwrapFrom(raw: $0) else { return E_INVALIDARG }
+            let token: EventRegistrationToken = $1
+            MainActor.assumeIsolated {
+                __unwrapped__instance.currentChanging.removeHandler(token)
+            }
+            return S_OK
+        },
+
+        MoveCurrentTo: {
+            do {
+                guard let __unwrapped__instance = ICollectionViewWrapper.tryUnwrapFrom(raw: $0) else { return E_INVALIDARG }
+                nonisolated(unsafe) let item: Any? = __ABI_.AnyWrapper.unwrapFrom(abi: ComPtr($1))
+                let result = try MainActor.assumeIsolated {
+                    try __unwrapped__instance.moveCurrentTo(item)
+                }
+                $2?.initialize(to: .init(from: result))
+                return S_OK
+            } catch { return failWith(error: error) }
+        },
+
+        MoveCurrentToPosition: {
+            do {
+                guard let __unwrapped__instance = ICollectionViewWrapper.tryUnwrapFrom(raw: $0) else { return E_INVALIDARG }
+                let index: Int32 = $1
+                let result = try MainActor.assumeIsolated {
+                    try __unwrapped__instance.moveCurrentToPosition(index)
+                }
+                $2?.initialize(to: .init(from: result))
+                return S_OK
+            } catch { return failWith(error: error) }
+        },
+
+        MoveCurrentToFirst: {
+            do {
+                guard let __unwrapped__instance = ICollectionViewWrapper.tryUnwrapFrom(raw: $0) else { return E_INVALIDARG }
+                let result = try MainActor.assumeIsolated {
+                    try __unwrapped__instance.moveCurrentToFirst()
+                }
+                $1?.initialize(to: .init(from: result))
+                return S_OK
+            } catch { return failWith(error: error) }
+        },
+
+        MoveCurrentToLast: {
+            do {
+                guard let __unwrapped__instance = ICollectionViewWrapper.tryUnwrapFrom(raw: $0) else { return E_INVALIDARG }
+                let result = try MainActor.assumeIsolated {
+                    try __unwrapped__instance.moveCurrentToLast()
+                }
+                $1?.initialize(to: .init(from: result))
+                return S_OK
+            } catch { return failWith(error: error) }
+        },
+
+        MoveCurrentToNext: {
+            do {
+                guard let __unwrapped__instance = ICollectionViewWrapper.tryUnwrapFrom(raw: $0) else { return E_INVALIDARG }
+                let result = try MainActor.assumeIsolated {
+                    try __unwrapped__instance.moveCurrentToNext()
+                }
+                $1?.initialize(to: .init(from: result))
+                return S_OK
+            } catch { return failWith(error: error) }
+        },
+
+        MoveCurrentToPrevious: {
+            do {
+                guard let __unwrapped__instance = ICollectionViewWrapper.tryUnwrapFrom(raw: $0) else { return E_INVALIDARG }
+                let result = try MainActor.assumeIsolated {
+                    try __unwrapped__instance.moveCurrentToPrevious()
+                }
+                $1?.initialize(to: .init(from: result))
+                return S_OK
+            } catch { return failWith(error: error) }
+        },
+
+        LoadMoreItemsAsync: {
+            do {
+                guard let __unwrapped__instance = ICollectionViewWrapper.tryUnwrapFrom(raw: $0) else { return E_INVALIDARG }
+                let count: UInt32 = $1
+                let operation = try MainActor.assumeIsolated {
+                    try __unwrapped__instance.loadMoreItemsAsync(count)
+                }
+                let operationWrapper = WinUI.__x_ABI_C__FIAsyncOperation_1___x_ABI_CMicrosoft__CUI__CXaml__CData__CLoadMoreItemsResultWrapper(operation)
+                operationWrapper?.copyTo($2)
+                return S_OK
+            } catch { return failWith(error: error) }
+        }
+    )
+
+    public typealias ICollectionViewWrapper = InterfaceWrapperBase<__IMPL_Microsoft_UI_Xaml_Data.ICollectionViewBridge>
+}
+@_spi(WinRTInternal)
+public class ICollectionViewMaker: MakeFromAbi {
+    public typealias SwiftType = AnyICollectionView
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        let swiftAbi: __ABI_Microsoft_UI_Xaml_Data.ICollectionView = try! abi.QueryInterface()
+        return __IMPL_Microsoft_UI_Xaml_Data.ICollectionViewBridge.from(abi: RawPointer(swiftAbi))!
+    }
+}
+// MARK: - ICollectionViewFactory
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.icollectionviewfactory)
+@MainActor public protocol ICollectionViewFactory : WinRTInterface {
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.icollectionviewfactory.createview)
+    func createView() throws -> WinUI.AnyICollectionView!
+}
+
+extension ICollectionViewFactory {
+    public nonisolated func queryInterface(_ iid: WindowsFoundation.IID) -> IUnknownRef? {
+        switch iid {
+            case __ABI_Microsoft_UI_Xaml_Data.ICollectionViewFactoryWrapper.IID:
+                let wrapper = __ABI_Microsoft_UI_Xaml_Data.ICollectionViewFactoryWrapper(self)
+                return wrapper!.queryInterface(iid)
+            default: return nil
+        }
+    }
+}
+public typealias AnyICollectionViewFactory = any ICollectionViewFactory
+
+// MARK: - ICollectionViewFactory Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Data {
+    public enum ICollectionViewFactoryBridge : AbiInterfaceBridge {
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CData_CICollectionViewFactory
+        public typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Data.ICollectionViewFactory
+        public typealias SwiftProjection = AnyICollectionViewFactory
+        public static func from(abi: consuming ComPtr<CABI>?) -> SwiftProjection? {
+            guard let abi = abi else { return nil }
+            return ICollectionViewFactoryImpl(abi)
+        }
+
+        public static func makeAbi() -> CABI {
+            let vtblPtr = withUnsafeMutablePointer(to: &__ABI_Microsoft_UI_Xaml_Data.ICollectionViewFactoryVTable) { $0 }
+            return .init(lpVtbl: vtblPtr)
+        }
+    }
+
+    fileprivate class ICollectionViewFactoryImpl: ICollectionViewFactory, WinRTAbiImpl, @unchecked Sendable {
+        fileprivate typealias Bridge = ICollectionViewFactoryBridge
+        fileprivate let _default: Bridge.SwiftABI
+        fileprivate nonisolated var thisPtr: WindowsFoundation.IInspectable { _default }
+        nonisolated fileprivate init(_ fromAbi: consuming ComPtr<Bridge.CABI>) {
+            _default = Bridge.SwiftABI(fromAbi)
+        }
+
+        /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.icollectionviewfactory.createview)
+        fileprivate func createView() throws -> AnyICollectionView! {
+            try _default.CreateView()
+        }
+
+    }
+
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Data {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CData_CICollectionViewFactory: WindowsFoundation.IID = .init(
+        Data1: 0xD971F795, Data2: 0x5728, Data3: 0x5BEF, Data4: ( 0x96,0x02,0x43,0xF2,0xC4,0x25,0x0E,0x56 ) // D971F795-5728-5BEF-9602-43F2C4250E56
+    ) 
+
+    public class ICollectionViewFactory: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CData_CICollectionViewFactory }
+
+        open func CreateView() throws -> WinUI.AnyICollectionView? {
+            let (result) = try ComPtrs.initialize { resultAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CData_CICollectionViewFactory.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.CreateView(pThis, &resultAbi))
+                }
+            }
+            return __ABI_Microsoft_UI_Xaml_Data.ICollectionViewWrapper.unwrapFrom(abi: result)
+        }
+
+    }
+
+    internal static nonisolated(unsafe) var ICollectionViewFactoryVTable: __x_ABI_CMicrosoft_CUI_CXaml_CData_CICollectionViewFactoryVtbl = .init(
+        QueryInterface: { ICollectionViewFactoryWrapper.queryInterface($0, $1, $2) },
+        AddRef: { ICollectionViewFactoryWrapper.addRef($0) },
+        Release: { ICollectionViewFactoryWrapper.release($0) },
+        GetIids: {
+            let size = MemoryLayout<WindowsFoundation.IID>.size
+            let iids = CoTaskMemAlloc(UInt64(size) * 3).assumingMemoryBound(to: WindowsFoundation.IID.self)
+            iids[0] = IUnknown.IID
+            iids[1] = IInspectable.IID
+            iids[2] = __ABI_Microsoft_UI_Xaml_Data.ICollectionViewFactoryWrapper.IID
+            $1!.pointee = 3
+            $2!.pointee = iids
+            return S_OK
+        },
+
+        GetRuntimeClassName: {
+            _ = $0
+            let hstring = try! HString("Microsoft.UI.Xaml.Data.ICollectionViewFactory").detach()
+            $1!.pointee = hstring
+            return S_OK
+        },
+
+        GetTrustLevel: {
+            _ = $0
+            $1!.pointee = TrustLevel(rawValue: 0)
+            return S_OK
+        },
+
+        CreateView: {
+            do {
+                guard let __unwrapped__instance = ICollectionViewFactoryWrapper.tryUnwrapFrom(raw: $0) else { return E_INVALIDARG }
+                let result = try MainActor.assumeIsolated {
+                    try __unwrapped__instance.createView()
+                }
+                let resultWrapper = __ABI_Microsoft_UI_Xaml_Data.ICollectionViewWrapper(result)
+                resultWrapper?.copyTo($1)
+                return S_OK
+            } catch { return failWith(error: error) }
+        }
+    )
+
+    public typealias ICollectionViewFactoryWrapper = InterfaceWrapperBase<__IMPL_Microsoft_UI_Xaml_Data.ICollectionViewFactoryBridge>
+}
+@_spi(WinRTInternal)
+public class ICollectionViewFactoryMaker: MakeFromAbi {
+    public typealias SwiftType = AnyICollectionViewFactory
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        let swiftAbi: __ABI_Microsoft_UI_Xaml_Data.ICollectionViewFactory = try! abi.QueryInterface()
+        return __IMPL_Microsoft_UI_Xaml_Data.ICollectionViewFactoryBridge.from(abi: RawPointer(swiftAbi))!
+    }
+}
+// MARK: - ICollectionViewGroup
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.icollectionviewgroup)
+@MainActor public protocol ICollectionViewGroup : WinRTInterface {
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.icollectionviewgroup.group)
+    var group: Any! { get }
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.icollectionviewgroup.groupitems)
+    var groupItems: WindowsFoundation.AnyIObservableVector<Any?>! { get }
+}
+
+extension ICollectionViewGroup {
+    public nonisolated func queryInterface(_ iid: WindowsFoundation.IID) -> IUnknownRef? {
+        switch iid {
+            case __ABI_Microsoft_UI_Xaml_Data.ICollectionViewGroupWrapper.IID:
+                let wrapper = __ABI_Microsoft_UI_Xaml_Data.ICollectionViewGroupWrapper(self)
+                return wrapper!.queryInterface(iid)
+            default: return nil
+        }
+    }
+}
+public typealias AnyICollectionViewGroup = any ICollectionViewGroup
+
+// MARK: - ICollectionViewGroup Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Data {
+    public enum ICollectionViewGroupBridge : AbiInterfaceBridge {
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CData_CICollectionViewGroup
+        public typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Data.ICollectionViewGroup
+        public typealias SwiftProjection = AnyICollectionViewGroup
+        public static func from(abi: consuming ComPtr<CABI>?) -> SwiftProjection? {
+            guard let abi = abi else { return nil }
+            return ICollectionViewGroupImpl(abi)
+        }
+
+        public static func makeAbi() -> CABI {
+            let vtblPtr = withUnsafeMutablePointer(to: &__ABI_Microsoft_UI_Xaml_Data.ICollectionViewGroupVTable) { $0 }
+            return .init(lpVtbl: vtblPtr)
+        }
+    }
+
+    fileprivate class ICollectionViewGroupImpl: ICollectionViewGroup, WinRTAbiImpl, @unchecked Sendable {
+        fileprivate typealias Bridge = ICollectionViewGroupBridge
+        fileprivate let _default: Bridge.SwiftABI
+        fileprivate nonisolated var thisPtr: WindowsFoundation.IInspectable { _default }
+        nonisolated fileprivate init(_ fromAbi: consuming ComPtr<Bridge.CABI>) {
+            _default = Bridge.SwiftABI(fromAbi)
+        }
+
+        /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.icollectionviewgroup.group)
+        fileprivate var group : Any! {
+            get { try! _default.get_Group() }
+        }
+
+        /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.icollectionviewgroup.groupitems)
+        fileprivate var groupItems : WindowsFoundation.AnyIObservableVector<Any?>! {
+            get { try! _default.get_GroupItems() }
+        }
+
+    }
+
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Data {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CData_CICollectionViewGroup: WindowsFoundation.IID = .init(
+        Data1: 0x96A08DA8, Data2: 0xBE38, Data3: 0x5AE0, Data4: ( 0x90,0x3D,0x6F,0xB6,0x11,0x1E,0x61,0xF5 ) // 96A08DA8-BE38-5AE0-903D-6FB6111E61F5
+    ) 
+
+    public class ICollectionViewGroup: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CData_CICollectionViewGroup }
+
+        open func get_Group() throws -> Any? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CData_CICollectionViewGroup.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_Group(pThis, &valueAbi))
+                }
+            }
+            return __ABI_.AnyWrapper.unwrapFrom(abi: value)
+        }
+
+        open func get_GroupItems() throws -> WindowsFoundation.AnyIObservableVector<Any?>? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CData_CICollectionViewGroup.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_GroupItems(pThis, &valueAbi))
+                }
+            }
+            return WinUI.__x_ABI_C__FIObservableVector_1_IInspectableWrapper.unwrapFrom(abi: value)
+        }
+
+    }
+
+    internal static nonisolated(unsafe) var ICollectionViewGroupVTable: __x_ABI_CMicrosoft_CUI_CXaml_CData_CICollectionViewGroupVtbl = .init(
+        QueryInterface: { ICollectionViewGroupWrapper.queryInterface($0, $1, $2) },
+        AddRef: { ICollectionViewGroupWrapper.addRef($0) },
+        Release: { ICollectionViewGroupWrapper.release($0) },
+        GetIids: {
+            let size = MemoryLayout<WindowsFoundation.IID>.size
+            let iids = CoTaskMemAlloc(UInt64(size) * 3).assumingMemoryBound(to: WindowsFoundation.IID.self)
+            iids[0] = IUnknown.IID
+            iids[1] = IInspectable.IID
+            iids[2] = __ABI_Microsoft_UI_Xaml_Data.ICollectionViewGroupWrapper.IID
+            $1!.pointee = 3
+            $2!.pointee = iids
+            return S_OK
+        },
+
+        GetRuntimeClassName: {
+            _ = $0
+            let hstring = try! HString("Microsoft.UI.Xaml.Data.ICollectionViewGroup").detach()
+            $1!.pointee = hstring
+            return S_OK
+        },
+
+        GetTrustLevel: {
+            _ = $0
+            $1!.pointee = TrustLevel(rawValue: 0)
+            return S_OK
+        },
+
+        get_Group: {
+            guard let __unwrapped__instance = ICollectionViewGroupWrapper.tryUnwrapFrom(raw: $0) else { return E_INVALIDARG }
+            let __resultBox = AnyResultBox()
+            MainActor.assumeIsolated {
+                __resultBox.value = __unwrapped__instance.group
+            }
+            let value: Any! = __resultBox.value
+            let valueWrapper = __ABI_.AnyWrapper(value)
+            valueWrapper?.copyTo($1)
+            return S_OK
+        },
+
+        get_GroupItems: {
+            guard let __unwrapped__instance = ICollectionViewGroupWrapper.tryUnwrapFrom(raw: $0) else { return E_INVALIDARG }
+            let value = MainActor.assumeIsolated {
+                __unwrapped__instance.groupItems
+            }
+            let valueWrapper = WinUI.__x_ABI_C__FIObservableVector_1_IInspectableWrapper(value)
+            valueWrapper?.copyTo($1)
+            return S_OK
+        }
+    )
+
+    public typealias ICollectionViewGroupWrapper = InterfaceWrapperBase<__IMPL_Microsoft_UI_Xaml_Data.ICollectionViewGroupBridge>
+}
+@_spi(WinRTInternal)
+public class ICollectionViewGroupMaker: MakeFromAbi {
+    public typealias SwiftType = AnyICollectionViewGroup
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        let swiftAbi: __ABI_Microsoft_UI_Xaml_Data.ICollectionViewGroup = try! abi.QueryInterface()
+        return __IMPL_Microsoft_UI_Xaml_Data.ICollectionViewGroupBridge.from(abi: RawPointer(swiftAbi))!
+    }
+}
 // MARK: - ICustomProperty
 
 /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.icustomproperty)
@@ -707,6 +1698,347 @@ public class ICustomPropertyProviderMaker: MakeFromAbi {
         return __IMPL_Microsoft_UI_Xaml_Data.ICustomPropertyProviderBridge.from(abi: RawPointer(swiftAbi))!
     }
 }
+// MARK: - IItemsRangeInfo
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.iitemsrangeinfo)
+@MainActor public protocol IItemsRangeInfo : WindowsFoundation.IClosable {
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.iitemsrangeinfo.rangeschanged)
+    func rangesChanged(_ visibleRange: WinUI.ItemIndexRange!, _ trackedItems: WindowsFoundation.AnyIVectorView<WinUI.ItemIndexRange?>!) throws
+}
+
+extension IItemsRangeInfo {
+    public nonisolated func queryInterface(_ iid: WindowsFoundation.IID) -> IUnknownRef? {
+        switch iid {
+            case __ABI_Microsoft_UI_Xaml_Data.IItemsRangeInfoWrapper.IID:
+                let wrapper = __ABI_Microsoft_UI_Xaml_Data.IItemsRangeInfoWrapper(self)
+                return wrapper!.queryInterface(iid)
+            case __ABI_Windows_Foundation.IClosableWrapper.IID:
+                let wrapper = __ABI_Windows_Foundation.IClosableWrapper(self)
+                return wrapper!.queryInterface(iid)
+            default: return nil
+        }
+    }
+}
+public typealias AnyIItemsRangeInfo = any IItemsRangeInfo
+
+// MARK: - IItemsRangeInfo Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Data {
+    public enum IItemsRangeInfoBridge : AbiInterfaceBridge {
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CData_CIItemsRangeInfo
+        public typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Data.IItemsRangeInfo
+        public typealias SwiftProjection = AnyIItemsRangeInfo
+        public static func from(abi: consuming ComPtr<CABI>?) -> SwiftProjection? {
+            guard let abi = abi else { return nil }
+            return IItemsRangeInfoImpl(abi)
+        }
+
+        public static func makeAbi() -> CABI {
+            let vtblPtr = withUnsafeMutablePointer(to: &__ABI_Microsoft_UI_Xaml_Data.IItemsRangeInfoVTable) { $0 }
+            return .init(lpVtbl: vtblPtr)
+        }
+    }
+
+    fileprivate class IItemsRangeInfoImpl: IItemsRangeInfo, WinRTAbiImpl, @unchecked Sendable {
+        fileprivate typealias Bridge = IItemsRangeInfoBridge
+        fileprivate let _default: Bridge.SwiftABI
+        fileprivate nonisolated var thisPtr: WindowsFoundation.IInspectable { _default }
+        nonisolated fileprivate init(_ fromAbi: consuming ComPtr<Bridge.CABI>) {
+            _default = Bridge.SwiftABI(fromAbi)
+        }
+
+        /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.iitemsrangeinfo.rangeschanged)
+        fileprivate func rangesChanged(_ visibleRange: ItemIndexRange!, _ trackedItems: WindowsFoundation.AnyIVectorView<ItemIndexRange?>!) throws {
+            try _default.RangesChanged(visibleRange, trackedItems)
+        }
+
+        private nonisolated(unsafe) lazy var _IClosable: __ABI_Windows_Foundation.IClosable! = getInterfaceForCaching()
+        /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.iitemsrangeinfo.close)
+        fileprivate nonisolated func close() throws {
+            try _IClosable.Close()
+        }
+
+    }
+
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Data {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CData_CIItemsRangeInfo: WindowsFoundation.IID = .init(
+        Data1: 0xB8376D08, Data2: 0x85FB, Data3: 0x563B, Data4: ( 0x82,0x73,0x39,0xEF,0x2D,0x13,0x82,0x56 ) // B8376D08-85FB-563B-8273-39EF2D138256
+    ) 
+
+    public class IItemsRangeInfo: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CData_CIItemsRangeInfo }
+
+        open func RangesChanged(_ visibleRange: WinUI.ItemIndexRange?, _ trackedItems: WindowsFoundation.AnyIVectorView<WinUI.ItemIndexRange?>?) throws {
+            let trackedItemsWrapper = WinUI.__x_ABI_C__FIVectorView_1___x_ABI_CMicrosoft__CUI__CXaml__CData__CItemIndexRangeWrapper(trackedItems)
+            let _trackedItems = try! trackedItemsWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CData_CIItemsRangeInfo.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.RangesChanged(pThis, RawPointer(visibleRange), _trackedItems))
+            }
+        }
+
+    }
+
+    internal static nonisolated(unsafe) var IItemsRangeInfoVTable: __x_ABI_CMicrosoft_CUI_CXaml_CData_CIItemsRangeInfoVtbl = .init(
+        QueryInterface: { IItemsRangeInfoWrapper.queryInterface($0, $1, $2) },
+        AddRef: { IItemsRangeInfoWrapper.addRef($0) },
+        Release: { IItemsRangeInfoWrapper.release($0) },
+        GetIids: {
+            let size = MemoryLayout<WindowsFoundation.IID>.size
+            let iids = CoTaskMemAlloc(UInt64(size) * 4).assumingMemoryBound(to: WindowsFoundation.IID.self)
+            iids[0] = IUnknown.IID
+            iids[1] = IInspectable.IID
+            iids[2] = __ABI_Microsoft_UI_Xaml_Data.IItemsRangeInfoWrapper.IID
+            iids[3] = __ABI_Windows_Foundation.IClosableWrapper.IID
+            $1!.pointee = 4
+            $2!.pointee = iids
+            return S_OK
+        },
+
+        GetRuntimeClassName: {
+            _ = $0
+            let hstring = try! HString("Microsoft.UI.Xaml.Data.IItemsRangeInfo").detach()
+            $1!.pointee = hstring
+            return S_OK
+        },
+
+        GetTrustLevel: {
+            _ = $0
+            $1!.pointee = TrustLevel(rawValue: 0)
+            return S_OK
+        },
+
+        RangesChanged: {
+            do {
+                guard let __unwrapped__instance = IItemsRangeInfoWrapper.tryUnwrapFrom(raw: $0) else { return E_INVALIDARG }
+                let visibleRange: WinUI.ItemIndexRange? = __IMPL_Microsoft_UI_Xaml_Data.ItemIndexRangeBridge.from(abi: ComPtr($1))
+                let trackedItems: WindowsFoundation.AnyIVectorView<WinUI.ItemIndexRange?>? = WinUI.__x_ABI_C__FIVectorView_1___x_ABI_CMicrosoft__CUI__CXaml__CData__CItemIndexRangeWrapper.unwrapFrom(abi: ComPtr($2))
+                try MainActor.assumeIsolated {
+                    try __unwrapped__instance.rangesChanged(visibleRange, trackedItems)
+                }
+                return S_OK
+            } catch { return failWith(error: error) }
+        }
+    )
+
+    public typealias IItemsRangeInfoWrapper = InterfaceWrapperBase<__IMPL_Microsoft_UI_Xaml_Data.IItemsRangeInfoBridge>
+}
+@_spi(WinRTInternal)
+public class IItemsRangeInfoMaker: MakeFromAbi {
+    public typealias SwiftType = AnyIItemsRangeInfo
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        let swiftAbi: __ABI_Microsoft_UI_Xaml_Data.IItemsRangeInfo = try! abi.QueryInterface()
+        return __IMPL_Microsoft_UI_Xaml_Data.IItemsRangeInfoBridge.from(abi: RawPointer(swiftAbi))!
+    }
+}
+// MARK: - INotifyDataErrorInfo
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.inotifydataerrorinfo)
+@MainActor public protocol INotifyDataErrorInfo : WinRTInterface {
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.inotifydataerrorinfo.geterrors)
+    func getErrors(_ propertyName: String) throws -> WindowsFoundation.AnyIIterable<Any?>!
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.inotifydataerrorinfo.haserrors)
+    var hasErrors: Bool { get }
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.inotifydataerrorinfo.errorschanged)
+    var errorsChanged: Event<EventHandler<DataErrorsChangedEventArgs?>> { get }
+}
+
+extension INotifyDataErrorInfo {
+    public nonisolated func queryInterface(_ iid: WindowsFoundation.IID) -> IUnknownRef? {
+        switch iid {
+            case __ABI_Microsoft_UI_Xaml_Data.INotifyDataErrorInfoWrapper.IID:
+                let wrapper = __ABI_Microsoft_UI_Xaml_Data.INotifyDataErrorInfoWrapper(self)
+                return wrapper!.queryInterface(iid)
+            default: return nil
+        }
+    }
+}
+public typealias AnyINotifyDataErrorInfo = any INotifyDataErrorInfo
+
+// MARK: - INotifyDataErrorInfo Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Data {
+    public enum INotifyDataErrorInfoBridge : AbiInterfaceBridge {
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CData_CINotifyDataErrorInfo
+        public typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Data.INotifyDataErrorInfo
+        public typealias SwiftProjection = AnyINotifyDataErrorInfo
+        public static func from(abi: consuming ComPtr<CABI>?) -> SwiftProjection? {
+            guard let abi = abi else { return nil }
+            return INotifyDataErrorInfoImpl(abi)
+        }
+
+        public static func makeAbi() -> CABI {
+            let vtblPtr = withUnsafeMutablePointer(to: &__ABI_Microsoft_UI_Xaml_Data.INotifyDataErrorInfoVTable) { $0 }
+            return .init(lpVtbl: vtblPtr)
+        }
+    }
+
+    fileprivate class INotifyDataErrorInfoImpl: INotifyDataErrorInfo, WinRTAbiImpl, @unchecked Sendable {
+        fileprivate typealias Bridge = INotifyDataErrorInfoBridge
+        fileprivate let _default: Bridge.SwiftABI
+        fileprivate nonisolated var thisPtr: WindowsFoundation.IInspectable { _default }
+        nonisolated fileprivate init(_ fromAbi: consuming ComPtr<Bridge.CABI>) {
+            _default = Bridge.SwiftABI(fromAbi)
+        }
+
+        /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.inotifydataerrorinfo.geterrors)
+        fileprivate func getErrors(_ propertyName: String) throws -> WindowsFoundation.AnyIIterable<Any?>! {
+            try _default.GetErrors(propertyName)
+        }
+
+        /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.inotifydataerrorinfo.haserrors)
+        fileprivate var hasErrors : Bool {
+            get { try! _default.get_HasErrors() }
+        }
+
+        /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.inotifydataerrorinfo.errorschanged)
+        fileprivate lazy var errorsChanged : Event<EventHandler<DataErrorsChangedEventArgs?>> = {
+          .init(
+            add: { [weak self] handler in
+              try! MainActor.assumeIsolated {
+                guard let this = self?._default else { return .init() }
+                return try this.add_ErrorsChanged(handler)
+              }
+            },
+            remove: { [weak self] token in
+              try? MainActor.assumeIsolated {
+                try self?._default.remove_ErrorsChanged(token)
+              }
+            }
+          )
+        }()
+
+    }
+
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Data {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CData_CINotifyDataErrorInfo: WindowsFoundation.IID = .init(
+        Data1: 0x0EE6C2CC, Data2: 0x273E, Data3: 0x567D, Data4: ( 0xBC,0x0A,0x1D,0xD8,0x7E,0xE5,0x1E,0xBA ) // 0EE6C2CC-273E-567D-BC0A-1DD87EE51EBA
+    ) 
+
+    public class INotifyDataErrorInfo: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CData_CINotifyDataErrorInfo }
+
+        open func get_HasErrors() throws -> Bool {
+            var value: boolean = 0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CData_CINotifyDataErrorInfo.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_HasErrors(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        open func add_ErrorsChanged(_ handler: EventHandler<WinUI.DataErrorsChangedEventArgs?>?) throws -> EventRegistrationToken {
+            var token: EventRegistrationToken = .init()
+            let handlerWrapper = WinUI.__x_ABI_C__FIEventHandler_1___x_ABI_CMicrosoft__CUI__CXaml__CData__CDataErrorsChangedEventArgsWrapper(handler)
+            let _handler = try! handlerWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CData_CINotifyDataErrorInfo.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.add_ErrorsChanged(pThis, _handler, &token))
+            }
+            return token
+        }
+
+        open func remove_ErrorsChanged(_ token: EventRegistrationToken) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CData_CINotifyDataErrorInfo.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.remove_ErrorsChanged(pThis, token))
+            }
+        }
+
+        open func GetErrors(_ propertyName: String) throws -> WindowsFoundation.AnyIIterable<Any?>? {
+            let (result) = try ComPtrs.initialize { resultAbi in
+                let _propertyName = try! HString(propertyName)
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CData_CINotifyDataErrorInfo.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.GetErrors(pThis, _propertyName.get(), &resultAbi))
+                }
+            }
+            return WinUI.__x_ABI_C__FIIterable_1_IInspectableWrapper.unwrapFrom(abi: result)
+        }
+
+    }
+
+    internal static nonisolated(unsafe) var INotifyDataErrorInfoVTable: __x_ABI_CMicrosoft_CUI_CXaml_CData_CINotifyDataErrorInfoVtbl = .init(
+        QueryInterface: { INotifyDataErrorInfoWrapper.queryInterface($0, $1, $2) },
+        AddRef: { INotifyDataErrorInfoWrapper.addRef($0) },
+        Release: { INotifyDataErrorInfoWrapper.release($0) },
+        GetIids: {
+            let size = MemoryLayout<WindowsFoundation.IID>.size
+            let iids = CoTaskMemAlloc(UInt64(size) * 3).assumingMemoryBound(to: WindowsFoundation.IID.self)
+            iids[0] = IUnknown.IID
+            iids[1] = IInspectable.IID
+            iids[2] = __ABI_Microsoft_UI_Xaml_Data.INotifyDataErrorInfoWrapper.IID
+            $1!.pointee = 3
+            $2!.pointee = iids
+            return S_OK
+        },
+
+        GetRuntimeClassName: {
+            _ = $0
+            let hstring = try! HString("Microsoft.UI.Xaml.Data.INotifyDataErrorInfo").detach()
+            $1!.pointee = hstring
+            return S_OK
+        },
+
+        GetTrustLevel: {
+            _ = $0
+            $1!.pointee = TrustLevel(rawValue: 0)
+            return S_OK
+        },
+
+        get_HasErrors: {
+            guard let __unwrapped__instance = INotifyDataErrorInfoWrapper.tryUnwrapFrom(raw: $0) else { return E_INVALIDARG }
+            let value = MainActor.assumeIsolated {
+                __unwrapped__instance.hasErrors
+            }
+            $1?.initialize(to: .init(from: value))
+            return S_OK
+        },
+
+        add_ErrorsChanged: {
+            guard let __unwrapped__instance = INotifyDataErrorInfoWrapper.tryUnwrapFrom(raw: $0) else { return E_INVALIDARG }
+            guard let handler = WinUI.__x_ABI_C__FIEventHandler_1___x_ABI_CMicrosoft__CUI__CXaml__CData__CDataErrorsChangedEventArgsWrapper.unwrapFrom(abi: ComPtr($1)) else { return E_INVALIDARG }
+            let token = MainActor.assumeIsolated {
+                __unwrapped__instance.errorsChanged.addHandler(handler)
+            }
+            $2?.initialize(to: .from(swift: token))
+            return S_OK
+        },
+
+        remove_ErrorsChanged: {
+            guard let __unwrapped__instance = INotifyDataErrorInfoWrapper.tryUnwrapFrom(raw: $0) else { return E_INVALIDARG }
+            let token: EventRegistrationToken = $1
+            MainActor.assumeIsolated {
+                __unwrapped__instance.errorsChanged.removeHandler(token)
+            }
+            return S_OK
+        },
+
+        GetErrors: {
+            do {
+                guard let __unwrapped__instance = INotifyDataErrorInfoWrapper.tryUnwrapFrom(raw: $0) else { return E_INVALIDARG }
+                let propertyName: String = .init(from: $1)
+                let result = try MainActor.assumeIsolated {
+                    try __unwrapped__instance.getErrors(propertyName)
+                }
+                let resultWrapper = WinUI.__x_ABI_C__FIIterable_1_IInspectableWrapper(result)
+                resultWrapper?.copyTo($2)
+                return S_OK
+            } catch { return failWith(error: error) }
+        }
+    )
+
+    public typealias INotifyDataErrorInfoWrapper = InterfaceWrapperBase<__IMPL_Microsoft_UI_Xaml_Data.INotifyDataErrorInfoBridge>
+}
+@_spi(WinRTInternal)
+public class INotifyDataErrorInfoMaker: MakeFromAbi {
+    public typealias SwiftType = AnyINotifyDataErrorInfo
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        let swiftAbi: __ABI_Microsoft_UI_Xaml_Data.INotifyDataErrorInfo = try! abi.QueryInterface()
+        return __IMPL_Microsoft_UI_Xaml_Data.INotifyDataErrorInfoBridge.from(abi: RawPointer(swiftAbi))!
+    }
+}
 // MARK: - INotifyPropertyChanged
 
 /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.inotifypropertychanged)
@@ -863,6 +2195,358 @@ public class INotifyPropertyChangedMaker: MakeFromAbi {
     public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
         let swiftAbi: __ABI_Microsoft_UI_Xaml_Data.INotifyPropertyChanged = try! abi.QueryInterface()
         return __IMPL_Microsoft_UI_Xaml_Data.INotifyPropertyChangedBridge.from(abi: RawPointer(swiftAbi))!
+    }
+}
+// MARK: - ISelectionInfo
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.iselectioninfo)
+@MainActor public protocol ISelectionInfo : WinRTInterface {
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.iselectioninfo.selectrange)
+    func selectRange(_ itemIndexRange: WinUI.ItemIndexRange!) throws
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.iselectioninfo.deselectrange)
+    func deselectRange(_ itemIndexRange: WinUI.ItemIndexRange!) throws
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.iselectioninfo.isselected)
+    func isSelected(_ index: Int32) throws -> Bool
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.iselectioninfo.getselectedranges)
+    func getSelectedRanges() throws -> WindowsFoundation.AnyIVectorView<WinUI.ItemIndexRange?>!
+}
+
+extension ISelectionInfo {
+    public nonisolated func queryInterface(_ iid: WindowsFoundation.IID) -> IUnknownRef? {
+        switch iid {
+            case __ABI_Microsoft_UI_Xaml_Data.ISelectionInfoWrapper.IID:
+                let wrapper = __ABI_Microsoft_UI_Xaml_Data.ISelectionInfoWrapper(self)
+                return wrapper!.queryInterface(iid)
+            default: return nil
+        }
+    }
+}
+public typealias AnyISelectionInfo = any ISelectionInfo
+
+// MARK: - ISelectionInfo Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Data {
+    public enum ISelectionInfoBridge : AbiInterfaceBridge {
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CData_CISelectionInfo
+        public typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Data.ISelectionInfo
+        public typealias SwiftProjection = AnyISelectionInfo
+        public static func from(abi: consuming ComPtr<CABI>?) -> SwiftProjection? {
+            guard let abi = abi else { return nil }
+            return ISelectionInfoImpl(abi)
+        }
+
+        public static func makeAbi() -> CABI {
+            let vtblPtr = withUnsafeMutablePointer(to: &__ABI_Microsoft_UI_Xaml_Data.ISelectionInfoVTable) { $0 }
+            return .init(lpVtbl: vtblPtr)
+        }
+    }
+
+    fileprivate class ISelectionInfoImpl: ISelectionInfo, WinRTAbiImpl, @unchecked Sendable {
+        fileprivate typealias Bridge = ISelectionInfoBridge
+        fileprivate let _default: Bridge.SwiftABI
+        fileprivate nonisolated var thisPtr: WindowsFoundation.IInspectable { _default }
+        nonisolated fileprivate init(_ fromAbi: consuming ComPtr<Bridge.CABI>) {
+            _default = Bridge.SwiftABI(fromAbi)
+        }
+
+        /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.iselectioninfo.selectrange)
+        fileprivate func selectRange(_ itemIndexRange: ItemIndexRange!) throws {
+            try _default.SelectRange(itemIndexRange)
+        }
+
+        /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.iselectioninfo.deselectrange)
+        fileprivate func deselectRange(_ itemIndexRange: ItemIndexRange!) throws {
+            try _default.DeselectRange(itemIndexRange)
+        }
+
+        /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.iselectioninfo.isselected)
+        fileprivate func isSelected(_ index: Int32) throws -> Bool {
+            try _default.IsSelected(index)
+        }
+
+        /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.iselectioninfo.getselectedranges)
+        fileprivate func getSelectedRanges() throws -> WindowsFoundation.AnyIVectorView<ItemIndexRange?>! {
+            try _default.GetSelectedRanges()
+        }
+
+    }
+
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Data {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CData_CISelectionInfo: WindowsFoundation.IID = .init(
+        Data1: 0x1B84C26B, Data2: 0x9532, Data3: 0x5803, Data4: ( 0x93,0x5B,0xA0,0x3B,0xF7,0xE8,0x75,0xDC ) // 1B84C26B-9532-5803-935B-A03BF7E875DC
+    ) 
+
+    public class ISelectionInfo: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CData_CISelectionInfo }
+
+        open func SelectRange(_ itemIndexRange: WinUI.ItemIndexRange?) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CData_CISelectionInfo.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.SelectRange(pThis, RawPointer(itemIndexRange)))
+            }
+        }
+
+        open func DeselectRange(_ itemIndexRange: WinUI.ItemIndexRange?) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CData_CISelectionInfo.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.DeselectRange(pThis, RawPointer(itemIndexRange)))
+            }
+        }
+
+        open func IsSelected(_ index: Int32) throws -> Bool {
+            var result: boolean = 0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CData_CISelectionInfo.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.IsSelected(pThis, index, &result))
+            }
+            return .init(from: result)
+        }
+
+        open func GetSelectedRanges() throws -> WindowsFoundation.AnyIVectorView<WinUI.ItemIndexRange?>? {
+            let (result) = try ComPtrs.initialize { resultAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CData_CISelectionInfo.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.GetSelectedRanges(pThis, &resultAbi))
+                }
+            }
+            return WinUI.__x_ABI_C__FIVectorView_1___x_ABI_CMicrosoft__CUI__CXaml__CData__CItemIndexRangeWrapper.unwrapFrom(abi: result)
+        }
+
+    }
+
+    internal static nonisolated(unsafe) var ISelectionInfoVTable: __x_ABI_CMicrosoft_CUI_CXaml_CData_CISelectionInfoVtbl = .init(
+        QueryInterface: { ISelectionInfoWrapper.queryInterface($0, $1, $2) },
+        AddRef: { ISelectionInfoWrapper.addRef($0) },
+        Release: { ISelectionInfoWrapper.release($0) },
+        GetIids: {
+            let size = MemoryLayout<WindowsFoundation.IID>.size
+            let iids = CoTaskMemAlloc(UInt64(size) * 3).assumingMemoryBound(to: WindowsFoundation.IID.self)
+            iids[0] = IUnknown.IID
+            iids[1] = IInspectable.IID
+            iids[2] = __ABI_Microsoft_UI_Xaml_Data.ISelectionInfoWrapper.IID
+            $1!.pointee = 3
+            $2!.pointee = iids
+            return S_OK
+        },
+
+        GetRuntimeClassName: {
+            _ = $0
+            let hstring = try! HString("Microsoft.UI.Xaml.Data.ISelectionInfo").detach()
+            $1!.pointee = hstring
+            return S_OK
+        },
+
+        GetTrustLevel: {
+            _ = $0
+            $1!.pointee = TrustLevel(rawValue: 0)
+            return S_OK
+        },
+
+        SelectRange: {
+            do {
+                guard let __unwrapped__instance = ISelectionInfoWrapper.tryUnwrapFrom(raw: $0) else { return E_INVALIDARG }
+                let itemIndexRange: WinUI.ItemIndexRange? = __IMPL_Microsoft_UI_Xaml_Data.ItemIndexRangeBridge.from(abi: ComPtr($1))
+                try MainActor.assumeIsolated {
+                    try __unwrapped__instance.selectRange(itemIndexRange)
+                }
+                return S_OK
+            } catch { return failWith(error: error) }
+        },
+
+        DeselectRange: {
+            do {
+                guard let __unwrapped__instance = ISelectionInfoWrapper.tryUnwrapFrom(raw: $0) else { return E_INVALIDARG }
+                let itemIndexRange: WinUI.ItemIndexRange? = __IMPL_Microsoft_UI_Xaml_Data.ItemIndexRangeBridge.from(abi: ComPtr($1))
+                try MainActor.assumeIsolated {
+                    try __unwrapped__instance.deselectRange(itemIndexRange)
+                }
+                return S_OK
+            } catch { return failWith(error: error) }
+        },
+
+        IsSelected: {
+            do {
+                guard let __unwrapped__instance = ISelectionInfoWrapper.tryUnwrapFrom(raw: $0) else { return E_INVALIDARG }
+                let index: Int32 = $1
+                let result = try MainActor.assumeIsolated {
+                    try __unwrapped__instance.isSelected(index)
+                }
+                $2?.initialize(to: .init(from: result))
+                return S_OK
+            } catch { return failWith(error: error) }
+        },
+
+        GetSelectedRanges: {
+            do {
+                guard let __unwrapped__instance = ISelectionInfoWrapper.tryUnwrapFrom(raw: $0) else { return E_INVALIDARG }
+                let result = try MainActor.assumeIsolated {
+                    try __unwrapped__instance.getSelectedRanges()
+                }
+                let resultWrapper = WinUI.__x_ABI_C__FIVectorView_1___x_ABI_CMicrosoft__CUI__CXaml__CData__CItemIndexRangeWrapper(result)
+                resultWrapper?.copyTo($1)
+                return S_OK
+            } catch { return failWith(error: error) }
+        }
+    )
+
+    public typealias ISelectionInfoWrapper = InterfaceWrapperBase<__IMPL_Microsoft_UI_Xaml_Data.ISelectionInfoBridge>
+}
+@_spi(WinRTInternal)
+public class ISelectionInfoMaker: MakeFromAbi {
+    public typealias SwiftType = AnyISelectionInfo
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        let swiftAbi: __ABI_Microsoft_UI_Xaml_Data.ISelectionInfo = try! abi.QueryInterface()
+        return __IMPL_Microsoft_UI_Xaml_Data.ISelectionInfoBridge.from(abi: RawPointer(swiftAbi))!
+    }
+}
+// MARK: - ISupportIncrementalLoading
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.isupportincrementalloading)
+@MainActor public protocol ISupportIncrementalLoading : WinRTInterface {
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.isupportincrementalloading.loadmoreitemsasync)
+    func loadMoreItemsAsync(_ count: UInt32) throws -> WindowsFoundation.AnyIAsyncOperation<WinUI.LoadMoreItemsResult>!
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.isupportincrementalloading.hasmoreitems)
+    var hasMoreItems: Bool { get }
+}
+
+extension ISupportIncrementalLoading {
+    public nonisolated func queryInterface(_ iid: WindowsFoundation.IID) -> IUnknownRef? {
+        switch iid {
+            case __ABI_Microsoft_UI_Xaml_Data.ISupportIncrementalLoadingWrapper.IID:
+                let wrapper = __ABI_Microsoft_UI_Xaml_Data.ISupportIncrementalLoadingWrapper(self)
+                return wrapper!.queryInterface(iid)
+            default: return nil
+        }
+    }
+}
+public typealias AnyISupportIncrementalLoading = any ISupportIncrementalLoading
+
+// MARK: - ISupportIncrementalLoading Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Data {
+    public enum ISupportIncrementalLoadingBridge : AbiInterfaceBridge {
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CData_CISupportIncrementalLoading
+        public typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Data.ISupportIncrementalLoading
+        public typealias SwiftProjection = AnyISupportIncrementalLoading
+        public static func from(abi: consuming ComPtr<CABI>?) -> SwiftProjection? {
+            guard let abi = abi else { return nil }
+            return ISupportIncrementalLoadingImpl(abi)
+        }
+
+        public static func makeAbi() -> CABI {
+            let vtblPtr = withUnsafeMutablePointer(to: &__ABI_Microsoft_UI_Xaml_Data.ISupportIncrementalLoadingVTable) { $0 }
+            return .init(lpVtbl: vtblPtr)
+        }
+    }
+
+    fileprivate class ISupportIncrementalLoadingImpl: ISupportIncrementalLoading, WinRTAbiImpl, @unchecked Sendable {
+        fileprivate typealias Bridge = ISupportIncrementalLoadingBridge
+        fileprivate let _default: Bridge.SwiftABI
+        fileprivate nonisolated var thisPtr: WindowsFoundation.IInspectable { _default }
+        nonisolated fileprivate init(_ fromAbi: consuming ComPtr<Bridge.CABI>) {
+            _default = Bridge.SwiftABI(fromAbi)
+        }
+
+        /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.isupportincrementalloading.loadmoreitemsasync)
+        fileprivate func loadMoreItemsAsync(_ count: UInt32) throws -> WindowsFoundation.AnyIAsyncOperation<LoadMoreItemsResult>! {
+            try _default.LoadMoreItemsAsync(count)
+        }
+
+        /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.isupportincrementalloading.hasmoreitems)
+        fileprivate var hasMoreItems : Bool {
+            get { try! _default.get_HasMoreItems() }
+        }
+
+    }
+
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Data {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CData_CISupportIncrementalLoading: WindowsFoundation.IID = .init(
+        Data1: 0xD8F9B586, Data2: 0xA64A, Data3: 0x5FF8, Data4: ( 0x86,0x8E,0x20,0x4E,0x14,0x4F,0x2C,0xF4 ) // D8F9B586-A64A-5FF8-868E-204E144F2CF4
+    ) 
+
+    public class ISupportIncrementalLoading: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CData_CISupportIncrementalLoading }
+
+        open func LoadMoreItemsAsync(_ count: UInt32) throws -> WindowsFoundation.AnyIAsyncOperation<WinUI.LoadMoreItemsResult>? {
+            let (operation) = try ComPtrs.initialize { operationAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CData_CISupportIncrementalLoading.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.LoadMoreItemsAsync(pThis, count, &operationAbi))
+                }
+            }
+            return WinUI.__x_ABI_C__FIAsyncOperation_1___x_ABI_CMicrosoft__CUI__CXaml__CData__CLoadMoreItemsResultWrapper.unwrapFrom(abi: operation)
+        }
+
+        open func get_HasMoreItems() throws -> Bool {
+            var value: boolean = 0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CData_CISupportIncrementalLoading.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_HasMoreItems(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+    }
+
+    internal static nonisolated(unsafe) var ISupportIncrementalLoadingVTable: __x_ABI_CMicrosoft_CUI_CXaml_CData_CISupportIncrementalLoadingVtbl = .init(
+        QueryInterface: { ISupportIncrementalLoadingWrapper.queryInterface($0, $1, $2) },
+        AddRef: { ISupportIncrementalLoadingWrapper.addRef($0) },
+        Release: { ISupportIncrementalLoadingWrapper.release($0) },
+        GetIids: {
+            let size = MemoryLayout<WindowsFoundation.IID>.size
+            let iids = CoTaskMemAlloc(UInt64(size) * 3).assumingMemoryBound(to: WindowsFoundation.IID.self)
+            iids[0] = IUnknown.IID
+            iids[1] = IInspectable.IID
+            iids[2] = __ABI_Microsoft_UI_Xaml_Data.ISupportIncrementalLoadingWrapper.IID
+            $1!.pointee = 3
+            $2!.pointee = iids
+            return S_OK
+        },
+
+        GetRuntimeClassName: {
+            _ = $0
+            let hstring = try! HString("Microsoft.UI.Xaml.Data.ISupportIncrementalLoading").detach()
+            $1!.pointee = hstring
+            return S_OK
+        },
+
+        GetTrustLevel: {
+            _ = $0
+            $1!.pointee = TrustLevel(rawValue: 0)
+            return S_OK
+        },
+
+        LoadMoreItemsAsync: {
+            do {
+                guard let __unwrapped__instance = ISupportIncrementalLoadingWrapper.tryUnwrapFrom(raw: $0) else { return E_INVALIDARG }
+                let count: UInt32 = $1
+                let operation = try MainActor.assumeIsolated {
+                    try __unwrapped__instance.loadMoreItemsAsync(count)
+                }
+                let operationWrapper = WinUI.__x_ABI_C__FIAsyncOperation_1___x_ABI_CMicrosoft__CUI__CXaml__CData__CLoadMoreItemsResultWrapper(operation)
+                operationWrapper?.copyTo($2)
+                return S_OK
+            } catch { return failWith(error: error) }
+        },
+
+        get_HasMoreItems: {
+            guard let __unwrapped__instance = ISupportIncrementalLoadingWrapper.tryUnwrapFrom(raw: $0) else { return E_INVALIDARG }
+            let value = MainActor.assumeIsolated {
+                __unwrapped__instance.hasMoreItems
+            }
+            $1?.initialize(to: .init(from: value))
+            return S_OK
+        }
+    )
+
+    public typealias ISupportIncrementalLoadingWrapper = InterfaceWrapperBase<__IMPL_Microsoft_UI_Xaml_Data.ISupportIncrementalLoadingBridge>
+}
+@_spi(WinRTInternal)
+public class ISupportIncrementalLoadingMaker: MakeFromAbi {
+    public typealias SwiftType = AnyISupportIncrementalLoading
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        let swiftAbi: __ABI_Microsoft_UI_Xaml_Data.ISupportIncrementalLoading = try! abi.QueryInterface()
+        return __IMPL_Microsoft_UI_Xaml_Data.ISupportIncrementalLoadingBridge.from(abi: RawPointer(swiftAbi))!
     }
 }
 // MARK: - IValueConverter
@@ -1730,6 +3414,567 @@ extension __ABI_Microsoft_UI_Xaml_Data {
 
     public class IBindingExpressionBaseFactory: WindowsFoundation.IInspectable, @unchecked Sendable {
         override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CData_CIBindingExpressionBaseFactory }
+
+    }
+
+}
+// MARK: - BindingOperations
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.bindingoperations)
+@MainActor
+public final class BindingOperations : WinRTClass, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Data.IBindingOperations
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CData_CIBindingOperations
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    private static nonisolated let _IBindingOperationsStatics: __ABI_Microsoft_UI_Xaml_Data.IBindingOperationsStatics = try! RoGetActivationFactory("Microsoft.UI.Xaml.Data.BindingOperations")
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.bindingoperations.setbinding)
+    public static func setBinding(_ target: WinUI.DependencyObject!, _ dp: WinUI.DependencyProperty!, _ binding: BindingBase!) throws {
+        try _IBindingOperationsStatics.SetBinding(target, dp, binding)
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - BindingOperations Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Data {
+    public enum BindingOperationsBridge: AbiBridge {
+        public typealias SwiftProjection = BindingOperations
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CData_CIBindingOperations
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CData_CIBindingOperations>?) -> BindingOperations? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class BindingOperationsMaker: MakeFromAbi {
+    public typealias SwiftType = BindingOperations
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return BindingOperations(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Data {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CData_CIBindingOperations: WindowsFoundation.IID = .init(
+        Data1: 0x9A319B95, Data2: 0xAABE, Data3: 0x5075, Data4: ( 0xB2,0x27,0x8E,0xB0,0x7E,0x44,0x3D,0x8B ) // 9A319B95-AABE-5075-B227-8EB07E443D8B
+    ) 
+
+    public class IBindingOperations: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CData_CIBindingOperations }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CData_CIBindingOperationsStatics: WindowsFoundation.IID = .init(
+        Data1: 0x1E1BDBD3, Data2: 0xFCA5, Data3: 0x5C85, Data4: ( 0xB8,0x7D,0xB5,0x04,0xCD,0x8F,0xA8,0xAC ) // 1E1BDBD3-FCA5-5C85-B87D-B504CD8FA8AC
+    ) 
+
+    public class IBindingOperationsStatics: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CData_CIBindingOperationsStatics }
+
+        public func SetBinding(_ target: WinUI.DependencyObject?, _ dp: WinUI.DependencyProperty?, _ binding: WinUI.BindingBase?) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CData_CIBindingOperationsStatics.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.SetBinding(pThis, RawPointer(target), RawPointer(dp), RawPointer(binding)))
+            }
+        }
+
+    }
+
+}
+// MARK: - CollectionViewSource
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.collectionviewsource)
+@MainActor
+public final class CollectionViewSource : WinUI.DependencyObject, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Data.ICollectionViewSource
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CData_CICollectionViewSource
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi: fromAbi)
+    }
+
+    private static nonisolated let _defaultFactory: WindowsFoundation.IActivationFactory = try! RoGetActivationFactory("Microsoft.UI.Xaml.Data.CollectionViewSource")
+    nonisolated override public init() {
+        super.init(fromAbi: try! Self._defaultFactory.ActivateInstance())
+    }
+
+    private static nonisolated let _ICollectionViewSourceStatics: __ABI_Microsoft_UI_Xaml_Data.ICollectionViewSourceStatics = try! RoGetActivationFactory("Microsoft.UI.Xaml.Data.CollectionViewSource")
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.collectionviewsource.issourcegroupedproperty)
+    public static var isSourceGroupedProperty : WinUI.DependencyProperty! {
+        get { try! _ICollectionViewSourceStatics.get_IsSourceGroupedProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.collectionviewsource.itemspathproperty)
+    public static var itemsPathProperty : WinUI.DependencyProperty! {
+        get { try! _ICollectionViewSourceStatics.get_ItemsPathProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.collectionviewsource.sourceproperty)
+    public static var sourceProperty : WinUI.DependencyProperty! {
+        get { try! _ICollectionViewSourceStatics.get_SourceProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.collectionviewsource.viewproperty)
+    public static var viewProperty : WinUI.DependencyProperty! {
+        get { try! _ICollectionViewSourceStatics.get_ViewProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.collectionviewsource.issourcegrouped)
+    public var isSourceGrouped : Bool {
+        get { try! _default.get_IsSourceGrouped() }
+        set { try! _default.put_IsSourceGrouped(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.collectionviewsource.itemspath)
+    public var itemsPath : WinUI.PropertyPath! {
+        get { try! _default.get_ItemsPath() }
+        set { try! _default.put_ItemsPath(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.collectionviewsource.source)
+    public var source : Any! {
+        get { try! _default.get_Source() }
+        set { try! _default.put_Source(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.collectionviewsource.view)
+    public var view : AnyICollectionView! {
+        get { try! _default.get_View() }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - CollectionViewSource Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Data {
+    public enum CollectionViewSourceBridge: AbiBridge {
+        public typealias SwiftProjection = CollectionViewSource
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CData_CICollectionViewSource
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CData_CICollectionViewSource>?) -> CollectionViewSource? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class CollectionViewSourceMaker: MakeFromAbi {
+    public typealias SwiftType = CollectionViewSource
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return CollectionViewSource(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Data {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CData_CICollectionViewSource: WindowsFoundation.IID = .init(
+        Data1: 0xA45E3B3A, Data2: 0xF31E, Data3: 0x5BBB, Data4: ( 0x8A,0x7C,0x70,0xCF,0x5C,0x64,0xBC,0x3F ) // A45E3B3A-F31E-5BBB-8A7C-70CF5C64BC3F
+    ) 
+
+    public class ICollectionViewSource: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CData_CICollectionViewSource }
+
+        public func get_Source() throws -> Any? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CData_CICollectionViewSource.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_Source(pThis, &valueAbi))
+                }
+            }
+            return __ABI_.AnyWrapper.unwrapFrom(abi: value)
+        }
+
+        public func put_Source(_ value: Any?) throws {
+            let valueWrapper = __ABI_.AnyWrapper(value)
+            let _value = try! valueWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CData_CICollectionViewSource.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_Source(pThis, _value))
+            }
+        }
+
+        public func get_View() throws -> WinUI.AnyICollectionView? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CData_CICollectionViewSource.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_View(pThis, &valueAbi))
+                }
+            }
+            return __ABI_Microsoft_UI_Xaml_Data.ICollectionViewWrapper.unwrapFrom(abi: value)
+        }
+
+        public func get_IsSourceGrouped() throws -> Bool {
+            var value: boolean = 0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CData_CICollectionViewSource.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_IsSourceGrouped(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func put_IsSourceGrouped(_ value: Bool) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CData_CICollectionViewSource.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_IsSourceGrouped(pThis, .init(from: value)))
+            }
+        }
+
+        public func get_ItemsPath() throws -> WinUI.PropertyPath? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CData_CICollectionViewSource.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_ItemsPath(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.PropertyPathBridge.from(abi: value)
+        }
+
+        public func put_ItemsPath(_ value: WinUI.PropertyPath?) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CData_CICollectionViewSource.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_ItemsPath(pThis, RawPointer(value)))
+            }
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CData_CICollectionViewSourceStatics: WindowsFoundation.IID = .init(
+        Data1: 0xE282F10F, Data2: 0xD4B1, Data3: 0x5769, Data4: ( 0x8A,0x11,0x30,0xF7,0x39,0xE6,0x11,0x3B ) // E282F10F-D4B1-5769-8A11-30F739E6113B
+    ) 
+
+    public class ICollectionViewSourceStatics: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CData_CICollectionViewSourceStatics }
+
+        public func get_SourceProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CData_CICollectionViewSourceStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_SourceProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_ViewProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CData_CICollectionViewSourceStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_ViewProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_IsSourceGroupedProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CData_CICollectionViewSourceStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_IsSourceGroupedProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_ItemsPathProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CData_CICollectionViewSourceStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_ItemsPathProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+    }
+
+}
+// MARK: - CurrentChangingEventArgs
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.currentchangingeventargs)
+@MainActor
+open class CurrentChangingEventArgs : WinRTClass, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Data.ICurrentChangingEventArgs
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CData_CICurrentChangingEventArgs
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override open func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated public init<Composable: ComposableImpl>(
+        composing: Composable.Type,
+        _ createCallback: (UnsealedWinRTClassWrapper<Composable>?, inout WindowsFoundation.IInspectable?) -> Composable.Default.SwiftABI)
+    {
+        super.init()
+        MakeComposed(composing: composing, (self as! Composable.Class), createCallback)
+    }
+    nonisolated override open func queryInterface(_ iid: WindowsFoundation.IID) -> IUnknownRef? {
+        return super.queryInterface(iid)
+    }
+    private static nonisolated(unsafe) var _ICurrentChangingEventArgsFactory : __ABI_Microsoft_UI_Xaml_Data.ICurrentChangingEventArgsFactory =  try! RoGetActivationFactory("Microsoft.UI.Xaml.Data.CurrentChangingEventArgs")
+
+    nonisolated override public init() {
+        super.init()
+        MakeComposed(composing: __IMPL_Microsoft_UI_Xaml_Data.CurrentChangingEventArgsBridge.Composable.self, self) { baseInterface, innerInterface in 
+            try! Self._ICurrentChangingEventArgsFactory.CreateInstance(baseInterface, &innerInterface)
+        }
+    }
+
+    nonisolated public init(_ isCancelable: Bool) {
+        super.init()
+        MakeComposed(composing: __IMPL_Microsoft_UI_Xaml_Data.CurrentChangingEventArgsBridge.Composable.self, self) { baseInterface, innerInterface in 
+            try! Self._ICurrentChangingEventArgsFactory.CreateWithCancelableParameter(isCancelable, baseInterface, &innerInterface)
+        }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.currentchangingeventargs.cancel)
+    public var cancel : Bool {
+        get { try! _default.get_Cancel() }
+        set { try! _default.put_Cancel(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.currentchangingeventargs.iscancelable)
+    public var isCancelable : Bool {
+        get { try! _default.get_IsCancelable() }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - CurrentChangingEventArgs Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Data {
+    public enum CurrentChangingEventArgsBridge: ComposableBridge {
+        public typealias SwiftProjection = CurrentChangingEventArgs
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CData_CICurrentChangingEventArgs
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CData_CICurrentChangingEventArgs>?) -> CurrentChangingEventArgs? {
+            guard let abi = abi else { return nil }
+            return UnsealedWinRTClassWrapper<Composable>.unwrapFrom(base: abi)
+        }
+        public enum ICurrentChangingEventArgs : ComposableImpl {
+            public typealias CABI = C_IInspectable
+            public typealias SwiftABI = WindowsFoundation.IInspectable
+            public typealias Class = CurrentChangingEventArgs
+            public typealias SwiftProjection = WinRTClassWeakReference<Class>
+            public enum Default : AbiInterface {
+                public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CData_CICurrentChangingEventArgs
+                public typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Data.ICurrentChangingEventArgs
+            }
+        }
+        @_spi(WinRTInternal)
+        public typealias Composable = ICurrentChangingEventArgs
+    }
+
+}
+@_spi(WinRTInternal)
+public class CurrentChangingEventArgsMaker: MakeFromAbi {
+    public typealias SwiftType = CurrentChangingEventArgs
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return CurrentChangingEventArgs(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Data {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CData_CICurrentChangingEventArgs: WindowsFoundation.IID = .init(
+        Data1: 0x63E42ED6, Data2: 0xE14A, Data3: 0x51EA, Data4: ( 0x9C,0xB1,0x72,0xF9,0xC9,0x07,0xDC,0x80 ) // 63E42ED6-E14A-51EA-9CB1-72F9C907DC80
+    ) 
+
+    public class ICurrentChangingEventArgs: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CData_CICurrentChangingEventArgs }
+
+        public func get_Cancel() throws -> Bool {
+            var value: boolean = 0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CData_CICurrentChangingEventArgs.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Cancel(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func put_Cancel(_ value: Bool) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CData_CICurrentChangingEventArgs.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_Cancel(pThis, .init(from: value)))
+            }
+        }
+
+        public func get_IsCancelable() throws -> Bool {
+            var value: boolean = 0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CData_CICurrentChangingEventArgs.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_IsCancelable(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CData_CICurrentChangingEventArgsFactory: WindowsFoundation.IID = .init(
+        Data1: 0x3670F48A, Data2: 0xAC2C, Data3: 0x5352, Data4: ( 0x8A,0x4B,0x6B,0x97,0x7A,0x08,0xE5,0xF8 ) // 3670F48A-AC2C-5352-8A4B-6B977A08E5F8
+    ) 
+
+    public class ICurrentChangingEventArgsFactory: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CData_CICurrentChangingEventArgsFactory }
+
+        public func CreateInstance(_ baseInterface: UnsealedWinRTClassWrapper<__IMPL_Microsoft_UI_Xaml_Data.CurrentChangingEventArgsBridge.Composable>?, _ innerInterface: inout WindowsFoundation.IInspectable?) throws -> ICurrentChangingEventArgs {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                let _baseInterface = baseInterface?.toIInspectableABI { $0 }
+                let (_innerInterface) = try ComPtrs.initialize { _innerInterfaceAbi in
+                    _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CData_CICurrentChangingEventArgsFactory.self) { pThis in
+                        try CHECKED(pThis.pointee.lpVtbl.pointee.CreateInstance(pThis, _baseInterface, &_innerInterfaceAbi, &valueAbi))
+                    }
+                }
+                innerInterface = WindowsFoundation.IInspectable(_innerInterface!)
+            }
+            return ICurrentChangingEventArgs(value!)
+        }
+
+        public func CreateWithCancelableParameter(_ isCancelable: Bool, _ baseInterface: UnsealedWinRTClassWrapper<__IMPL_Microsoft_UI_Xaml_Data.CurrentChangingEventArgsBridge.Composable>?, _ innerInterface: inout WindowsFoundation.IInspectable?) throws -> ICurrentChangingEventArgs {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                let _baseInterface = baseInterface?.toIInspectableABI { $0 }
+                let (_innerInterface) = try ComPtrs.initialize { _innerInterfaceAbi in
+                    _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CData_CICurrentChangingEventArgsFactory.self) { pThis in
+                        try CHECKED(pThis.pointee.lpVtbl.pointee.CreateWithCancelableParameter(pThis, .init(from: isCancelable), _baseInterface, &_innerInterfaceAbi, &valueAbi))
+                    }
+                }
+                innerInterface = WindowsFoundation.IInspectable(_innerInterface!)
+            }
+            return ICurrentChangingEventArgs(value!)
+        }
+
+    }
+
+}
+// MARK: - DataErrorsChangedEventArgs
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.dataerrorschangedeventargs)
+@MainActor
+public final class DataErrorsChangedEventArgs : WinRTClass, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Data.IDataErrorsChangedEventArgs
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CData_CIDataErrorsChangedEventArgs
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    private static nonisolated let _IDataErrorsChangedEventArgsFactory: __ABI_Microsoft_UI_Xaml_Data.IDataErrorsChangedEventArgsFactory = try! RoGetActivationFactory("Microsoft.UI.Xaml.Data.DataErrorsChangedEventArgs")
+    nonisolated public init(_ name: String) {
+        super.init(try! Self._IDataErrorsChangedEventArgsFactory.CreateInstance(name))
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.dataerrorschangedeventargs.propertyname)
+    public var propertyName : String {
+        get { try! _default.get_PropertyName() }
+        set { try! _default.put_PropertyName(newValue) }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - DataErrorsChangedEventArgs Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Data {
+    public enum DataErrorsChangedEventArgsBridge: AbiBridge {
+        public typealias SwiftProjection = DataErrorsChangedEventArgs
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CData_CIDataErrorsChangedEventArgs
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CData_CIDataErrorsChangedEventArgs>?) -> DataErrorsChangedEventArgs? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class DataErrorsChangedEventArgsMaker: MakeFromAbi {
+    public typealias SwiftType = DataErrorsChangedEventArgs
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return DataErrorsChangedEventArgs(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Data {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CData_CIDataErrorsChangedEventArgs: WindowsFoundation.IID = .init(
+        Data1: 0xD026DD64, Data2: 0x5F26, Data3: 0x5F15, Data4: ( 0xA8,0x6A,0x0D,0xEC,0x8A,0x43,0x17,0x96 ) // D026DD64-5F26-5F15-A86A-0DEC8A431796
+    ) 
+
+    public class IDataErrorsChangedEventArgs: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CData_CIDataErrorsChangedEventArgs }
+
+        public func get_PropertyName() throws -> String {
+            var value: HSTRING?
+            defer {
+                WindowsDeleteString(value)
+            }
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CData_CIDataErrorsChangedEventArgs.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_PropertyName(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func put_PropertyName(_ value: String) throws {
+            let _value = try! HString(value)
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CData_CIDataErrorsChangedEventArgs.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_PropertyName(pThis, _value.get()))
+            }
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CData_CIDataErrorsChangedEventArgsFactory: WindowsFoundation.IID = .init(
+        Data1: 0x62D0BD1E, Data2: 0xB85F, Data3: 0x5FCC, Data4: ( 0x84,0x2A,0x7C,0xB0,0xDD,0xA3,0x7F,0xE5 ) // 62D0BD1E-B85F-5FCC-842A-7CB0DDA37FE5
+    ) 
+
+    public class IDataErrorsChangedEventArgsFactory: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CData_CIDataErrorsChangedEventArgsFactory }
+
+        public func CreateInstance(_ name: String) throws -> IDataErrorsChangedEventArgs {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                let _name = try! HString(name)
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CData_CIDataErrorsChangedEventArgsFactory.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.CreateInstance(pThis, _name.get(), &valueAbi))
+                }
+            }
+            return IDataErrorsChangedEventArgs(value!)
+        }
 
     }
 
