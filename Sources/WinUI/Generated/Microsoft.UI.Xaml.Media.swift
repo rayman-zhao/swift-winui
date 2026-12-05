@@ -141,6 +141,27 @@ extension WinUI.GradientSpreadMethod {
 }
 extension WinUI.GradientSpreadMethod: @retroactive Hashable, @retroactive Codable, @retroactive @unchecked Sendable {}
 
+// MARK: - LoadedImageSourceLoadStatus
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.loadedimagesourceloadstatus)
+public typealias LoadedImageSourceLoadStatus = __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CLoadedImageSourceLoadStatus
+
+extension WinUI.LoadedImageSourceLoadStatus {
+    public static var success : WinUI.LoadedImageSourceLoadStatus {
+        __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CLoadedImageSourceLoadStatus_Success
+    }
+    public static var networkError : WinUI.LoadedImageSourceLoadStatus {
+        __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CLoadedImageSourceLoadStatus_NetworkError
+    }
+    public static var invalidFormat : WinUI.LoadedImageSourceLoadStatus {
+        __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CLoadedImageSourceLoadStatus_InvalidFormat
+    }
+    public static var other : WinUI.LoadedImageSourceLoadStatus {
+        __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CLoadedImageSourceLoadStatus_Other
+    }
+}
+extension WinUI.LoadedImageSourceLoadStatus: @retroactive Hashable, @retroactive Codable, @retroactive @unchecked Sendable {}
+
 // MARK: - PenLineCap
 
 /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.penlinecap)
@@ -201,6 +222,87 @@ extension WinUI.Stretch {
 }
 extension WinUI.Stretch: @retroactive Hashable, @retroactive Codable, @retroactive @unchecked Sendable {}
 
+// MARK: - StyleSimulations
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.stylesimulations)
+public typealias StyleSimulations = __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CStyleSimulations
+
+extension WinUI.StyleSimulations {
+    public static var none : WinUI.StyleSimulations {
+        __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CStyleSimulations_None
+    }
+    public static var boldSimulation : WinUI.StyleSimulations {
+        __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CStyleSimulations_BoldSimulation
+    }
+    public static var italicSimulation : WinUI.StyleSimulations {
+        __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CStyleSimulations_ItalicSimulation
+    }
+    public static var boldItalicSimulation : WinUI.StyleSimulations {
+        __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CStyleSimulations_BoldItalicSimulation
+    }
+}
+extension WinUI.StyleSimulations: @retroactive Hashable, @retroactive Codable, @retroactive @unchecked Sendable {}
+
+// MARK: - SweepDirection
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.sweepdirection)
+public typealias SweepDirection = __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CSweepDirection
+
+extension WinUI.SweepDirection {
+    public static var counterclockwise : WinUI.SweepDirection {
+        __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CSweepDirection_Counterclockwise
+    }
+    public static var clockwise : WinUI.SweepDirection {
+        __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CSweepDirection_Clockwise
+    }
+}
+extension WinUI.SweepDirection: @retroactive Hashable, @retroactive Codable, @retroactive @unchecked Sendable {}
+
+// MARK: - Matrix
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.matrix)
+public struct Matrix: Hashable, Codable, Sendable {
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.matrix.m11)
+    public var m11: Double = 0.0
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.matrix.m12)
+    public var m12: Double = 0.0
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.matrix.m21)
+    public var m21: Double = 0.0
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.matrix.m22)
+    public var m22: Double = 0.0
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.matrix.offsetx)
+    public var offsetX: Double = 0.0
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.matrix.offsety)
+    public var offsetY: Double = 0.0
+    public init() {}
+    public init(m11: Double, m12: Double, m21: Double, m22: Double, offsetX: Double, offsetY: Double) {
+        self.m11 = m11
+        self.m12 = m12
+        self.m21 = m21
+        self.m22 = m22
+        self.offsetX = offsetX
+        self.offsetY = offsetY
+    }
+}
+
+// MARK: - Matrix Internals
+
+@_spi(WinRTInternal)
+extension Matrix: WinRTBridgeable {
+    public typealias ABI = __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CMatrix
+    public static func from(abi: ABI) -> Self {
+        .init(m11: abi.M11, m12: abi.M12, m21: abi.M21, m22: abi.M22, offsetX: abi.OffsetX, offsetY: abi.OffsetY)
+    }
+    public func toABI() -> ABI {
+        .from(swift: self)
+    }
+}
+
+extension __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CMatrix {
+    public static func from(swift: WinUI.Matrix) -> __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CMatrix {
+        .init(M11: swift.m11, M12: swift.m12, M21: swift.m21, M22: swift.m22, OffsetX: swift.offsetX, OffsetY: swift.offsetY)
+    }
+}
 // MARK: - AcrylicBrush
 
 /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.acrylicbrush)
@@ -516,6 +618,490 @@ extension __ABI_Microsoft_UI_Xaml_Media {
     }
 
 }
+// MARK: - ArcSegment
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.arcsegment)
+@MainActor
+public final class ArcSegment : WinUI.PathSegment, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Media.IArcSegment
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIArcSegment
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi: fromAbi)
+    }
+
+    private static nonisolated let _defaultFactory: WindowsFoundation.IActivationFactory = try! RoGetActivationFactory("Microsoft.UI.Xaml.Media.ArcSegment")
+    nonisolated public init() {
+        super.init(fromAbi: try! Self._defaultFactory.ActivateInstance())
+    }
+
+    private static nonisolated let _IArcSegmentStatics: __ABI_Microsoft_UI_Xaml_Media.IArcSegmentStatics = try! RoGetActivationFactory("Microsoft.UI.Xaml.Media.ArcSegment")
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.arcsegment.islargearcproperty)
+    public static var isLargeArcProperty : WinUI.DependencyProperty! {
+        get { try! _IArcSegmentStatics.get_IsLargeArcProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.arcsegment.pointproperty)
+    public static var pointProperty : WinUI.DependencyProperty! {
+        get { try! _IArcSegmentStatics.get_PointProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.arcsegment.rotationangleproperty)
+    public static var rotationAngleProperty : WinUI.DependencyProperty! {
+        get { try! _IArcSegmentStatics.get_RotationAngleProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.arcsegment.sizeproperty)
+    public static var sizeProperty : WinUI.DependencyProperty! {
+        get { try! _IArcSegmentStatics.get_SizeProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.arcsegment.sweepdirectionproperty)
+    public static var sweepDirectionProperty : WinUI.DependencyProperty! {
+        get { try! _IArcSegmentStatics.get_SweepDirectionProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.arcsegment.islargearc)
+    public var isLargeArc : Bool {
+        get { try! _default.get_IsLargeArc() }
+        set { try! _default.put_IsLargeArc(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.arcsegment.point)
+    public var point : WindowsFoundation.Point {
+        get { try! _default.get_Point() }
+        set { try! _default.put_Point(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.arcsegment.rotationangle)
+    public var rotationAngle : Double {
+        get { try! _default.get_RotationAngle() }
+        set { try! _default.put_RotationAngle(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.arcsegment.size)
+    public var size : WindowsFoundation.Size {
+        get { try! _default.get_Size() }
+        set { try! _default.put_Size(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.arcsegment.sweepdirection)
+    public var sweepDirection : SweepDirection {
+        get { try! _default.get_SweepDirection() }
+        set { try! _default.put_SweepDirection(newValue) }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - ArcSegment Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Media {
+    public enum ArcSegmentBridge: AbiBridge {
+        public typealias SwiftProjection = ArcSegment
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIArcSegment
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIArcSegment>?) -> ArcSegment? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class ArcSegmentMaker: MakeFromAbi {
+    public typealias SwiftType = ArcSegment
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return ArcSegment(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Media {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIArcSegment: WindowsFoundation.IID = .init(
+        Data1: 0x6B7CE02B, Data2: 0x87BE, Data3: 0x5ACB, Data4: ( 0x9D,0x3B,0xC9,0x96,0x4C,0x69,0x62,0xD0 ) // 6B7CE02B-87BE-5ACB-9D3B-C9964C6962D0
+    ) 
+
+    public class IArcSegment: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIArcSegment }
+
+        public func get_Point() throws -> WindowsFoundation.Point {
+            var value: __x_ABI_CWindows_CFoundation_CPoint = .init()
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIArcSegment.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Point(pThis, &value))
+            }
+            return .from(abi: value)
+        }
+
+        public func put_Point(_ value: WindowsFoundation.Point) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIArcSegment.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_Point(pThis, .from(swift: value)))
+            }
+        }
+
+        public func get_Size() throws -> WindowsFoundation.Size {
+            var value: __x_ABI_CWindows_CFoundation_CSize = .init()
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIArcSegment.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Size(pThis, &value))
+            }
+            return .from(abi: value)
+        }
+
+        public func put_Size(_ value: WindowsFoundation.Size) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIArcSegment.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_Size(pThis, .from(swift: value)))
+            }
+        }
+
+        public func get_RotationAngle() throws -> Double {
+            var value: DOUBLE = 0.0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIArcSegment.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_RotationAngle(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_RotationAngle(_ value: Double) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIArcSegment.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_RotationAngle(pThis, value))
+            }
+        }
+
+        public func get_IsLargeArc() throws -> Bool {
+            var value: boolean = 0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIArcSegment.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_IsLargeArc(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func put_IsLargeArc(_ value: Bool) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIArcSegment.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_IsLargeArc(pThis, .init(from: value)))
+            }
+        }
+
+        public func get_SweepDirection() throws -> WinUI.SweepDirection {
+            var value: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CSweepDirection = .init(0)
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIArcSegment.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_SweepDirection(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_SweepDirection(_ value: WinUI.SweepDirection) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIArcSegment.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_SweepDirection(pThis, value))
+            }
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIArcSegmentStatics: WindowsFoundation.IID = .init(
+        Data1: 0x5BA7CCB3, Data2: 0x5BC7, Data3: 0x5038, Data4: ( 0x99,0xC5,0x93,0xDC,0x73,0x02,0x30,0xCF ) // 5BA7CCB3-5BC7-5038-99C5-93DC730230CF
+    ) 
+
+    public class IArcSegmentStatics: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIArcSegmentStatics }
+
+        public func get_PointProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIArcSegmentStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_PointProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_SizeProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIArcSegmentStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_SizeProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_RotationAngleProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIArcSegmentStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_RotationAngleProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_IsLargeArcProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIArcSegmentStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_IsLargeArcProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_SweepDirectionProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIArcSegmentStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_SweepDirectionProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+    }
+
+}
+// MARK: - BezierSegment
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.beziersegment)
+@MainActor
+public final class BezierSegment : WinUI.PathSegment, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Media.IBezierSegment
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIBezierSegment
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi: fromAbi)
+    }
+
+    private static nonisolated let _defaultFactory: WindowsFoundation.IActivationFactory = try! RoGetActivationFactory("Microsoft.UI.Xaml.Media.BezierSegment")
+    nonisolated public init() {
+        super.init(fromAbi: try! Self._defaultFactory.ActivateInstance())
+    }
+
+    private static nonisolated let _IBezierSegmentStatics: __ABI_Microsoft_UI_Xaml_Media.IBezierSegmentStatics = try! RoGetActivationFactory("Microsoft.UI.Xaml.Media.BezierSegment")
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.beziersegment.point1property)
+    public static var point1Property : WinUI.DependencyProperty! {
+        get { try! _IBezierSegmentStatics.get_Point1Property() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.beziersegment.point2property)
+    public static var point2Property : WinUI.DependencyProperty! {
+        get { try! _IBezierSegmentStatics.get_Point2Property() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.beziersegment.point3property)
+    public static var point3Property : WinUI.DependencyProperty! {
+        get { try! _IBezierSegmentStatics.get_Point3Property() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.beziersegment.point1)
+    public var point1 : WindowsFoundation.Point {
+        get { try! _default.get_Point1() }
+        set { try! _default.put_Point1(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.beziersegment.point2)
+    public var point2 : WindowsFoundation.Point {
+        get { try! _default.get_Point2() }
+        set { try! _default.put_Point2(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.beziersegment.point3)
+    public var point3 : WindowsFoundation.Point {
+        get { try! _default.get_Point3() }
+        set { try! _default.put_Point3(newValue) }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - BezierSegment Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Media {
+    public enum BezierSegmentBridge: AbiBridge {
+        public typealias SwiftProjection = BezierSegment
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIBezierSegment
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIBezierSegment>?) -> BezierSegment? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class BezierSegmentMaker: MakeFromAbi {
+    public typealias SwiftType = BezierSegment
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return BezierSegment(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Media {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIBezierSegment: WindowsFoundation.IID = .init(
+        Data1: 0x0F36BADE, Data2: 0x892E, Data3: 0x51FE, Data4: ( 0xB9,0x4A,0x38,0x75,0xE8,0x6F,0xEA,0xAE ) // 0F36BADE-892E-51FE-B94A-3875E86FEAAE
+    ) 
+
+    public class IBezierSegment: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIBezierSegment }
+
+        public func get_Point1() throws -> WindowsFoundation.Point {
+            var value: __x_ABI_CWindows_CFoundation_CPoint = .init()
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIBezierSegment.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Point1(pThis, &value))
+            }
+            return .from(abi: value)
+        }
+
+        public func put_Point1(_ value: WindowsFoundation.Point) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIBezierSegment.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_Point1(pThis, .from(swift: value)))
+            }
+        }
+
+        public func get_Point2() throws -> WindowsFoundation.Point {
+            var value: __x_ABI_CWindows_CFoundation_CPoint = .init()
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIBezierSegment.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Point2(pThis, &value))
+            }
+            return .from(abi: value)
+        }
+
+        public func put_Point2(_ value: WindowsFoundation.Point) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIBezierSegment.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_Point2(pThis, .from(swift: value)))
+            }
+        }
+
+        public func get_Point3() throws -> WindowsFoundation.Point {
+            var value: __x_ABI_CWindows_CFoundation_CPoint = .init()
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIBezierSegment.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Point3(pThis, &value))
+            }
+            return .from(abi: value)
+        }
+
+        public func put_Point3(_ value: WindowsFoundation.Point) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIBezierSegment.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_Point3(pThis, .from(swift: value)))
+            }
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIBezierSegmentStatics: WindowsFoundation.IID = .init(
+        Data1: 0x98E74D5C, Data2: 0xC97A, Data3: 0x50B0, Data4: ( 0xAE,0x0E,0xD4,0x36,0xDC,0x9D,0xF1,0x6D ) // 98E74D5C-C97A-50B0-AE0E-D436DC9DF16D
+    ) 
+
+    public class IBezierSegmentStatics: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIBezierSegmentStatics }
+
+        public func get_Point1Property() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIBezierSegmentStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_Point1Property(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_Point2Property() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIBezierSegmentStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_Point2Property(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_Point3Property() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIBezierSegmentStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_Point3Property(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+    }
+
+}
+// MARK: - BitmapCache
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.bitmapcache)
+@MainActor
+public final class BitmapCache : WinUI.CacheMode, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Media.IBitmapCache
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIBitmapCache
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi: fromAbi)
+    }
+
+    private static nonisolated let _defaultFactory: WindowsFoundation.IActivationFactory = try! RoGetActivationFactory("Microsoft.UI.Xaml.Media.BitmapCache")
+    nonisolated override public init() {
+        super.init(fromAbi: try! Self._defaultFactory.ActivateInstance())
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - BitmapCache Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Media {
+    public enum BitmapCacheBridge: AbiBridge {
+        public typealias SwiftProjection = BitmapCache
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIBitmapCache
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIBitmapCache>?) -> BitmapCache? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class BitmapCacheMaker: MakeFromAbi {
+    public typealias SwiftType = BitmapCache
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return BitmapCache(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Media {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIBitmapCache: WindowsFoundation.IID = .init(
+        Data1: 0x4B3A8983, Data2: 0x27A2, Data3: 0x592A, Data4: ( 0xBD,0xA4,0x27,0x04,0x31,0xEA,0xE0,0x38 ) // 4B3A8983-27A2-592A-BDA4-270431EAE038
+    ) 
+
+    public class IBitmapCache: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIBitmapCache }
+
+    }
+
+}
 // MARK: - Brush
 
 /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.brush)
@@ -822,6 +1408,163 @@ extension ComposableImpl where CABI == __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIBru
         let vtblPtr = withUnsafeMutablePointer(to: &__ABI_Microsoft_UI_Xaml_Media.IBrushOverridesVTable) { $0 }
         return .init(lpVtbl: vtblPtr)
     }
+}
+// MARK: - BrushCollection
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.brushcollection)
+@MainActor
+public final class BrushCollection : WinRTClass, @unchecked Sendable, IVector, IIterable {
+    public typealias T = Brush?
+    private typealias SwiftABI = WinUI.IVectorBrush
+    private typealias CABI = __x_ABI_C__FIVector_1___x_ABI_CMicrosoft__CUI__CXaml__CMedia__CBrush
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    nonisolated override public func queryInterface(_ iid: WindowsFoundation.IID) -> IUnknownRef? {
+        return super.queryInterface(iid)
+    }
+    private static nonisolated let _defaultFactory: WindowsFoundation.IActivationFactory = try! RoGetActivationFactory("Microsoft.UI.Xaml.Media.BrushCollection")
+    nonisolated override public init() {
+        super.init(try! Self._defaultFactory.ActivateInstance())
+    }
+
+    // MARK: Collection
+    public typealias Element = T
+    public nonisolated var startIndex: Int { 0 }
+    public nonisolated var endIndex: Int { Int(size) }
+    public nonisolated func index(after i: Int) -> Int {
+        i+1
+    }
+
+    public nonisolated func index(of: Element) -> Int? {
+        var index: UInt32 = 0
+        let result = indexOf(of, &index)
+        guard result else { return nil }
+        return Int(index)
+    }
+    public nonisolated var count: Int { Int(size) }
+
+
+    public nonisolated subscript(position: Int) -> Element {
+        get {
+            getAt(UInt32(position))
+        }
+        set(newValue) {
+            setAt(UInt32(position), newValue)
+        }
+    }
+
+    public nonisolated func removeLast() {
+        removeAtEnd()
+    }
+
+    // MARK: WinRT
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.brushcollection.getat)
+    public nonisolated func getAt(_ index: UInt32) -> Brush? {
+        try! _default.GetAt(index)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.brushcollection.getview)
+    public nonisolated func getView() -> WindowsFoundation.AnyIVectorView<Brush?>? {
+        try! _default.GetView()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.brushcollection.indexof)
+    public nonisolated func indexOf(_ value: Brush?, _ index: inout UInt32) -> Bool {
+        try! _default.IndexOf(value, &index)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.brushcollection.setat)
+    public nonisolated func setAt(_ index: UInt32, _ value: Brush?) {
+        try! _default.SetAt(index, value)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.brushcollection.insertat)
+    public nonisolated func insertAt(_ index: UInt32, _ value: Brush?) {
+        try! _default.InsertAt(index, value)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.brushcollection.removeat)
+    public nonisolated func removeAt(_ index: UInt32) {
+        try! _default.RemoveAt(index)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.brushcollection.append)
+    public nonisolated func append(_ value: Brush?) {
+        try! _default.Append(value)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.brushcollection.removeatend)
+    public nonisolated func removeAtEnd() {
+        try! _default.RemoveAtEnd()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.brushcollection.clear)
+    public nonisolated func clear() {
+        try! _default.Clear()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.brushcollection.getmany)
+    public nonisolated func getMany(_ startIndex: UInt32, _ items: inout [Brush?]) -> UInt32 {
+        try! _default.GetMany(startIndex, &items)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.brushcollection.replaceall)
+    public nonisolated func replaceAll(_ items: [Brush?]) {
+        try! _default.ReplaceAll(items)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.brushcollection.size)
+    public nonisolated var size : UInt32 {
+        get { try! _default.get_Size() }
+    }
+
+    private nonisolated(unsafe) lazy var _IIterable: IIterableBrush! = getInterfaceForCaching()
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.brushcollection.first)
+    public nonisolated func first() -> WindowsFoundation.AnyIIterator<Brush?>? {
+        try! _IIterable.First()
+    }
+
+    deinit {
+        _default = nil
+        _IIterable = nil
+    }
+}
+
+// MARK: - BrushCollection Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Media {
+    public enum BrushCollectionBridge: AbiBridge {
+        public typealias SwiftProjection = BrushCollection
+        public typealias CABI = __x_ABI_C__FIVector_1___x_ABI_CMicrosoft__CUI__CXaml__CMedia__CBrush
+        public static func from(abi: consuming ComPtr<__x_ABI_C__FIVector_1___x_ABI_CMicrosoft__CUI__CXaml__CMedia__CBrush>?) -> BrushCollection? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class BrushCollectionMaker: MakeFromAbi {
+    public typealias SwiftType = BrushCollection
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return BrushCollection(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Media {
 }
 // MARK: - CacheMode
 
@@ -1469,6 +2212,117 @@ extension __ABI_Microsoft_UI_Xaml_Media {
     }
 
 }
+// MARK: - DesktopAcrylicBackdrop
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.desktopacrylicbackdrop)
+@MainActor
+open class DesktopAcrylicBackdrop : WinUI.SystemBackdrop, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Media.IDesktopAcrylicBackdrop
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIDesktopAcrylicBackdrop
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override open func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi: fromAbi)
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init<Composable: ComposableImpl>(
+        composing: Composable.Type,
+        _ createCallback: (UnsealedWinRTClassWrapper<Composable>?, inout WindowsFoundation.IInspectable?) -> Composable.Default.SwiftABI)
+    {
+        super.init(composing: composing, createCallback)
+    }
+    nonisolated override open func queryInterface(_ iid: WindowsFoundation.IID) -> IUnknownRef? {
+        return super.queryInterface(iid)
+    }
+    private static nonisolated(unsafe) var _IDesktopAcrylicBackdropFactory : __ABI_Microsoft_UI_Xaml_Media.IDesktopAcrylicBackdropFactory =  try! RoGetActivationFactory("Microsoft.UI.Xaml.Media.DesktopAcrylicBackdrop")
+
+    nonisolated override public init() {
+        super.init(composing: __IMPL_Microsoft_UI_Xaml_Media.DesktopAcrylicBackdropBridge.Composable.self) { baseInterface, innerInterface in 
+            try! Self._IDesktopAcrylicBackdropFactory.CreateInstance(baseInterface, &innerInterface)
+        }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - DesktopAcrylicBackdrop Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Media {
+    public enum DesktopAcrylicBackdropBridge: ComposableBridge {
+        public typealias SwiftProjection = DesktopAcrylicBackdrop
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIDesktopAcrylicBackdrop
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIDesktopAcrylicBackdrop>?) -> DesktopAcrylicBackdrop? {
+            guard let abi = abi else { return nil }
+            return UnsealedWinRTClassWrapper<Composable>.unwrapFrom(base: abi)
+        }
+        public enum ISystemBackdropOverrides : ComposableImpl {
+            public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CISystemBackdropOverrides
+            public typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Media.ISystemBackdropOverrides
+            public typealias Class = DesktopAcrylicBackdrop
+            public typealias SwiftProjection = WinRTClassWeakReference<Class>
+            public enum Default : AbiInterface {
+                public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIDesktopAcrylicBackdrop
+                public typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Media.IDesktopAcrylicBackdrop
+            }
+        }
+        @_spi(WinRTInternal)
+        public typealias Composable = ISystemBackdropOverrides
+    }
+
+}
+@_spi(WinRTInternal)
+public class DesktopAcrylicBackdropMaker: MakeFromAbi {
+    public typealias SwiftType = DesktopAcrylicBackdrop
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return DesktopAcrylicBackdrop(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Media {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIDesktopAcrylicBackdrop: WindowsFoundation.IID = .init(
+        Data1: 0xBFD9915B, Data2: 0x82A6, Data3: 0x5DF6, Data4: ( 0xAF,0xF0,0xA4,0x82,0x4D,0xDC,0x11,0x43 ) // BFD9915B-82A6-5DF6-AFF0-A4824DDC1143
+    ) 
+
+    public class IDesktopAcrylicBackdrop: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIDesktopAcrylicBackdrop }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIDesktopAcrylicBackdropFactory: WindowsFoundation.IID = .init(
+        Data1: 0x00922E6D, Data2: 0xAE51, Data3: 0x564A, Data4: ( 0xBC,0xE2,0x19,0x73,0xD5,0xE4,0x63,0xDD ) // 00922E6D-AE51-564A-BCE2-1973D5E463DD
+    ) 
+
+    public class IDesktopAcrylicBackdropFactory: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIDesktopAcrylicBackdropFactory }
+
+        public func CreateInstance(_ baseInterface: UnsealedWinRTClassWrapper<__IMPL_Microsoft_UI_Xaml_Media.DesktopAcrylicBackdropBridge.Composable>?, _ innerInterface: inout WindowsFoundation.IInspectable?) throws -> IDesktopAcrylicBackdrop {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                let _baseInterface = baseInterface?.toIInspectableABI { $0 }
+                let (_innerInterface) = try ComPtrs.initialize { _innerInterfaceAbi in
+                    _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIDesktopAcrylicBackdropFactory.self) { pThis in
+                        try CHECKED(pThis.pointee.lpVtbl.pointee.CreateInstance(pThis, _baseInterface, &_innerInterfaceAbi, &valueAbi))
+                    }
+                }
+                innerInterface = WindowsFoundation.IInspectable(_innerInterface!)
+            }
+            return IDesktopAcrylicBackdrop(value!)
+        }
+
+    }
+
+}
 // MARK: - DoubleCollection
 
 /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.doublecollection)
@@ -1625,6 +2479,182 @@ public class DoubleCollectionMaker: MakeFromAbi {
 }
 @_spi(WinRTInternal)
 extension __ABI_Microsoft_UI_Xaml_Media {
+}
+// MARK: - EllipseGeometry
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.ellipsegeometry)
+@MainActor
+public final class EllipseGeometry : WinUI.Geometry, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Media.IEllipseGeometry
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIEllipseGeometry
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi: fromAbi)
+    }
+
+    private static nonisolated let _defaultFactory: WindowsFoundation.IActivationFactory = try! RoGetActivationFactory("Microsoft.UI.Xaml.Media.EllipseGeometry")
+    nonisolated public init() {
+        super.init(fromAbi: try! Self._defaultFactory.ActivateInstance())
+    }
+
+    private static nonisolated let _IEllipseGeometryStatics: __ABI_Microsoft_UI_Xaml_Media.IEllipseGeometryStatics = try! RoGetActivationFactory("Microsoft.UI.Xaml.Media.EllipseGeometry")
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.ellipsegeometry.centerproperty)
+    public static var centerProperty : WinUI.DependencyProperty! {
+        get { try! _IEllipseGeometryStatics.get_CenterProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.ellipsegeometry.radiusxproperty)
+    public static var radiusXProperty : WinUI.DependencyProperty! {
+        get { try! _IEllipseGeometryStatics.get_RadiusXProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.ellipsegeometry.radiusyproperty)
+    public static var radiusYProperty : WinUI.DependencyProperty! {
+        get { try! _IEllipseGeometryStatics.get_RadiusYProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.ellipsegeometry.center)
+    public var center : WindowsFoundation.Point {
+        get { try! _default.get_Center() }
+        set { try! _default.put_Center(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.ellipsegeometry.radiusx)
+    public var radiusX : Double {
+        get { try! _default.get_RadiusX() }
+        set { try! _default.put_RadiusX(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.ellipsegeometry.radiusy)
+    public var radiusY : Double {
+        get { try! _default.get_RadiusY() }
+        set { try! _default.put_RadiusY(newValue) }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - EllipseGeometry Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Media {
+    public enum EllipseGeometryBridge: AbiBridge {
+        public typealias SwiftProjection = EllipseGeometry
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIEllipseGeometry
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIEllipseGeometry>?) -> EllipseGeometry? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class EllipseGeometryMaker: MakeFromAbi {
+    public typealias SwiftType = EllipseGeometry
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return EllipseGeometry(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Media {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIEllipseGeometry: WindowsFoundation.IID = .init(
+        Data1: 0xABABD262, Data2: 0xD8E4, Data3: 0x5B49, Data4: ( 0xBC,0xE9,0x01,0x08,0xA5,0x20,0x9D,0x45 ) // ABABD262-D8E4-5B49-BCE9-0108A5209D45
+    ) 
+
+    public class IEllipseGeometry: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIEllipseGeometry }
+
+        public func get_Center() throws -> WindowsFoundation.Point {
+            var value: __x_ABI_CWindows_CFoundation_CPoint = .init()
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIEllipseGeometry.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Center(pThis, &value))
+            }
+            return .from(abi: value)
+        }
+
+        public func put_Center(_ value: WindowsFoundation.Point) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIEllipseGeometry.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_Center(pThis, .from(swift: value)))
+            }
+        }
+
+        public func get_RadiusX() throws -> Double {
+            var value: DOUBLE = 0.0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIEllipseGeometry.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_RadiusX(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_RadiusX(_ value: Double) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIEllipseGeometry.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_RadiusX(pThis, value))
+            }
+        }
+
+        public func get_RadiusY() throws -> Double {
+            var value: DOUBLE = 0.0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIEllipseGeometry.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_RadiusY(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_RadiusY(_ value: Double) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIEllipseGeometry.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_RadiusY(pThis, value))
+            }
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIEllipseGeometryStatics: WindowsFoundation.IID = .init(
+        Data1: 0xE8A33C80, Data2: 0xD72F, Data3: 0x5248, Data4: ( 0xA7,0x1F,0x4B,0x70,0xA0,0x75,0x7F,0x89 ) // E8A33C80-D72F-5248-A71F-4B70A0757F89
+    ) 
+
+    public class IEllipseGeometryStatics: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIEllipseGeometryStatics }
+
+        public func get_CenterProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIEllipseGeometryStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_CenterProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_RadiusXProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIEllipseGeometryStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_RadiusXProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_RadiusYProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIEllipseGeometryStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_RadiusYProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+    }
+
 }
 // MARK: - FontFamily
 
@@ -2243,6 +3273,306 @@ extension __ABI_Microsoft_UI_Xaml_Media {
             let (value) = try ComPtrs.initialize { valueAbi in
                 _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIGeometryStatics.self) { pThis in
                     try CHECKED(pThis.pointee.lpVtbl.pointee.get_TransformProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+    }
+
+}
+// MARK: - GeometryCollection
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.geometrycollection)
+@MainActor
+public final class GeometryCollection : WinRTClass, @unchecked Sendable, IVector, IIterable {
+    public typealias T = Geometry?
+    private typealias SwiftABI = WinUI.IVectorGeometry
+    private typealias CABI = __x_ABI_C__FIVector_1___x_ABI_CMicrosoft__CUI__CXaml__CMedia__CGeometry
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    nonisolated override public func queryInterface(_ iid: WindowsFoundation.IID) -> IUnknownRef? {
+        return super.queryInterface(iid)
+    }
+    private static nonisolated let _defaultFactory: WindowsFoundation.IActivationFactory = try! RoGetActivationFactory("Microsoft.UI.Xaml.Media.GeometryCollection")
+    nonisolated override public init() {
+        super.init(try! Self._defaultFactory.ActivateInstance())
+    }
+
+    // MARK: Collection
+    public typealias Element = T
+    public nonisolated var startIndex: Int { 0 }
+    public nonisolated var endIndex: Int { Int(size) }
+    public nonisolated func index(after i: Int) -> Int {
+        i+1
+    }
+
+    public nonisolated func index(of: Element) -> Int? {
+        var index: UInt32 = 0
+        let result = indexOf(of, &index)
+        guard result else { return nil }
+        return Int(index)
+    }
+    public nonisolated var count: Int { Int(size) }
+
+
+    public nonisolated subscript(position: Int) -> Element {
+        get {
+            getAt(UInt32(position))
+        }
+        set(newValue) {
+            setAt(UInt32(position), newValue)
+        }
+    }
+
+    public nonisolated func removeLast() {
+        removeAtEnd()
+    }
+
+    // MARK: WinRT
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.geometrycollection.getat)
+    public nonisolated func getAt(_ index: UInt32) -> Geometry? {
+        try! _default.GetAt(index)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.geometrycollection.getview)
+    public nonisolated func getView() -> WindowsFoundation.AnyIVectorView<Geometry?>? {
+        try! _default.GetView()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.geometrycollection.indexof)
+    public nonisolated func indexOf(_ value: Geometry?, _ index: inout UInt32) -> Bool {
+        try! _default.IndexOf(value, &index)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.geometrycollection.setat)
+    public nonisolated func setAt(_ index: UInt32, _ value: Geometry?) {
+        try! _default.SetAt(index, value)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.geometrycollection.insertat)
+    public nonisolated func insertAt(_ index: UInt32, _ value: Geometry?) {
+        try! _default.InsertAt(index, value)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.geometrycollection.removeat)
+    public nonisolated func removeAt(_ index: UInt32) {
+        try! _default.RemoveAt(index)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.geometrycollection.append)
+    public nonisolated func append(_ value: Geometry?) {
+        try! _default.Append(value)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.geometrycollection.removeatend)
+    public nonisolated func removeAtEnd() {
+        try! _default.RemoveAtEnd()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.geometrycollection.clear)
+    public nonisolated func clear() {
+        try! _default.Clear()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.geometrycollection.getmany)
+    public nonisolated func getMany(_ startIndex: UInt32, _ items: inout [Geometry?]) -> UInt32 {
+        try! _default.GetMany(startIndex, &items)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.geometrycollection.replaceall)
+    public nonisolated func replaceAll(_ items: [Geometry?]) {
+        try! _default.ReplaceAll(items)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.geometrycollection.size)
+    public nonisolated var size : UInt32 {
+        get { try! _default.get_Size() }
+    }
+
+    private nonisolated(unsafe) lazy var _IIterable: IIterableGeometry! = getInterfaceForCaching()
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.geometrycollection.first)
+    public nonisolated func first() -> WindowsFoundation.AnyIIterator<Geometry?>? {
+        try! _IIterable.First()
+    }
+
+    deinit {
+        _default = nil
+        _IIterable = nil
+    }
+}
+
+// MARK: - GeometryCollection Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Media {
+    public enum GeometryCollectionBridge: AbiBridge {
+        public typealias SwiftProjection = GeometryCollection
+        public typealias CABI = __x_ABI_C__FIVector_1___x_ABI_CMicrosoft__CUI__CXaml__CMedia__CGeometry
+        public static func from(abi: consuming ComPtr<__x_ABI_C__FIVector_1___x_ABI_CMicrosoft__CUI__CXaml__CMedia__CGeometry>?) -> GeometryCollection? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class GeometryCollectionMaker: MakeFromAbi {
+    public typealias SwiftType = GeometryCollection
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return GeometryCollection(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Media {
+}
+// MARK: - GeometryGroup
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.geometrygroup)
+@MainActor
+public final class GeometryGroup : WinUI.Geometry, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Media.IGeometryGroup
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIGeometryGroup
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi: fromAbi)
+    }
+
+    private static nonisolated let _defaultFactory: WindowsFoundation.IActivationFactory = try! RoGetActivationFactory("Microsoft.UI.Xaml.Media.GeometryGroup")
+    nonisolated public init() {
+        super.init(fromAbi: try! Self._defaultFactory.ActivateInstance())
+    }
+
+    private static nonisolated let _IGeometryGroupStatics: __ABI_Microsoft_UI_Xaml_Media.IGeometryGroupStatics = try! RoGetActivationFactory("Microsoft.UI.Xaml.Media.GeometryGroup")
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.geometrygroup.childrenproperty)
+    public static var childrenProperty : WinUI.DependencyProperty! {
+        get { try! _IGeometryGroupStatics.get_ChildrenProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.geometrygroup.fillruleproperty)
+    public static var fillRuleProperty : WinUI.DependencyProperty! {
+        get { try! _IGeometryGroupStatics.get_FillRuleProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.geometrygroup.children)
+    public var children : GeometryCollection! {
+        get { try! _default.get_Children() }
+        set { try! _default.put_Children(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.geometrygroup.fillrule)
+    public var fillRule : FillRule {
+        get { try! _default.get_FillRule() }
+        set { try! _default.put_FillRule(newValue) }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - GeometryGroup Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Media {
+    public enum GeometryGroupBridge: AbiBridge {
+        public typealias SwiftProjection = GeometryGroup
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIGeometryGroup
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIGeometryGroup>?) -> GeometryGroup? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class GeometryGroupMaker: MakeFromAbi {
+    public typealias SwiftType = GeometryGroup
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return GeometryGroup(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Media {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIGeometryGroup: WindowsFoundation.IID = .init(
+        Data1: 0xB4DDE569, Data2: 0xEA96, Data3: 0x5883, Data4: ( 0x91,0x4C,0xEB,0xB7,0xD8,0x18,0xDD,0x3A ) // B4DDE569-EA96-5883-914C-EBB7D818DD3A
+    ) 
+
+    public class IGeometryGroup: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIGeometryGroup }
+
+        public func get_FillRule() throws -> WinUI.FillRule {
+            var value: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CFillRule = .init(0)
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIGeometryGroup.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_FillRule(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_FillRule(_ value: WinUI.FillRule) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIGeometryGroup.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_FillRule(pThis, value))
+            }
+        }
+
+        public func get_Children() throws -> WinUI.GeometryCollection? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIGeometryGroup.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_Children(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml_Media.GeometryCollectionBridge.from(abi: value)
+        }
+
+        public func put_Children(_ value: WinUI.GeometryCollection?) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIGeometryGroup.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_Children(pThis, RawPointer(value)))
+            }
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIGeometryGroupStatics: WindowsFoundation.IID = .init(
+        Data1: 0x56A23DA5, Data2: 0xD015, Data3: 0x568A, Data4: ( 0x9F,0x8B,0x11,0xB1,0x25,0xCF,0xD9,0xB4 ) // 56A23DA5-D015-568A-9F8B-11B125CFD9B4
+    ) 
+
+    public class IGeometryGroupStatics: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIGeometryGroupStatics }
+
+        public func get_FillRuleProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIGeometryGroupStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_FillRuleProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_ChildrenProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIGeometryGroupStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_ChildrenProperty(pThis, &valueAbi))
                 }
             }
             return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
@@ -3075,6 +4405,148 @@ extension __ABI_Microsoft_UI_Xaml_Media {
     }
 
 }
+// MARK: - LineGeometry
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.linegeometry)
+@MainActor
+public final class LineGeometry : WinUI.Geometry, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Media.ILineGeometry
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CILineGeometry
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi: fromAbi)
+    }
+
+    private static nonisolated let _defaultFactory: WindowsFoundation.IActivationFactory = try! RoGetActivationFactory("Microsoft.UI.Xaml.Media.LineGeometry")
+    nonisolated public init() {
+        super.init(fromAbi: try! Self._defaultFactory.ActivateInstance())
+    }
+
+    private static nonisolated let _ILineGeometryStatics: __ABI_Microsoft_UI_Xaml_Media.ILineGeometryStatics = try! RoGetActivationFactory("Microsoft.UI.Xaml.Media.LineGeometry")
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.linegeometry.endpointproperty)
+    public static var endPointProperty : WinUI.DependencyProperty! {
+        get { try! _ILineGeometryStatics.get_EndPointProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.linegeometry.startpointproperty)
+    public static var startPointProperty : WinUI.DependencyProperty! {
+        get { try! _ILineGeometryStatics.get_StartPointProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.linegeometry.endpoint)
+    public var endPoint : WindowsFoundation.Point {
+        get { try! _default.get_EndPoint() }
+        set { try! _default.put_EndPoint(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.linegeometry.startpoint)
+    public var startPoint : WindowsFoundation.Point {
+        get { try! _default.get_StartPoint() }
+        set { try! _default.put_StartPoint(newValue) }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - LineGeometry Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Media {
+    public enum LineGeometryBridge: AbiBridge {
+        public typealias SwiftProjection = LineGeometry
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CILineGeometry
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CMedia_CILineGeometry>?) -> LineGeometry? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class LineGeometryMaker: MakeFromAbi {
+    public typealias SwiftType = LineGeometry
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return LineGeometry(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Media {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CMedia_CILineGeometry: WindowsFoundation.IID = .init(
+        Data1: 0x467EF3C5, Data2: 0xBC43, Data3: 0x50ED, Data4: ( 0xBB,0x23,0x16,0xBE,0x2C,0x63,0x35,0x6E ) // 467EF3C5-BC43-50ED-BB23-16BE2C63356E
+    ) 
+
+    public class ILineGeometry: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CMedia_CILineGeometry }
+
+        public func get_StartPoint() throws -> WindowsFoundation.Point {
+            var value: __x_ABI_CWindows_CFoundation_CPoint = .init()
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CILineGeometry.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_StartPoint(pThis, &value))
+            }
+            return .from(abi: value)
+        }
+
+        public func put_StartPoint(_ value: WindowsFoundation.Point) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CILineGeometry.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_StartPoint(pThis, .from(swift: value)))
+            }
+        }
+
+        public func get_EndPoint() throws -> WindowsFoundation.Point {
+            var value: __x_ABI_CWindows_CFoundation_CPoint = .init()
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CILineGeometry.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_EndPoint(pThis, &value))
+            }
+            return .from(abi: value)
+        }
+
+        public func put_EndPoint(_ value: WindowsFoundation.Point) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CILineGeometry.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_EndPoint(pThis, .from(swift: value)))
+            }
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CMedia_CILineGeometryStatics: WindowsFoundation.IID = .init(
+        Data1: 0xCE0ECBF3, Data2: 0x9389, Data3: 0x5304, Data4: ( 0xB7,0xC8,0x5E,0x61,0x09,0x02,0xF2,0x58 ) // CE0ECBF3-9389-5304-B7C8-5E610902F258
+    ) 
+
+    public class ILineGeometryStatics: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CMedia_CILineGeometryStatics }
+
+        public func get_StartPointProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CILineGeometryStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_StartPointProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_EndPointProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CILineGeometryStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_EndPointProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+    }
+
+}
 // MARK: - LineSegment
 
 /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.linesegment)
@@ -3340,6 +4812,628 @@ extension __ABI_Microsoft_UI_Xaml_Media {
             let (value) = try ComPtrs.initialize { valueAbi in
                 _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CILinearGradientBrushStatics.self) { pThis in
                     try CHECKED(pThis.pointee.lpVtbl.pointee.get_EndPointProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+    }
+
+}
+// MARK: - LoadedImageSourceLoadCompletedEventArgs
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.loadedimagesourceloadcompletedeventargs)
+@MainActor
+public final class LoadedImageSourceLoadCompletedEventArgs : WinRTClass, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Media.ILoadedImageSourceLoadCompletedEventArgs
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CILoadedImageSourceLoadCompletedEventArgs
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.loadedimagesourceloadcompletedeventargs.status)
+    public var status : LoadedImageSourceLoadStatus {
+        get { try! _default.get_Status() }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - LoadedImageSourceLoadCompletedEventArgs Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Media {
+    public enum LoadedImageSourceLoadCompletedEventArgsBridge: AbiBridge {
+        public typealias SwiftProjection = LoadedImageSourceLoadCompletedEventArgs
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CILoadedImageSourceLoadCompletedEventArgs
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CMedia_CILoadedImageSourceLoadCompletedEventArgs>?) -> LoadedImageSourceLoadCompletedEventArgs? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class LoadedImageSourceLoadCompletedEventArgsMaker: MakeFromAbi {
+    public typealias SwiftType = LoadedImageSourceLoadCompletedEventArgs
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return LoadedImageSourceLoadCompletedEventArgs(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Media {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CMedia_CILoadedImageSourceLoadCompletedEventArgs: WindowsFoundation.IID = .init(
+        Data1: 0x4121BB7C, Data2: 0x48E8, Data3: 0x542D, Data4: ( 0xB9,0x50,0x3E,0xA7,0xE7,0x09,0xC0,0xD6 ) // 4121BB7C-48E8-542D-B950-3EA7E709C0D6
+    ) 
+
+    public class ILoadedImageSourceLoadCompletedEventArgs: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CMedia_CILoadedImageSourceLoadCompletedEventArgs }
+
+        public func get_Status() throws -> WinUI.LoadedImageSourceLoadStatus {
+            var value: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CLoadedImageSourceLoadStatus = .init(0)
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CILoadedImageSourceLoadCompletedEventArgs.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Status(pThis, &value))
+            }
+            return value
+        }
+
+    }
+
+}
+// MARK: - LoadedImageSurface
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.loadedimagesurface)
+@MainActor
+public final class LoadedImageSurface : WinRTClass, @unchecked Sendable, WindowsFoundation.IClosable, WinAppSDK.ICompositionSurface {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Media.ILoadedImageSurface
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CILoadedImageSurface
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    nonisolated override public func queryInterface(_ iid: WindowsFoundation.IID) -> IUnknownRef? {
+        return super.queryInterface(iid)
+    }
+    private static nonisolated let _ILoadedImageSurfaceStatics: __ABI_Microsoft_UI_Xaml_Media.ILoadedImageSurfaceStatics = try! RoGetActivationFactory("Microsoft.UI.Xaml.Media.LoadedImageSurface")
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.loadedimagesurface.startloadfromuri)
+    public static func startLoadFromUri(_ uri: WindowsFoundation.Uri!, _ desiredMaxSize: WindowsFoundation.Size) throws -> LoadedImageSurface! {
+        return try _ILoadedImageSurfaceStatics.StartLoadFromUriWithSize(uri, desiredMaxSize)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.loadedimagesurface.startloadfromuri)
+    public static func startLoadFromUri(_ uri: WindowsFoundation.Uri!) throws -> LoadedImageSurface! {
+        return try _ILoadedImageSurfaceStatics.StartLoadFromUri(uri)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.loadedimagesurface.startloadfromstream)
+    public static func startLoadFromStream(_ stream: UWP.AnyIRandomAccessStream!, _ desiredMaxSize: WindowsFoundation.Size) throws -> LoadedImageSurface! {
+        return try _ILoadedImageSurfaceStatics.StartLoadFromStreamWithSize(stream, desiredMaxSize)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.loadedimagesurface.startloadfromstream)
+    public static func startLoadFromStream(_ stream: UWP.AnyIRandomAccessStream!) throws -> LoadedImageSurface! {
+        return try _ILoadedImageSurfaceStatics.StartLoadFromStream(stream)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.loadedimagesurface.decodedphysicalsize)
+    public var decodedPhysicalSize : WindowsFoundation.Size {
+        get { try! _default.get_DecodedPhysicalSize() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.loadedimagesurface.decodedsize)
+    public var decodedSize : WindowsFoundation.Size {
+        get { try! _default.get_DecodedSize() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.loadedimagesurface.naturalsize)
+    public var naturalSize : WindowsFoundation.Size {
+        get { try! _default.get_NaturalSize() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.loadedimagesurface.loadcompleted)
+    public lazy var loadCompleted : Event<TypedEventHandler<LoadedImageSurface?, LoadedImageSourceLoadCompletedEventArgs?>> = {
+      .init(
+        add: { [weak self] handler in
+          try! MainActor.assumeIsolated {
+            guard let this = self?._default else { return .init() }
+            return try this.add_LoadCompleted(handler)
+          }
+        },
+        remove: { [weak self] token in
+          try? MainActor.assumeIsolated {
+            try self?._default.remove_LoadCompleted(token)
+          }
+        }
+      )
+    }()
+
+    private nonisolated(unsafe) lazy var _IClosable: __ABI_Windows_Foundation.IClosable! = getInterfaceForCaching()
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.loadedimagesurface.close)
+    public nonisolated func close() throws {
+        try _IClosable.Close()
+    }
+
+    private nonisolated(unsafe) lazy var _ICompositionSurface: __ABI_Microsoft_UI_Composition.ICompositionSurface! = getInterfaceForCaching()
+    deinit {
+        _default = nil
+        _IClosable = nil
+        _ICompositionSurface = nil
+    }
+}
+
+// MARK: - LoadedImageSurface Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Media {
+    public enum LoadedImageSurfaceBridge: AbiBridge {
+        public typealias SwiftProjection = LoadedImageSurface
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CILoadedImageSurface
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CMedia_CILoadedImageSurface>?) -> LoadedImageSurface? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class LoadedImageSurfaceMaker: MakeFromAbi {
+    public typealias SwiftType = LoadedImageSurface
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return LoadedImageSurface(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Media {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CMedia_CILoadedImageSurface: WindowsFoundation.IID = .init(
+        Data1: 0xB5275540, Data2: 0x1706, Data3: 0x5851, Data4: ( 0x95,0xCC,0x49,0x8E,0xE8,0x1F,0xB1,0x83 ) // B5275540-1706-5851-95CC-498EE81FB183
+    ) 
+
+    public class ILoadedImageSurface: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CMedia_CILoadedImageSurface }
+
+        public func get_DecodedPhysicalSize() throws -> WindowsFoundation.Size {
+            var value: __x_ABI_CWindows_CFoundation_CSize = .init()
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CILoadedImageSurface.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_DecodedPhysicalSize(pThis, &value))
+            }
+            return .from(abi: value)
+        }
+
+        public func get_DecodedSize() throws -> WindowsFoundation.Size {
+            var value: __x_ABI_CWindows_CFoundation_CSize = .init()
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CILoadedImageSurface.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_DecodedSize(pThis, &value))
+            }
+            return .from(abi: value)
+        }
+
+        public func get_NaturalSize() throws -> WindowsFoundation.Size {
+            var value: __x_ABI_CWindows_CFoundation_CSize = .init()
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CILoadedImageSurface.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_NaturalSize(pThis, &value))
+            }
+            return .from(abi: value)
+        }
+
+        public func add_LoadCompleted(_ handler: TypedEventHandler<WinUI.LoadedImageSurface?, WinUI.LoadedImageSourceLoadCompletedEventArgs?>?) throws -> EventRegistrationToken {
+            var token: EventRegistrationToken = .init()
+            let handlerWrapper = WinUI.__x_ABI_C__FITypedEventHandler_2___x_ABI_CMicrosoft__CUI__CXaml__CMedia__CLoadedImageSurface___x_ABI_CMicrosoft__CUI__CXaml__CMedia__CLoadedImageSourceLoadCompletedEventArgsWrapper(handler)
+            let _handler = try! handlerWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CILoadedImageSurface.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.add_LoadCompleted(pThis, _handler, &token))
+            }
+            return token
+        }
+
+        public func remove_LoadCompleted(_ token: EventRegistrationToken) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CILoadedImageSurface.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.remove_LoadCompleted(pThis, token))
+            }
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CMedia_CILoadedImageSurfaceStatics: WindowsFoundation.IID = .init(
+        Data1: 0x25D390C4, Data2: 0x4E32, Data3: 0x52C2, Data4: ( 0x86,0x8F,0xF2,0xED,0xE7,0x4E,0xE4,0x42 ) // 25D390C4-4E32-52C2-868F-F2EDE74EE442
+    ) 
+
+    public class ILoadedImageSurfaceStatics: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CMedia_CILoadedImageSurfaceStatics }
+
+        public func StartLoadFromUriWithSize(_ uri: WindowsFoundation.Uri?, _ desiredMaxSize: WindowsFoundation.Size) throws -> WinUI.LoadedImageSurface? {
+            let (result) = try ComPtrs.initialize { resultAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CILoadedImageSurfaceStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.StartLoadFromUriWithSize(pThis, RawPointer(uri), .from(swift: desiredMaxSize), &resultAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml_Media.LoadedImageSurfaceBridge.from(abi: result)
+        }
+
+        public func StartLoadFromUri(_ uri: WindowsFoundation.Uri?) throws -> WinUI.LoadedImageSurface? {
+            let (result) = try ComPtrs.initialize { resultAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CILoadedImageSurfaceStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.StartLoadFromUri(pThis, RawPointer(uri), &resultAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml_Media.LoadedImageSurfaceBridge.from(abi: result)
+        }
+
+        public func StartLoadFromStreamWithSize(_ stream: UWP.AnyIRandomAccessStream?, _ desiredMaxSize: WindowsFoundation.Size) throws -> WinUI.LoadedImageSurface? {
+            let (result) = try ComPtrs.initialize { resultAbi in
+                let streamWrapper = __ABI_Windows_Storage_Streams.IRandomAccessStreamWrapper(stream)
+                let _stream = try! streamWrapper?.toABI { $0 }
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CILoadedImageSurfaceStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.StartLoadFromStreamWithSize(pThis, _stream, .from(swift: desiredMaxSize), &resultAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml_Media.LoadedImageSurfaceBridge.from(abi: result)
+        }
+
+        public func StartLoadFromStream(_ stream: UWP.AnyIRandomAccessStream?) throws -> WinUI.LoadedImageSurface? {
+            let (result) = try ComPtrs.initialize { resultAbi in
+                let streamWrapper = __ABI_Windows_Storage_Streams.IRandomAccessStreamWrapper(stream)
+                let _stream = try! streamWrapper?.toABI { $0 }
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CILoadedImageSurfaceStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.StartLoadFromStream(pThis, _stream, &resultAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml_Media.LoadedImageSurfaceBridge.from(abi: result)
+        }
+
+    }
+
+}
+// MARK: - Matrix3DProjection
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.matrix3dprojection)
+@MainActor
+public final class Matrix3DProjection : WinUI.Projection, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Media.IMatrix3DProjection
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIMatrix3DProjection
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi: fromAbi)
+    }
+
+    private static nonisolated let _defaultFactory: WindowsFoundation.IActivationFactory = try! RoGetActivationFactory("Microsoft.UI.Xaml.Media.Matrix3DProjection")
+    nonisolated override public init() {
+        super.init(fromAbi: try! Self._defaultFactory.ActivateInstance())
+    }
+
+    private static nonisolated let _IMatrix3DProjectionStatics: __ABI_Microsoft_UI_Xaml_Media.IMatrix3DProjectionStatics = try! RoGetActivationFactory("Microsoft.UI.Xaml.Media.Matrix3DProjection")
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.matrix3dprojection.projectionmatrixproperty)
+    public static var projectionMatrixProperty : WinUI.DependencyProperty! {
+        get { try! _IMatrix3DProjectionStatics.get_ProjectionMatrixProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.matrix3dprojection.projectionmatrix)
+    public var projectionMatrix : WinUI.Matrix3D {
+        get { try! _default.get_ProjectionMatrix() }
+        set { try! _default.put_ProjectionMatrix(newValue) }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - Matrix3DProjection Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Media {
+    public enum Matrix3DProjectionBridge: AbiBridge {
+        public typealias SwiftProjection = Matrix3DProjection
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIMatrix3DProjection
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIMatrix3DProjection>?) -> Matrix3DProjection? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class Matrix3DProjectionMaker: MakeFromAbi {
+    public typealias SwiftType = Matrix3DProjection
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return Matrix3DProjection(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Media {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIMatrix3DProjection: WindowsFoundation.IID = .init(
+        Data1: 0xFC3338EF, Data2: 0xF390, Data3: 0x5BB1, Data4: ( 0x93,0x2E,0x3B,0x7C,0x08,0x78,0x81,0x87 ) // FC3338EF-F390-5BB1-932E-3B7C08788187
+    ) 
+
+    public class IMatrix3DProjection: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIMatrix3DProjection }
+
+        public func get_ProjectionMatrix() throws -> WinUI.Matrix3D {
+            var value: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CMedia3D_CMatrix3D = .init()
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIMatrix3DProjection.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_ProjectionMatrix(pThis, &value))
+            }
+            return .from(abi: value)
+        }
+
+        public func put_ProjectionMatrix(_ value: WinUI.Matrix3D) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIMatrix3DProjection.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_ProjectionMatrix(pThis, .from(swift: value)))
+            }
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIMatrix3DProjectionStatics: WindowsFoundation.IID = .init(
+        Data1: 0xA5A7E267, Data2: 0x7A5D, Data3: 0x58EF, Data4: ( 0xA8,0xCD,0xB8,0x8E,0xBD,0xF8,0x22,0x07 ) // A5A7E267-7A5D-58EF-A8CD-B88EBDF82207
+    ) 
+
+    public class IMatrix3DProjectionStatics: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIMatrix3DProjectionStatics }
+
+        public func get_ProjectionMatrixProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIMatrix3DProjectionStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_ProjectionMatrixProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+    }
+
+}
+// MARK: - MatrixHelper
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.matrixhelper)
+@MainActor
+public final class MatrixHelper : WinRTClass, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Media.IMatrixHelper
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIMatrixHelper
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    private static nonisolated let _IMatrixHelperStatics: __ABI_Microsoft_UI_Xaml_Media.IMatrixHelperStatics = try! RoGetActivationFactory("Microsoft.UI.Xaml.Media.MatrixHelper")
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.matrixhelper.fromelements)
+    public static func fromElements(_ m11: Double, _ m12: Double, _ m21: Double, _ m22: Double, _ offsetX: Double, _ offsetY: Double) throws -> Matrix {
+        return try _IMatrixHelperStatics.FromElements(m11, m12, m21, m22, offsetX, offsetY)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.matrixhelper.getisidentity)
+    public static func getIsIdentity(_ target: Matrix) throws -> Bool {
+        return try _IMatrixHelperStatics.GetIsIdentity(target)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.matrixhelper.transform)
+    public static func transform(_ target: Matrix, _ point: WindowsFoundation.Point) throws -> WindowsFoundation.Point {
+        return try _IMatrixHelperStatics.Transform(target, point)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.matrixhelper.identity)
+    public static var identity : Matrix {
+        get { try! _IMatrixHelperStatics.get_Identity() }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - MatrixHelper Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Media {
+    public enum MatrixHelperBridge: AbiBridge {
+        public typealias SwiftProjection = MatrixHelper
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIMatrixHelper
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIMatrixHelper>?) -> MatrixHelper? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class MatrixHelperMaker: MakeFromAbi {
+    public typealias SwiftType = MatrixHelper
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return MatrixHelper(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Media {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIMatrixHelper: WindowsFoundation.IID = .init(
+        Data1: 0x9571FD76, Data2: 0xCC5C, Data3: 0x534D, Data4: ( 0xAC,0x85,0xCB,0x4A,0xC8,0x70,0xC9,0x12 ) // 9571FD76-CC5C-534D-AC85-CB4AC870C912
+    ) 
+
+    public class IMatrixHelper: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIMatrixHelper }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIMatrixHelperStatics: WindowsFoundation.IID = .init(
+        Data1: 0x5762CF6B, Data2: 0x4FB0, Data3: 0x532F, Data4: ( 0x83,0x68,0xDE,0x96,0x00,0x42,0x70,0x1F ) // 5762CF6B-4FB0-532F-8368-DE960042701F
+    ) 
+
+    public class IMatrixHelperStatics: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIMatrixHelperStatics }
+
+        public func get_Identity() throws -> WinUI.Matrix {
+            var value: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CMatrix = .init()
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIMatrixHelperStatics.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Identity(pThis, &value))
+            }
+            return .from(abi: value)
+        }
+
+        public func FromElements(_ m11: Double, _ m12: Double, _ m21: Double, _ m22: Double, _ offsetX: Double, _ offsetY: Double) throws -> WinUI.Matrix {
+            var result: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CMatrix = .init()
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIMatrixHelperStatics.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.FromElements(pThis, m11, m12, m21, m22, offsetX, offsetY, &result))
+            }
+            return .from(abi: result)
+        }
+
+        public func GetIsIdentity(_ target: WinUI.Matrix) throws -> Bool {
+            var result: boolean = 0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIMatrixHelperStatics.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.GetIsIdentity(pThis, .from(swift: target), &result))
+            }
+            return .init(from: result)
+        }
+
+        public func Transform(_ target: WinUI.Matrix, _ point: WindowsFoundation.Point) throws -> WindowsFoundation.Point {
+            var result: __x_ABI_CWindows_CFoundation_CPoint = .init()
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIMatrixHelperStatics.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.Transform(pThis, .from(swift: target), .from(swift: point), &result))
+            }
+            return .from(abi: result)
+        }
+
+    }
+
+}
+// MARK: - MatrixTransform
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.matrixtransform)
+@MainActor
+public final class MatrixTransform : WinUI.Transform, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Media.IMatrixTransform
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIMatrixTransform
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi: fromAbi)
+    }
+
+    private static nonisolated let _defaultFactory: WindowsFoundation.IActivationFactory = try! RoGetActivationFactory("Microsoft.UI.Xaml.Media.MatrixTransform")
+    nonisolated public init() {
+        super.init(fromAbi: try! Self._defaultFactory.ActivateInstance())
+    }
+
+    private static nonisolated let _IMatrixTransformStatics: __ABI_Microsoft_UI_Xaml_Media.IMatrixTransformStatics = try! RoGetActivationFactory("Microsoft.UI.Xaml.Media.MatrixTransform")
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.matrixtransform.matrixproperty)
+    public static var matrixProperty : WinUI.DependencyProperty! {
+        get { try! _IMatrixTransformStatics.get_MatrixProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.matrixtransform.matrix)
+    public var matrix : Matrix {
+        get { try! _default.get_Matrix() }
+        set { try! _default.put_Matrix(newValue) }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - MatrixTransform Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Media {
+    public enum MatrixTransformBridge: AbiBridge {
+        public typealias SwiftProjection = MatrixTransform
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIMatrixTransform
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIMatrixTransform>?) -> MatrixTransform? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class MatrixTransformMaker: MakeFromAbi {
+    public typealias SwiftType = MatrixTransform
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return MatrixTransform(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Media {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIMatrixTransform: WindowsFoundation.IID = .init(
+        Data1: 0xF03138E1, Data2: 0xADDD, Data3: 0x59FA, Data4: ( 0xB9,0x93,0x3E,0xA6,0x9B,0x88,0x8A,0xCE ) // F03138E1-ADDD-59FA-B993-3EA69B888ACE
+    ) 
+
+    public class IMatrixTransform: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIMatrixTransform }
+
+        public func get_Matrix() throws -> WinUI.Matrix {
+            var value: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CMatrix = .init()
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIMatrixTransform.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Matrix(pThis, &value))
+            }
+            return .from(abi: value)
+        }
+
+        public func put_Matrix(_ value: WinUI.Matrix) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIMatrixTransform.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_Matrix(pThis, .from(swift: value)))
+            }
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIMatrixTransformStatics: WindowsFoundation.IID = .init(
+        Data1: 0xD7DB9DE3, Data2: 0x5071, Data3: 0x5115, Data4: ( 0x98,0xFB,0xCC,0xAD,0x2F,0xD4,0x6E,0x44 ) // D7DB9DE3-5071-5115-98FB-CCAD2FD46E44
+    ) 
+
+    public class IMatrixTransformStatics: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIMatrixTransformStatics }
+
+        public func get_MatrixProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIMatrixTransformStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_MatrixProperty(pThis, &valueAbi))
                 }
             }
             return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
@@ -4349,6 +6443,515 @@ public class PathSegmentCollectionMaker: MakeFromAbi {
 @_spi(WinRTInternal)
 extension __ABI_Microsoft_UI_Xaml_Media {
 }
+// MARK: - PlaneProjection
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.planeprojection)
+@MainActor
+public final class PlaneProjection : WinUI.Projection, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Media.IPlaneProjection
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIPlaneProjection
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi: fromAbi)
+    }
+
+    private static nonisolated let _defaultFactory: WindowsFoundation.IActivationFactory = try! RoGetActivationFactory("Microsoft.UI.Xaml.Media.PlaneProjection")
+    nonisolated override public init() {
+        super.init(fromAbi: try! Self._defaultFactory.ActivateInstance())
+    }
+
+    private static nonisolated let _IPlaneProjectionStatics: __ABI_Microsoft_UI_Xaml_Media.IPlaneProjectionStatics = try! RoGetActivationFactory("Microsoft.UI.Xaml.Media.PlaneProjection")
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.planeprojection.centerofrotationxproperty)
+    public static var centerOfRotationXProperty : WinUI.DependencyProperty! {
+        get { try! _IPlaneProjectionStatics.get_CenterOfRotationXProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.planeprojection.centerofrotationyproperty)
+    public static var centerOfRotationYProperty : WinUI.DependencyProperty! {
+        get { try! _IPlaneProjectionStatics.get_CenterOfRotationYProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.planeprojection.centerofrotationzproperty)
+    public static var centerOfRotationZProperty : WinUI.DependencyProperty! {
+        get { try! _IPlaneProjectionStatics.get_CenterOfRotationZProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.planeprojection.globaloffsetxproperty)
+    public static var globalOffsetXProperty : WinUI.DependencyProperty! {
+        get { try! _IPlaneProjectionStatics.get_GlobalOffsetXProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.planeprojection.globaloffsetyproperty)
+    public static var globalOffsetYProperty : WinUI.DependencyProperty! {
+        get { try! _IPlaneProjectionStatics.get_GlobalOffsetYProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.planeprojection.globaloffsetzproperty)
+    public static var globalOffsetZProperty : WinUI.DependencyProperty! {
+        get { try! _IPlaneProjectionStatics.get_GlobalOffsetZProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.planeprojection.localoffsetxproperty)
+    public static var localOffsetXProperty : WinUI.DependencyProperty! {
+        get { try! _IPlaneProjectionStatics.get_LocalOffsetXProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.planeprojection.localoffsetyproperty)
+    public static var localOffsetYProperty : WinUI.DependencyProperty! {
+        get { try! _IPlaneProjectionStatics.get_LocalOffsetYProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.planeprojection.localoffsetzproperty)
+    public static var localOffsetZProperty : WinUI.DependencyProperty! {
+        get { try! _IPlaneProjectionStatics.get_LocalOffsetZProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.planeprojection.projectionmatrixproperty)
+    public static var projectionMatrixProperty : WinUI.DependencyProperty! {
+        get { try! _IPlaneProjectionStatics.get_ProjectionMatrixProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.planeprojection.rotationxproperty)
+    public static var rotationXProperty : WinUI.DependencyProperty! {
+        get { try! _IPlaneProjectionStatics.get_RotationXProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.planeprojection.rotationyproperty)
+    public static var rotationYProperty : WinUI.DependencyProperty! {
+        get { try! _IPlaneProjectionStatics.get_RotationYProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.planeprojection.rotationzproperty)
+    public static var rotationZProperty : WinUI.DependencyProperty! {
+        get { try! _IPlaneProjectionStatics.get_RotationZProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.planeprojection.centerofrotationx)
+    public var centerOfRotationX : Double {
+        get { try! _default.get_CenterOfRotationX() }
+        set { try! _default.put_CenterOfRotationX(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.planeprojection.centerofrotationy)
+    public var centerOfRotationY : Double {
+        get { try! _default.get_CenterOfRotationY() }
+        set { try! _default.put_CenterOfRotationY(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.planeprojection.centerofrotationz)
+    public var centerOfRotationZ : Double {
+        get { try! _default.get_CenterOfRotationZ() }
+        set { try! _default.put_CenterOfRotationZ(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.planeprojection.globaloffsetx)
+    public var globalOffsetX : Double {
+        get { try! _default.get_GlobalOffsetX() }
+        set { try! _default.put_GlobalOffsetX(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.planeprojection.globaloffsety)
+    public var globalOffsetY : Double {
+        get { try! _default.get_GlobalOffsetY() }
+        set { try! _default.put_GlobalOffsetY(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.planeprojection.globaloffsetz)
+    public var globalOffsetZ : Double {
+        get { try! _default.get_GlobalOffsetZ() }
+        set { try! _default.put_GlobalOffsetZ(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.planeprojection.localoffsetx)
+    public var localOffsetX : Double {
+        get { try! _default.get_LocalOffsetX() }
+        set { try! _default.put_LocalOffsetX(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.planeprojection.localoffsety)
+    public var localOffsetY : Double {
+        get { try! _default.get_LocalOffsetY() }
+        set { try! _default.put_LocalOffsetY(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.planeprojection.localoffsetz)
+    public var localOffsetZ : Double {
+        get { try! _default.get_LocalOffsetZ() }
+        set { try! _default.put_LocalOffsetZ(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.planeprojection.projectionmatrix)
+    public var projectionMatrix : WinUI.Matrix3D {
+        get { try! _default.get_ProjectionMatrix() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.planeprojection.rotationx)
+    public var rotationX : Double {
+        get { try! _default.get_RotationX() }
+        set { try! _default.put_RotationX(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.planeprojection.rotationy)
+    public var rotationY : Double {
+        get { try! _default.get_RotationY() }
+        set { try! _default.put_RotationY(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.planeprojection.rotationz)
+    public var rotationZ : Double {
+        get { try! _default.get_RotationZ() }
+        set { try! _default.put_RotationZ(newValue) }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - PlaneProjection Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Media {
+    public enum PlaneProjectionBridge: AbiBridge {
+        public typealias SwiftProjection = PlaneProjection
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIPlaneProjection
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIPlaneProjection>?) -> PlaneProjection? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class PlaneProjectionMaker: MakeFromAbi {
+    public typealias SwiftType = PlaneProjection
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return PlaneProjection(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Media {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIPlaneProjection: WindowsFoundation.IID = .init(
+        Data1: 0xD3E22836, Data2: 0x0322, Data3: 0x5D75, Data4: ( 0x94,0x1C,0xA5,0xFF,0xB0,0x51,0x92,0xB2 ) // D3E22836-0322-5D75-941C-A5FFB05192B2
+    ) 
+
+    public class IPlaneProjection: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIPlaneProjection }
+
+        public func get_LocalOffsetX() throws -> Double {
+            var value: DOUBLE = 0.0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIPlaneProjection.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_LocalOffsetX(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_LocalOffsetX(_ value: Double) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIPlaneProjection.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_LocalOffsetX(pThis, value))
+            }
+        }
+
+        public func get_LocalOffsetY() throws -> Double {
+            var value: DOUBLE = 0.0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIPlaneProjection.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_LocalOffsetY(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_LocalOffsetY(_ value: Double) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIPlaneProjection.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_LocalOffsetY(pThis, value))
+            }
+        }
+
+        public func get_LocalOffsetZ() throws -> Double {
+            var value: DOUBLE = 0.0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIPlaneProjection.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_LocalOffsetZ(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_LocalOffsetZ(_ value: Double) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIPlaneProjection.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_LocalOffsetZ(pThis, value))
+            }
+        }
+
+        public func get_RotationX() throws -> Double {
+            var value: DOUBLE = 0.0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIPlaneProjection.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_RotationX(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_RotationX(_ value: Double) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIPlaneProjection.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_RotationX(pThis, value))
+            }
+        }
+
+        public func get_RotationY() throws -> Double {
+            var value: DOUBLE = 0.0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIPlaneProjection.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_RotationY(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_RotationY(_ value: Double) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIPlaneProjection.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_RotationY(pThis, value))
+            }
+        }
+
+        public func get_RotationZ() throws -> Double {
+            var value: DOUBLE = 0.0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIPlaneProjection.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_RotationZ(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_RotationZ(_ value: Double) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIPlaneProjection.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_RotationZ(pThis, value))
+            }
+        }
+
+        public func get_CenterOfRotationX() throws -> Double {
+            var value: DOUBLE = 0.0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIPlaneProjection.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_CenterOfRotationX(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_CenterOfRotationX(_ value: Double) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIPlaneProjection.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_CenterOfRotationX(pThis, value))
+            }
+        }
+
+        public func get_CenterOfRotationY() throws -> Double {
+            var value: DOUBLE = 0.0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIPlaneProjection.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_CenterOfRotationY(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_CenterOfRotationY(_ value: Double) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIPlaneProjection.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_CenterOfRotationY(pThis, value))
+            }
+        }
+
+        public func get_CenterOfRotationZ() throws -> Double {
+            var value: DOUBLE = 0.0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIPlaneProjection.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_CenterOfRotationZ(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_CenterOfRotationZ(_ value: Double) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIPlaneProjection.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_CenterOfRotationZ(pThis, value))
+            }
+        }
+
+        public func get_GlobalOffsetX() throws -> Double {
+            var value: DOUBLE = 0.0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIPlaneProjection.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_GlobalOffsetX(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_GlobalOffsetX(_ value: Double) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIPlaneProjection.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_GlobalOffsetX(pThis, value))
+            }
+        }
+
+        public func get_GlobalOffsetY() throws -> Double {
+            var value: DOUBLE = 0.0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIPlaneProjection.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_GlobalOffsetY(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_GlobalOffsetY(_ value: Double) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIPlaneProjection.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_GlobalOffsetY(pThis, value))
+            }
+        }
+
+        public func get_GlobalOffsetZ() throws -> Double {
+            var value: DOUBLE = 0.0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIPlaneProjection.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_GlobalOffsetZ(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_GlobalOffsetZ(_ value: Double) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIPlaneProjection.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_GlobalOffsetZ(pThis, value))
+            }
+        }
+
+        public func get_ProjectionMatrix() throws -> WinUI.Matrix3D {
+            var value: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CMedia3D_CMatrix3D = .init()
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIPlaneProjection.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_ProjectionMatrix(pThis, &value))
+            }
+            return .from(abi: value)
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIPlaneProjectionStatics: WindowsFoundation.IID = .init(
+        Data1: 0x96D86C18, Data2: 0x90DD, Data3: 0x564A, Data4: ( 0x82,0x8A,0x87,0x35,0xE4,0x21,0x9B,0x1D ) // 96D86C18-90DD-564A-828A-8735E4219B1D
+    ) 
+
+    public class IPlaneProjectionStatics: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIPlaneProjectionStatics }
+
+        public func get_LocalOffsetXProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIPlaneProjectionStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_LocalOffsetXProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_LocalOffsetYProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIPlaneProjectionStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_LocalOffsetYProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_LocalOffsetZProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIPlaneProjectionStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_LocalOffsetZProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_RotationXProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIPlaneProjectionStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_RotationXProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_RotationYProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIPlaneProjectionStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_RotationYProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_RotationZProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIPlaneProjectionStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_RotationZProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_CenterOfRotationXProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIPlaneProjectionStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_CenterOfRotationXProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_CenterOfRotationYProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIPlaneProjectionStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_CenterOfRotationYProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_CenterOfRotationZProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIPlaneProjectionStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_CenterOfRotationZProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_GlobalOffsetXProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIPlaneProjectionStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_GlobalOffsetXProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_GlobalOffsetYProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIPlaneProjectionStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_GlobalOffsetYProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_GlobalOffsetZProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIPlaneProjectionStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_GlobalOffsetZProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_ProjectionMatrixProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIPlaneProjectionStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_ProjectionMatrixProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+    }
+
+}
 // MARK: - PointCollection
 
 /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.pointcollection)
@@ -4615,6 +7218,224 @@ extension __ABI_Microsoft_UI_Xaml_Media {
     }
 
 }
+// MARK: - PolyLineSegment
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.polylinesegment)
+@MainActor
+public final class PolyLineSegment : WinUI.PathSegment, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Media.IPolyLineSegment
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIPolyLineSegment
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi: fromAbi)
+    }
+
+    private static nonisolated let _defaultFactory: WindowsFoundation.IActivationFactory = try! RoGetActivationFactory("Microsoft.UI.Xaml.Media.PolyLineSegment")
+    nonisolated public init() {
+        super.init(fromAbi: try! Self._defaultFactory.ActivateInstance())
+    }
+
+    private static nonisolated let _IPolyLineSegmentStatics: __ABI_Microsoft_UI_Xaml_Media.IPolyLineSegmentStatics = try! RoGetActivationFactory("Microsoft.UI.Xaml.Media.PolyLineSegment")
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.polylinesegment.pointsproperty)
+    public static var pointsProperty : WinUI.DependencyProperty! {
+        get { try! _IPolyLineSegmentStatics.get_PointsProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.polylinesegment.points)
+    public var points : PointCollection! {
+        get { try! _default.get_Points() }
+        set { try! _default.put_Points(newValue) }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - PolyLineSegment Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Media {
+    public enum PolyLineSegmentBridge: AbiBridge {
+        public typealias SwiftProjection = PolyLineSegment
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIPolyLineSegment
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIPolyLineSegment>?) -> PolyLineSegment? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class PolyLineSegmentMaker: MakeFromAbi {
+    public typealias SwiftType = PolyLineSegment
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return PolyLineSegment(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Media {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIPolyLineSegment: WindowsFoundation.IID = .init(
+        Data1: 0x426EF287, Data2: 0x0287, Data3: 0x536F, Data4: ( 0xAD,0x9E,0x6A,0x05,0xEC,0xBB,0x32,0x3A ) // 426EF287-0287-536F-AD9E-6A05ECBB323A
+    ) 
+
+    public class IPolyLineSegment: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIPolyLineSegment }
+
+        public func get_Points() throws -> WinUI.PointCollection? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIPolyLineSegment.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_Points(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml_Media.PointCollectionBridge.from(abi: value)
+        }
+
+        public func put_Points(_ value: WinUI.PointCollection?) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIPolyLineSegment.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_Points(pThis, RawPointer(value)))
+            }
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIPolyLineSegmentStatics: WindowsFoundation.IID = .init(
+        Data1: 0xCF54E568, Data2: 0x101A, Data3: 0x5349, Data4: ( 0x91,0x89,0x6F,0x9A,0x1E,0x7F,0x52,0x80 ) // CF54E568-101A-5349-9189-6F9A1E7F5280
+    ) 
+
+    public class IPolyLineSegmentStatics: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIPolyLineSegmentStatics }
+
+        public func get_PointsProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIPolyLineSegmentStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_PointsProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+    }
+
+}
+// MARK: - PolyQuadraticBezierSegment
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.polyquadraticbeziersegment)
+@MainActor
+public final class PolyQuadraticBezierSegment : WinUI.PathSegment, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Media.IPolyQuadraticBezierSegment
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIPolyQuadraticBezierSegment
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi: fromAbi)
+    }
+
+    private static nonisolated let _defaultFactory: WindowsFoundation.IActivationFactory = try! RoGetActivationFactory("Microsoft.UI.Xaml.Media.PolyQuadraticBezierSegment")
+    nonisolated public init() {
+        super.init(fromAbi: try! Self._defaultFactory.ActivateInstance())
+    }
+
+    private static nonisolated let _IPolyQuadraticBezierSegmentStatics: __ABI_Microsoft_UI_Xaml_Media.IPolyQuadraticBezierSegmentStatics = try! RoGetActivationFactory("Microsoft.UI.Xaml.Media.PolyQuadraticBezierSegment")
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.polyquadraticbeziersegment.pointsproperty)
+    public static var pointsProperty : WinUI.DependencyProperty! {
+        get { try! _IPolyQuadraticBezierSegmentStatics.get_PointsProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.polyquadraticbeziersegment.points)
+    public var points : PointCollection! {
+        get { try! _default.get_Points() }
+        set { try! _default.put_Points(newValue) }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - PolyQuadraticBezierSegment Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Media {
+    public enum PolyQuadraticBezierSegmentBridge: AbiBridge {
+        public typealias SwiftProjection = PolyQuadraticBezierSegment
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIPolyQuadraticBezierSegment
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIPolyQuadraticBezierSegment>?) -> PolyQuadraticBezierSegment? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class PolyQuadraticBezierSegmentMaker: MakeFromAbi {
+    public typealias SwiftType = PolyQuadraticBezierSegment
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return PolyQuadraticBezierSegment(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Media {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIPolyQuadraticBezierSegment: WindowsFoundation.IID = .init(
+        Data1: 0x56372F4C, Data2: 0xC531, Data3: 0x5C3E, Data4: ( 0xB0,0xE0,0x16,0x45,0xF5,0xA8,0xD8,0x72 ) // 56372F4C-C531-5C3E-B0E0-1645F5A8D872
+    ) 
+
+    public class IPolyQuadraticBezierSegment: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIPolyQuadraticBezierSegment }
+
+        public func get_Points() throws -> WinUI.PointCollection? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIPolyQuadraticBezierSegment.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_Points(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml_Media.PointCollectionBridge.from(abi: value)
+        }
+
+        public func put_Points(_ value: WinUI.PointCollection?) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIPolyQuadraticBezierSegment.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_Points(pThis, RawPointer(value)))
+            }
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIPolyQuadraticBezierSegmentStatics: WindowsFoundation.IID = .init(
+        Data1: 0x7EB6374D, Data2: 0xCD30, Data3: 0x5507, Data4: ( 0xB2,0xAB,0xC4,0xE3,0xA7,0xDC,0x60,0xBF ) // 7EB6374D-CD30-5507-B2AB-C4E3A7DC60BF
+    ) 
+
+    public class IPolyQuadraticBezierSegmentStatics: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIPolyQuadraticBezierSegmentStatics }
+
+        public func get_PointsProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIPolyQuadraticBezierSegmentStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_PointsProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+    }
+
+}
 // MARK: - Projection
 
 /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.projection)
@@ -4721,6 +7542,521 @@ extension __ABI_Microsoft_UI_Xaml_Media {
                 innerInterface = WindowsFoundation.IInspectable(_innerInterface!)
             }
             return IProjection(value!)
+        }
+
+    }
+
+}
+// MARK: - QuadraticBezierSegment
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.quadraticbeziersegment)
+@MainActor
+public final class QuadraticBezierSegment : WinUI.PathSegment, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Media.IQuadraticBezierSegment
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIQuadraticBezierSegment
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi: fromAbi)
+    }
+
+    private static nonisolated let _defaultFactory: WindowsFoundation.IActivationFactory = try! RoGetActivationFactory("Microsoft.UI.Xaml.Media.QuadraticBezierSegment")
+    nonisolated public init() {
+        super.init(fromAbi: try! Self._defaultFactory.ActivateInstance())
+    }
+
+    private static nonisolated let _IQuadraticBezierSegmentStatics: __ABI_Microsoft_UI_Xaml_Media.IQuadraticBezierSegmentStatics = try! RoGetActivationFactory("Microsoft.UI.Xaml.Media.QuadraticBezierSegment")
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.quadraticbeziersegment.point1property)
+    public static var point1Property : WinUI.DependencyProperty! {
+        get { try! _IQuadraticBezierSegmentStatics.get_Point1Property() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.quadraticbeziersegment.point2property)
+    public static var point2Property : WinUI.DependencyProperty! {
+        get { try! _IQuadraticBezierSegmentStatics.get_Point2Property() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.quadraticbeziersegment.point1)
+    public var point1 : WindowsFoundation.Point {
+        get { try! _default.get_Point1() }
+        set { try! _default.put_Point1(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.quadraticbeziersegment.point2)
+    public var point2 : WindowsFoundation.Point {
+        get { try! _default.get_Point2() }
+        set { try! _default.put_Point2(newValue) }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - QuadraticBezierSegment Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Media {
+    public enum QuadraticBezierSegmentBridge: AbiBridge {
+        public typealias SwiftProjection = QuadraticBezierSegment
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIQuadraticBezierSegment
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIQuadraticBezierSegment>?) -> QuadraticBezierSegment? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class QuadraticBezierSegmentMaker: MakeFromAbi {
+    public typealias SwiftType = QuadraticBezierSegment
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return QuadraticBezierSegment(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Media {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIQuadraticBezierSegment: WindowsFoundation.IID = .init(
+        Data1: 0x6048ABE4, Data2: 0x7A12, Data3: 0x5195, Data4: ( 0xBD,0x61,0x71,0xDF,0xD0,0x36,0x1C,0x38 ) // 6048ABE4-7A12-5195-BD61-71DFD0361C38
+    ) 
+
+    public class IQuadraticBezierSegment: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIQuadraticBezierSegment }
+
+        public func get_Point1() throws -> WindowsFoundation.Point {
+            var value: __x_ABI_CWindows_CFoundation_CPoint = .init()
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIQuadraticBezierSegment.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Point1(pThis, &value))
+            }
+            return .from(abi: value)
+        }
+
+        public func put_Point1(_ value: WindowsFoundation.Point) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIQuadraticBezierSegment.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_Point1(pThis, .from(swift: value)))
+            }
+        }
+
+        public func get_Point2() throws -> WindowsFoundation.Point {
+            var value: __x_ABI_CWindows_CFoundation_CPoint = .init()
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIQuadraticBezierSegment.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Point2(pThis, &value))
+            }
+            return .from(abi: value)
+        }
+
+        public func put_Point2(_ value: WindowsFoundation.Point) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIQuadraticBezierSegment.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_Point2(pThis, .from(swift: value)))
+            }
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIQuadraticBezierSegmentStatics: WindowsFoundation.IID = .init(
+        Data1: 0x4D56EA65, Data2: 0x0A1A, Data3: 0x528A, Data4: ( 0xA5,0xB6,0x41,0xDA,0x03,0xAC,0x71,0xF4 ) // 4D56EA65-0A1A-528A-A5B6-41DA03AC71F4
+    ) 
+
+    public class IQuadraticBezierSegmentStatics: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIQuadraticBezierSegmentStatics }
+
+        public func get_Point1Property() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIQuadraticBezierSegmentStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_Point1Property(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_Point2Property() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIQuadraticBezierSegmentStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_Point2Property(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+    }
+
+}
+// MARK: - RadialGradientBrush
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.radialgradientbrush)
+@MainActor
+open class RadialGradientBrush : WinUI.XamlCompositionBrushBase, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Media.IRadialGradientBrush
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIRadialGradientBrush
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override open func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi: fromAbi)
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init<Composable: ComposableImpl>(
+        composing: Composable.Type,
+        _ createCallback: (UnsealedWinRTClassWrapper<Composable>?, inout WindowsFoundation.IInspectable?) -> Composable.Default.SwiftABI)
+    {
+        super.init(composing: composing, createCallback)
+    }
+    nonisolated override open func queryInterface(_ iid: WindowsFoundation.IID) -> IUnknownRef? {
+        return super.queryInterface(iid)
+    }
+    private static nonisolated(unsafe) var _IRadialGradientBrushFactory : __ABI_Microsoft_UI_Xaml_Media.IRadialGradientBrushFactory =  try! RoGetActivationFactory("Microsoft.UI.Xaml.Media.RadialGradientBrush")
+
+    nonisolated override public init() {
+        super.init(composing: __IMPL_Microsoft_UI_Xaml_Media.RadialGradientBrushBridge.Composable.self) { baseInterface, innerInterface in 
+            try! Self._IRadialGradientBrushFactory.CreateInstance(baseInterface, &innerInterface)
+        }
+    }
+
+    private static nonisolated let _IRadialGradientBrushStatics: __ABI_Microsoft_UI_Xaml_Media.IRadialGradientBrushStatics = try! RoGetActivationFactory("Microsoft.UI.Xaml.Media.RadialGradientBrush")
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.radialgradientbrush.centerproperty)
+    public class var centerProperty : WinUI.DependencyProperty! {
+        get { try! _IRadialGradientBrushStatics.get_CenterProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.radialgradientbrush.gradientoriginproperty)
+    public class var gradientOriginProperty : WinUI.DependencyProperty! {
+        get { try! _IRadialGradientBrushStatics.get_GradientOriginProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.radialgradientbrush.interpolationspaceproperty)
+    public class var interpolationSpaceProperty : WinUI.DependencyProperty! {
+        get { try! _IRadialGradientBrushStatics.get_InterpolationSpaceProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.radialgradientbrush.mappingmodeproperty)
+    public class var mappingModeProperty : WinUI.DependencyProperty! {
+        get { try! _IRadialGradientBrushStatics.get_MappingModeProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.radialgradientbrush.radiusxproperty)
+    public class var radiusXProperty : WinUI.DependencyProperty! {
+        get { try! _IRadialGradientBrushStatics.get_RadiusXProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.radialgradientbrush.radiusyproperty)
+    public class var radiusYProperty : WinUI.DependencyProperty! {
+        get { try! _IRadialGradientBrushStatics.get_RadiusYProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.radialgradientbrush.spreadmethodproperty)
+    public class var spreadMethodProperty : WinUI.DependencyProperty! {
+        get { try! _IRadialGradientBrushStatics.get_SpreadMethodProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.radialgradientbrush.center)
+    public var center : WindowsFoundation.Point {
+        get { try! _default.get_Center() }
+        set { try! _default.put_Center(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.radialgradientbrush.gradientorigin)
+    public var gradientOrigin : WindowsFoundation.Point {
+        get { try! _default.get_GradientOrigin() }
+        set { try! _default.put_GradientOrigin(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.radialgradientbrush.gradientstops)
+    public var gradientStops : WindowsFoundation.AnyIObservableVector<GradientStop?>! {
+        get { try! _default.get_GradientStops() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.radialgradientbrush.interpolationspace)
+    public var interpolationSpace : WinAppSDK.CompositionColorSpace {
+        get { try! _default.get_InterpolationSpace() }
+        set { try! _default.put_InterpolationSpace(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.radialgradientbrush.mappingmode)
+    public var mappingMode : BrushMappingMode {
+        get { try! _default.get_MappingMode() }
+        set { try! _default.put_MappingMode(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.radialgradientbrush.radiusx)
+    public var radiusX : Double {
+        get { try! _default.get_RadiusX() }
+        set { try! _default.put_RadiusX(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.radialgradientbrush.radiusy)
+    public var radiusY : Double {
+        get { try! _default.get_RadiusY() }
+        set { try! _default.put_RadiusY(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.radialgradientbrush.spreadmethod)
+    public var spreadMethod : GradientSpreadMethod {
+        get { try! _default.get_SpreadMethod() }
+        set { try! _default.put_SpreadMethod(newValue) }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - RadialGradientBrush Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Media {
+    public enum RadialGradientBrushBridge: ComposableBridge {
+        public typealias SwiftProjection = RadialGradientBrush
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIRadialGradientBrush
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIRadialGradientBrush>?) -> RadialGradientBrush? {
+            guard let abi = abi else { return nil }
+            return UnsealedWinRTClassWrapper<Composable>.unwrapFrom(base: abi)
+        }
+        public enum IXamlCompositionBrushBaseOverrides : ComposableImpl {
+            public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIXamlCompositionBrushBaseOverrides
+            public typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Media.IXamlCompositionBrushBaseOverrides
+            public typealias Class = RadialGradientBrush
+            public typealias SwiftProjection = WinRTClassWeakReference<Class>
+            public enum Default : AbiInterface {
+                public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIRadialGradientBrush
+                public typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Media.IRadialGradientBrush
+            }
+        }
+        @_spi(WinRTInternal)
+        public typealias Composable = IXamlCompositionBrushBaseOverrides
+    }
+
+}
+@_spi(WinRTInternal)
+public class RadialGradientBrushMaker: MakeFromAbi {
+    public typealias SwiftType = RadialGradientBrush
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return RadialGradientBrush(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Media {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIRadialGradientBrush: WindowsFoundation.IID = .init(
+        Data1: 0x5D493CE1, Data2: 0xB844, Data3: 0x546A, Data4: ( 0xB7,0x72,0xB3,0xBC,0xBA,0x7E,0x98,0xEE ) // 5D493CE1-B844-546A-B772-B3BCBA7E98EE
+    ) 
+
+    public class IRadialGradientBrush: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIRadialGradientBrush }
+
+        public func get_Center() throws -> WindowsFoundation.Point {
+            var value: __x_ABI_CWindows_CFoundation_CPoint = .init()
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIRadialGradientBrush.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Center(pThis, &value))
+            }
+            return .from(abi: value)
+        }
+
+        public func put_Center(_ value: WindowsFoundation.Point) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIRadialGradientBrush.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_Center(pThis, .from(swift: value)))
+            }
+        }
+
+        public func get_RadiusX() throws -> Double {
+            var value: DOUBLE = 0.0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIRadialGradientBrush.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_RadiusX(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_RadiusX(_ value: Double) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIRadialGradientBrush.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_RadiusX(pThis, value))
+            }
+        }
+
+        public func get_RadiusY() throws -> Double {
+            var value: DOUBLE = 0.0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIRadialGradientBrush.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_RadiusY(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_RadiusY(_ value: Double) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIRadialGradientBrush.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_RadiusY(pThis, value))
+            }
+        }
+
+        public func get_GradientOrigin() throws -> WindowsFoundation.Point {
+            var value: __x_ABI_CWindows_CFoundation_CPoint = .init()
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIRadialGradientBrush.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_GradientOrigin(pThis, &value))
+            }
+            return .from(abi: value)
+        }
+
+        public func put_GradientOrigin(_ value: WindowsFoundation.Point) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIRadialGradientBrush.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_GradientOrigin(pThis, .from(swift: value)))
+            }
+        }
+
+        public func get_MappingMode() throws -> WinUI.BrushMappingMode {
+            var value: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CBrushMappingMode = .init(0)
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIRadialGradientBrush.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_MappingMode(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_MappingMode(_ value: WinUI.BrushMappingMode) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIRadialGradientBrush.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_MappingMode(pThis, value))
+            }
+        }
+
+        public func get_InterpolationSpace() throws -> WinAppSDK.CompositionColorSpace {
+            var value: __x_ABI_CMicrosoft_CUI_CComposition_CCompositionColorSpace = .init(0)
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIRadialGradientBrush.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_InterpolationSpace(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_InterpolationSpace(_ value: WinAppSDK.CompositionColorSpace) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIRadialGradientBrush.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_InterpolationSpace(pThis, value))
+            }
+        }
+
+        public func get_SpreadMethod() throws -> WinUI.GradientSpreadMethod {
+            var value: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CGradientSpreadMethod = .init(0)
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIRadialGradientBrush.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_SpreadMethod(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_SpreadMethod(_ value: WinUI.GradientSpreadMethod) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIRadialGradientBrush.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_SpreadMethod(pThis, value))
+            }
+        }
+
+        public func get_GradientStops() throws -> WindowsFoundation.AnyIObservableVector<WinUI.GradientStop?>? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIRadialGradientBrush.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_GradientStops(pThis, &valueAbi))
+                }
+            }
+            return WinUI.__x_ABI_C__FIObservableVector_1___x_ABI_CMicrosoft__CUI__CXaml__CMedia__CGradientStopWrapper.unwrapFrom(abi: value)
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIRadialGradientBrushFactory: WindowsFoundation.IID = .init(
+        Data1: 0xD90BA26E, Data2: 0x9E67, Data3: 0x54BD, Data4: ( 0xA2,0xD9,0x61,0xC8,0xF9,0xF1,0xD4,0x33 ) // D90BA26E-9E67-54BD-A2D9-61C8F9F1D433
+    ) 
+
+    public class IRadialGradientBrushFactory: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIRadialGradientBrushFactory }
+
+        public func CreateInstance(_ baseInterface: UnsealedWinRTClassWrapper<__IMPL_Microsoft_UI_Xaml_Media.RadialGradientBrushBridge.Composable>?, _ innerInterface: inout WindowsFoundation.IInspectable?) throws -> IRadialGradientBrush {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                let _baseInterface = baseInterface?.toIInspectableABI { $0 }
+                let (_innerInterface) = try ComPtrs.initialize { _innerInterfaceAbi in
+                    _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIRadialGradientBrushFactory.self) { pThis in
+                        try CHECKED(pThis.pointee.lpVtbl.pointee.CreateInstance(pThis, _baseInterface, &_innerInterfaceAbi, &valueAbi))
+                    }
+                }
+                innerInterface = WindowsFoundation.IInspectable(_innerInterface!)
+            }
+            return IRadialGradientBrush(value!)
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIRadialGradientBrushStatics: WindowsFoundation.IID = .init(
+        Data1: 0xF275A0B8, Data2: 0x66F9, Data3: 0x5B7D, Data4: ( 0xA4,0x15,0x7E,0xDA,0x65,0xFE,0x6D,0xD3 ) // F275A0B8-66F9-5B7D-A415-7EDA65FE6DD3
+    ) 
+
+    public class IRadialGradientBrushStatics: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIRadialGradientBrushStatics }
+
+        public func get_CenterProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIRadialGradientBrushStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_CenterProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_RadiusXProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIRadialGradientBrushStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_RadiusXProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_RadiusYProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIRadialGradientBrushStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_RadiusYProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_GradientOriginProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIRadialGradientBrushStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_GradientOriginProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_InterpolationSpaceProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIRadialGradientBrushStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_InterpolationSpaceProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_MappingModeProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIRadialGradientBrushStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_MappingModeProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_SpreadMethodProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIRadialGradientBrushStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_SpreadMethodProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
         }
 
     }
@@ -4906,6 +8242,464 @@ extension __ABI_Microsoft_UI_Xaml_Media {
     }
 
 }
+// MARK: - RenderingEventArgs
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.renderingeventargs)
+@MainActor
+public final class RenderingEventArgs : WinRTClass, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Media.IRenderingEventArgs
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIRenderingEventArgs
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.renderingeventargs.renderingtime)
+    public var renderingTime : WindowsFoundation.TimeSpan {
+        get { try! _default.get_RenderingTime() }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - RenderingEventArgs Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Media {
+    public enum RenderingEventArgsBridge: AbiBridge {
+        public typealias SwiftProjection = RenderingEventArgs
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIRenderingEventArgs
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIRenderingEventArgs>?) -> RenderingEventArgs? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class RenderingEventArgsMaker: MakeFromAbi {
+    public typealias SwiftType = RenderingEventArgs
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return RenderingEventArgs(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Media {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIRenderingEventArgs: WindowsFoundation.IID = .init(
+        Data1: 0xA67C8F8D, Data2: 0x1885, Data3: 0x5FC9, Data4: ( 0x97,0x5C,0x90,0x12,0x24,0xF7,0x9B,0x1E ) // A67C8F8D-1885-5FC9-975C-901224F79B1E
+    ) 
+
+    public class IRenderingEventArgs: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIRenderingEventArgs }
+
+        public func get_RenderingTime() throws -> WindowsFoundation.TimeSpan {
+            var value: __x_ABI_CWindows_CFoundation_CTimeSpan = .init()
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIRenderingEventArgs.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_RenderingTime(pThis, &value))
+            }
+            return .from(abi: value)
+        }
+
+    }
+
+}
+// MARK: - RotateTransform
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.rotatetransform)
+@MainActor
+public final class RotateTransform : WinUI.Transform, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Media.IRotateTransform
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIRotateTransform
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi: fromAbi)
+    }
+
+    private static nonisolated let _defaultFactory: WindowsFoundation.IActivationFactory = try! RoGetActivationFactory("Microsoft.UI.Xaml.Media.RotateTransform")
+    nonisolated public init() {
+        super.init(fromAbi: try! Self._defaultFactory.ActivateInstance())
+    }
+
+    private static nonisolated let _IRotateTransformStatics: __ABI_Microsoft_UI_Xaml_Media.IRotateTransformStatics = try! RoGetActivationFactory("Microsoft.UI.Xaml.Media.RotateTransform")
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.rotatetransform.angleproperty)
+    public static var angleProperty : WinUI.DependencyProperty! {
+        get { try! _IRotateTransformStatics.get_AngleProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.rotatetransform.centerxproperty)
+    public static var centerXProperty : WinUI.DependencyProperty! {
+        get { try! _IRotateTransformStatics.get_CenterXProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.rotatetransform.centeryproperty)
+    public static var centerYProperty : WinUI.DependencyProperty! {
+        get { try! _IRotateTransformStatics.get_CenterYProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.rotatetransform.angle)
+    public var angle : Double {
+        get { try! _default.get_Angle() }
+        set { try! _default.put_Angle(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.rotatetransform.centerx)
+    public var centerX : Double {
+        get { try! _default.get_CenterX() }
+        set { try! _default.put_CenterX(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.rotatetransform.centery)
+    public var centerY : Double {
+        get { try! _default.get_CenterY() }
+        set { try! _default.put_CenterY(newValue) }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - RotateTransform Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Media {
+    public enum RotateTransformBridge: AbiBridge {
+        public typealias SwiftProjection = RotateTransform
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIRotateTransform
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIRotateTransform>?) -> RotateTransform? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class RotateTransformMaker: MakeFromAbi {
+    public typealias SwiftType = RotateTransform
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return RotateTransform(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Media {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIRotateTransform: WindowsFoundation.IID = .init(
+        Data1: 0xD4686E7C, Data2: 0xA374, Data3: 0x5CAC, Data4: ( 0x89,0x27,0x0E,0xF0,0x7C,0x5B,0x25,0x4D ) // D4686E7C-A374-5CAC-8927-0EF07C5B254D
+    ) 
+
+    public class IRotateTransform: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIRotateTransform }
+
+        public func get_CenterX() throws -> Double {
+            var value: DOUBLE = 0.0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIRotateTransform.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_CenterX(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_CenterX(_ value: Double) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIRotateTransform.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_CenterX(pThis, value))
+            }
+        }
+
+        public func get_CenterY() throws -> Double {
+            var value: DOUBLE = 0.0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIRotateTransform.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_CenterY(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_CenterY(_ value: Double) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIRotateTransform.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_CenterY(pThis, value))
+            }
+        }
+
+        public func get_Angle() throws -> Double {
+            var value: DOUBLE = 0.0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIRotateTransform.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Angle(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_Angle(_ value: Double) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIRotateTransform.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_Angle(pThis, value))
+            }
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIRotateTransformStatics: WindowsFoundation.IID = .init(
+        Data1: 0x8EC4C662, Data2: 0x04F8, Data3: 0x51D7, Data4: ( 0xBC,0xB2,0x17,0xF1,0x0C,0x2F,0xAA,0x38 ) // 8EC4C662-04F8-51D7-BCB2-17F10C2FAA38
+    ) 
+
+    public class IRotateTransformStatics: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIRotateTransformStatics }
+
+        public func get_CenterXProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIRotateTransformStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_CenterXProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_CenterYProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIRotateTransformStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_CenterYProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_AngleProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIRotateTransformStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_AngleProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+    }
+
+}
+// MARK: - ScaleTransform
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.scaletransform)
+@MainActor
+public final class ScaleTransform : WinUI.Transform, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Media.IScaleTransform
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIScaleTransform
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi: fromAbi)
+    }
+
+    private static nonisolated let _defaultFactory: WindowsFoundation.IActivationFactory = try! RoGetActivationFactory("Microsoft.UI.Xaml.Media.ScaleTransform")
+    nonisolated public init() {
+        super.init(fromAbi: try! Self._defaultFactory.ActivateInstance())
+    }
+
+    private static nonisolated let _IScaleTransformStatics: __ABI_Microsoft_UI_Xaml_Media.IScaleTransformStatics = try! RoGetActivationFactory("Microsoft.UI.Xaml.Media.ScaleTransform")
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.scaletransform.centerxproperty)
+    public static var centerXProperty : WinUI.DependencyProperty! {
+        get { try! _IScaleTransformStatics.get_CenterXProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.scaletransform.centeryproperty)
+    public static var centerYProperty : WinUI.DependencyProperty! {
+        get { try! _IScaleTransformStatics.get_CenterYProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.scaletransform.scalexproperty)
+    public static var scaleXProperty : WinUI.DependencyProperty! {
+        get { try! _IScaleTransformStatics.get_ScaleXProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.scaletransform.scaleyproperty)
+    public static var scaleYProperty : WinUI.DependencyProperty! {
+        get { try! _IScaleTransformStatics.get_ScaleYProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.scaletransform.centerx)
+    public var centerX : Double {
+        get { try! _default.get_CenterX() }
+        set { try! _default.put_CenterX(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.scaletransform.centery)
+    public var centerY : Double {
+        get { try! _default.get_CenterY() }
+        set { try! _default.put_CenterY(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.scaletransform.scalex)
+    public var scaleX : Double {
+        get { try! _default.get_ScaleX() }
+        set { try! _default.put_ScaleX(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.scaletransform.scaley)
+    public var scaleY : Double {
+        get { try! _default.get_ScaleY() }
+        set { try! _default.put_ScaleY(newValue) }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - ScaleTransform Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Media {
+    public enum ScaleTransformBridge: AbiBridge {
+        public typealias SwiftProjection = ScaleTransform
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIScaleTransform
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIScaleTransform>?) -> ScaleTransform? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class ScaleTransformMaker: MakeFromAbi {
+    public typealias SwiftType = ScaleTransform
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return ScaleTransform(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Media {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIScaleTransform: WindowsFoundation.IID = .init(
+        Data1: 0x94B064A4, Data2: 0x34F0, Data3: 0x5EF9, Data4: ( 0x8B,0x67,0x44,0x4F,0x56,0x99,0xF5,0x2A ) // 94B064A4-34F0-5EF9-8B67-444F5699F52A
+    ) 
+
+    public class IScaleTransform: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIScaleTransform }
+
+        public func get_CenterX() throws -> Double {
+            var value: DOUBLE = 0.0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIScaleTransform.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_CenterX(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_CenterX(_ value: Double) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIScaleTransform.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_CenterX(pThis, value))
+            }
+        }
+
+        public func get_CenterY() throws -> Double {
+            var value: DOUBLE = 0.0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIScaleTransform.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_CenterY(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_CenterY(_ value: Double) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIScaleTransform.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_CenterY(pThis, value))
+            }
+        }
+
+        public func get_ScaleX() throws -> Double {
+            var value: DOUBLE = 0.0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIScaleTransform.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_ScaleX(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_ScaleX(_ value: Double) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIScaleTransform.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_ScaleX(pThis, value))
+            }
+        }
+
+        public func get_ScaleY() throws -> Double {
+            var value: DOUBLE = 0.0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIScaleTransform.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_ScaleY(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_ScaleY(_ value: Double) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIScaleTransform.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_ScaleY(pThis, value))
+            }
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIScaleTransformStatics: WindowsFoundation.IID = .init(
+        Data1: 0x76485BD5, Data2: 0xA5BF, Data3: 0x5790, Data4: ( 0xA8,0x37,0x81,0x93,0xC8,0x4D,0xF3,0x53 ) // 76485BD5-A5BF-5790-A837-8193C84DF353
+    ) 
+
+    public class IScaleTransformStatics: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIScaleTransformStatics }
+
+        public func get_CenterXProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIScaleTransformStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_CenterXProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_CenterYProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIScaleTransformStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_CenterYProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_ScaleXProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIScaleTransformStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_ScaleXProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_ScaleYProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIScaleTransformStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_ScaleYProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+    }
+
+}
 // MARK: - Shadow
 
 /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.shadow)
@@ -4994,6 +8788,216 @@ extension __ABI_Microsoft_UI_Xaml_Media {
 
     public class IShadowFactory: WindowsFoundation.IInspectable, @unchecked Sendable {
         override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CMedia_CIShadowFactory }
+
+    }
+
+}
+// MARK: - SkewTransform
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.skewtransform)
+@MainActor
+public final class SkewTransform : WinUI.Transform, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Media.ISkewTransform
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CISkewTransform
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi: fromAbi)
+    }
+
+    private static nonisolated let _defaultFactory: WindowsFoundation.IActivationFactory = try! RoGetActivationFactory("Microsoft.UI.Xaml.Media.SkewTransform")
+    nonisolated public init() {
+        super.init(fromAbi: try! Self._defaultFactory.ActivateInstance())
+    }
+
+    private static nonisolated let _ISkewTransformStatics: __ABI_Microsoft_UI_Xaml_Media.ISkewTransformStatics = try! RoGetActivationFactory("Microsoft.UI.Xaml.Media.SkewTransform")
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.skewtransform.anglexproperty)
+    public static var angleXProperty : WinUI.DependencyProperty! {
+        get { try! _ISkewTransformStatics.get_AngleXProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.skewtransform.angleyproperty)
+    public static var angleYProperty : WinUI.DependencyProperty! {
+        get { try! _ISkewTransformStatics.get_AngleYProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.skewtransform.centerxproperty)
+    public static var centerXProperty : WinUI.DependencyProperty! {
+        get { try! _ISkewTransformStatics.get_CenterXProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.skewtransform.centeryproperty)
+    public static var centerYProperty : WinUI.DependencyProperty! {
+        get { try! _ISkewTransformStatics.get_CenterYProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.skewtransform.anglex)
+    public var angleX : Double {
+        get { try! _default.get_AngleX() }
+        set { try! _default.put_AngleX(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.skewtransform.angley)
+    public var angleY : Double {
+        get { try! _default.get_AngleY() }
+        set { try! _default.put_AngleY(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.skewtransform.centerx)
+    public var centerX : Double {
+        get { try! _default.get_CenterX() }
+        set { try! _default.put_CenterX(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.skewtransform.centery)
+    public var centerY : Double {
+        get { try! _default.get_CenterY() }
+        set { try! _default.put_CenterY(newValue) }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - SkewTransform Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Media {
+    public enum SkewTransformBridge: AbiBridge {
+        public typealias SwiftProjection = SkewTransform
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CISkewTransform
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CMedia_CISkewTransform>?) -> SkewTransform? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class SkewTransformMaker: MakeFromAbi {
+    public typealias SwiftType = SkewTransform
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return SkewTransform(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Media {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CMedia_CISkewTransform: WindowsFoundation.IID = .init(
+        Data1: 0x230ABAA6, Data2: 0xA9B6, Data3: 0x5210, Data4: ( 0x87,0x3F,0x36,0xBE,0xA2,0x9D,0x7C,0x06 ) // 230ABAA6-A9B6-5210-873F-36BEA29D7C06
+    ) 
+
+    public class ISkewTransform: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CMedia_CISkewTransform }
+
+        public func get_CenterX() throws -> Double {
+            var value: DOUBLE = 0.0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CISkewTransform.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_CenterX(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_CenterX(_ value: Double) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CISkewTransform.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_CenterX(pThis, value))
+            }
+        }
+
+        public func get_CenterY() throws -> Double {
+            var value: DOUBLE = 0.0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CISkewTransform.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_CenterY(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_CenterY(_ value: Double) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CISkewTransform.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_CenterY(pThis, value))
+            }
+        }
+
+        public func get_AngleX() throws -> Double {
+            var value: DOUBLE = 0.0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CISkewTransform.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_AngleX(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_AngleX(_ value: Double) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CISkewTransform.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_AngleX(pThis, value))
+            }
+        }
+
+        public func get_AngleY() throws -> Double {
+            var value: DOUBLE = 0.0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CISkewTransform.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_AngleY(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_AngleY(_ value: Double) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CISkewTransform.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_AngleY(pThis, value))
+            }
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CMedia_CISkewTransformStatics: WindowsFoundation.IID = .init(
+        Data1: 0x93265150, Data2: 0x53D0, Data3: 0x52E3, Data4: ( 0x88,0xA3,0x3D,0x93,0xE2,0xED,0x86,0x1A ) // 93265150-53D0-52E3-88A3-3D93E2ED861A
+    ) 
+
+    public class ISkewTransformStatics: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CMedia_CISkewTransformStatics }
+
+        public func get_CenterXProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CISkewTransformStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_CenterXProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_CenterYProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CISkewTransformStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_CenterYProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_AngleXProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CISkewTransformStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_AngleXProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_AngleYProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CISkewTransformStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_AngleYProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
 
     }
 
@@ -5817,6 +9821,285 @@ extension __ABI_Microsoft_UI_Xaml_Media {
 
     public class ITransformFactory: WindowsFoundation.IInspectable, @unchecked Sendable {
         override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CMedia_CITransformFactory }
+
+    }
+
+}
+// MARK: - TransformCollection
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.transformcollection)
+@MainActor
+public final class TransformCollection : WinRTClass, @unchecked Sendable, IVector, IIterable {
+    public typealias T = Transform?
+    private typealias SwiftABI = WinUI.IVectorTransform
+    private typealias CABI = __x_ABI_C__FIVector_1___x_ABI_CMicrosoft__CUI__CXaml__CMedia__CTransform
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi)
+    }
+
+    nonisolated override public func queryInterface(_ iid: WindowsFoundation.IID) -> IUnknownRef? {
+        return super.queryInterface(iid)
+    }
+    private static nonisolated let _defaultFactory: WindowsFoundation.IActivationFactory = try! RoGetActivationFactory("Microsoft.UI.Xaml.Media.TransformCollection")
+    nonisolated override public init() {
+        super.init(try! Self._defaultFactory.ActivateInstance())
+    }
+
+    // MARK: Collection
+    public typealias Element = T
+    public nonisolated var startIndex: Int { 0 }
+    public nonisolated var endIndex: Int { Int(size) }
+    public nonisolated func index(after i: Int) -> Int {
+        i+1
+    }
+
+    public nonisolated func index(of: Element) -> Int? {
+        var index: UInt32 = 0
+        let result = indexOf(of, &index)
+        guard result else { return nil }
+        return Int(index)
+    }
+    public nonisolated var count: Int { Int(size) }
+
+
+    public nonisolated subscript(position: Int) -> Element {
+        get {
+            getAt(UInt32(position))
+        }
+        set(newValue) {
+            setAt(UInt32(position), newValue)
+        }
+    }
+
+    public nonisolated func removeLast() {
+        removeAtEnd()
+    }
+
+    // MARK: WinRT
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.transformcollection.getat)
+    public nonisolated func getAt(_ index: UInt32) -> Transform? {
+        try! _default.GetAt(index)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.transformcollection.getview)
+    public nonisolated func getView() -> WindowsFoundation.AnyIVectorView<Transform?>? {
+        try! _default.GetView()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.transformcollection.indexof)
+    public nonisolated func indexOf(_ value: Transform?, _ index: inout UInt32) -> Bool {
+        try! _default.IndexOf(value, &index)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.transformcollection.setat)
+    public nonisolated func setAt(_ index: UInt32, _ value: Transform?) {
+        try! _default.SetAt(index, value)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.transformcollection.insertat)
+    public nonisolated func insertAt(_ index: UInt32, _ value: Transform?) {
+        try! _default.InsertAt(index, value)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.transformcollection.removeat)
+    public nonisolated func removeAt(_ index: UInt32) {
+        try! _default.RemoveAt(index)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.transformcollection.append)
+    public nonisolated func append(_ value: Transform?) {
+        try! _default.Append(value)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.transformcollection.removeatend)
+    public nonisolated func removeAtEnd() {
+        try! _default.RemoveAtEnd()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.transformcollection.clear)
+    public nonisolated func clear() {
+        try! _default.Clear()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.transformcollection.getmany)
+    public nonisolated func getMany(_ startIndex: UInt32, _ items: inout [Transform?]) -> UInt32 {
+        try! _default.GetMany(startIndex, &items)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.transformcollection.replaceall)
+    public nonisolated func replaceAll(_ items: [Transform?]) {
+        try! _default.ReplaceAll(items)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.transformcollection.size)
+    public nonisolated var size : UInt32 {
+        get { try! _default.get_Size() }
+    }
+
+    private nonisolated(unsafe) lazy var _IIterable: IIterableTransform! = getInterfaceForCaching()
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.transformcollection.first)
+    public nonisolated func first() -> WindowsFoundation.AnyIIterator<Transform?>? {
+        try! _IIterable.First()
+    }
+
+    deinit {
+        _default = nil
+        _IIterable = nil
+    }
+}
+
+// MARK: - TransformCollection Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Media {
+    public enum TransformCollectionBridge: AbiBridge {
+        public typealias SwiftProjection = TransformCollection
+        public typealias CABI = __x_ABI_C__FIVector_1___x_ABI_CMicrosoft__CUI__CXaml__CMedia__CTransform
+        public static func from(abi: consuming ComPtr<__x_ABI_C__FIVector_1___x_ABI_CMicrosoft__CUI__CXaml__CMedia__CTransform>?) -> TransformCollection? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class TransformCollectionMaker: MakeFromAbi {
+    public typealias SwiftType = TransformCollection
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return TransformCollection(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Media {
+}
+// MARK: - TransformGroup
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.transformgroup)
+@MainActor
+public final class TransformGroup : WinUI.Transform, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Media.ITransformGroup
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CITransformGroup
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi: fromAbi)
+    }
+
+    private static nonisolated let _defaultFactory: WindowsFoundation.IActivationFactory = try! RoGetActivationFactory("Microsoft.UI.Xaml.Media.TransformGroup")
+    nonisolated public init() {
+        super.init(fromAbi: try! Self._defaultFactory.ActivateInstance())
+    }
+
+    private static nonisolated let _ITransformGroupStatics: __ABI_Microsoft_UI_Xaml_Media.ITransformGroupStatics = try! RoGetActivationFactory("Microsoft.UI.Xaml.Media.TransformGroup")
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.transformgroup.childrenproperty)
+    public static var childrenProperty : WinUI.DependencyProperty! {
+        get { try! _ITransformGroupStatics.get_ChildrenProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.transformgroup.children)
+    public var children : TransformCollection! {
+        get { try! _default.get_Children() }
+        set { try! _default.put_Children(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.media.transformgroup.value)
+    public var value : Matrix {
+        get { try! _default.get_Value() }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - TransformGroup Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Media {
+    public enum TransformGroupBridge: AbiBridge {
+        public typealias SwiftProjection = TransformGroup
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CITransformGroup
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CMedia_CITransformGroup>?) -> TransformGroup? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class TransformGroupMaker: MakeFromAbi {
+    public typealias SwiftType = TransformGroup
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return TransformGroup(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Media {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CMedia_CITransformGroup: WindowsFoundation.IID = .init(
+        Data1: 0x17C55F3B, Data2: 0x899C, Data3: 0x588F, Data4: ( 0x8B,0xD4,0x40,0xFA,0x3A,0x5F,0xCB,0x04 ) // 17C55F3B-899C-588F-8BD4-40FA3A5FCB04
+    ) 
+
+    public class ITransformGroup: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CMedia_CITransformGroup }
+
+        public func get_Children() throws -> WinUI.TransformCollection? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CITransformGroup.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_Children(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml_Media.TransformCollectionBridge.from(abi: value)
+        }
+
+        public func put_Children(_ value: WinUI.TransformCollection?) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CITransformGroup.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_Children(pThis, RawPointer(value)))
+            }
+        }
+
+        public func get_Value() throws -> WinUI.Matrix {
+            var value: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CMatrix = .init()
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CITransformGroup.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Value(pThis, &value))
+            }
+            return .from(abi: value)
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CMedia_CITransformGroupStatics: WindowsFoundation.IID = .init(
+        Data1: 0x8F1508F6, Data2: 0x7DCF, Data3: 0x53D5, Data4: ( 0xBB,0xC0,0xD8,0xFC,0xD9,0x6D,0x73,0x99 ) // 8F1508F6-7DCF-53D5-BBC0-D8FCD96D7399
+    ) 
+
+    public class ITransformGroupStatics: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CMedia_CITransformGroupStatics }
+
+        public func get_ChildrenProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CITransformGroupStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_ChildrenProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
 
     }
 
