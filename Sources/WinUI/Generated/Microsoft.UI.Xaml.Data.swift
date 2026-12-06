@@ -417,6 +417,37 @@ extension __IMPL_Microsoft_UI_Xaml_Data {
           )
         }()
 
+        // MARK: Collection
+        fileprivate typealias Element = T
+        fileprivate nonisolated var startIndex: Int { 0 }
+        fileprivate nonisolated var endIndex: Int { Int(size) }
+        fileprivate nonisolated func index(after i: Int) -> Int {
+            i+1
+        }
+
+        fileprivate nonisolated func index(of: Element) -> Int? {
+            var index: UInt32 = 0
+            let result = indexOf(of, &index)
+            guard result else { return nil }
+            return Int(index)
+        }
+        fileprivate nonisolated var count: Int { Int(size) }
+
+
+        fileprivate nonisolated subscript(position: Int) -> Element {
+            get {
+                getAt(UInt32(position))
+            }
+            set(newValue) {
+                setAt(UInt32(position), newValue)
+            }
+        }
+
+        fileprivate nonisolated func removeLast() {
+            removeAtEnd()
+        }
+
+        // MARK: WinRT
         private nonisolated(unsafe) lazy var _IObservableVector: IObservableVectorAny! = getInterfaceForCaching()
         /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.data.icollectionview.vectorchanged)
         fileprivate nonisolated(unsafe) lazy var vectorChanged : Event<VectorChangedEventHandler<Any?>> = {
