@@ -8356,6 +8356,12 @@ public final class Setter : WinUI.SetterBase, @unchecked Sendable {
         super.init(fromAbi: try! Self._ISetterFactory.CreateInstance(targetProperty, value))
     }
 
+    private static nonisolated let _ISetterStatics2: __ABI_Microsoft_UI_Xaml.ISetterStatics2 = try! RoGetActivationFactory("Microsoft.UI.Xaml.Setter")
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.setter.valueproperty)
+    public static var valueProperty : DependencyProperty! {
+        get { try! _ISetterStatics2.get_ValueProperty() }
+    }
+
     /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.setter.property)
     public var property : DependencyProperty! {
         get { try! _default.get_Property() }
@@ -8474,6 +8480,24 @@ extension __ABI_Microsoft_UI_Xaml {
                 }
             }
             return ISetter(instance!)
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CISetterStatics2: WindowsFoundation.IID = .init(
+        Data1: 0x2C5FF014, Data2: 0x59BC, Data3: 0x5438, Data4: ( 0x98,0xB9,0x22,0x92,0xBD,0x4D,0x07,0x31 ) // 2C5FF014-59BC-5438-98B9-2292BD4D0731
+    ) 
+
+    public class ISetterStatics2: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CISetterStatics2 }
+
+        public func get_ValueProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CISetterStatics2.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_ValueProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
         }
 
     }

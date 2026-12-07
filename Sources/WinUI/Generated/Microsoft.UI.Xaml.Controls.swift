@@ -86592,6 +86592,27 @@ open class TitleBar : WinUI.Control, @unchecked Sendable {
         get { try! _ITitleBarStatics.get_TitleProperty() }
     }
 
+    private static nonisolated let _ITitleBarStatics2: __ABI_Microsoft_UI_Xaml_Controls.ITitleBarStatics2 = try! RoGetActivationFactory("Microsoft.UI.Xaml.Controls.TitleBar")
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.titlebar.getisdragregion)
+    public class func getIsDragRegion(_ element: WinUI.UIElement!) throws -> Bool? {
+        return try _ITitleBarStatics2.GetIsDragRegion(element)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.titlebar.setisdragregion)
+    public class func setIsDragRegion(_ element: WinUI.UIElement!, _ value: Bool?) throws {
+        try _ITitleBarStatics2.SetIsDragRegion(element, value)
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.titlebar.autorefreshdragregionsproperty)
+    public class var autoRefreshDragRegionsProperty : WinUI.DependencyProperty! {
+        get { try! _ITitleBarStatics2.get_AutoRefreshDragRegionsProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.titlebar.isdragregionproperty)
+    public class var isDragRegionProperty : WinUI.DependencyProperty! {
+        get { try! _ITitleBarStatics2.get_IsDragRegionProperty() }
+    }
+
     /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.titlebar.content)
     public var content : WinUI.UIElement! {
         get { try! _default.get_Content() }
@@ -86685,8 +86706,21 @@ open class TitleBar : WinUI.Control, @unchecked Sendable {
       )
     }()
 
+    private nonisolated(unsafe) lazy var _ITitleBar2: __ABI_Microsoft_UI_Xaml_Controls.ITitleBar2! = getInterfaceForCaching()
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.titlebar.recomputedragregions)
+    public func recomputeDragRegions() throws {
+        try _ITitleBar2.RecomputeDragRegions()
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.controls.titlebar.autorefreshdragregions)
+    public var autoRefreshDragRegions : Bool {
+        get { try! _ITitleBar2.get_AutoRefreshDragRegions() }
+        set { try! _ITitleBar2.put_AutoRefreshDragRegions(newValue) }
+    }
+
     deinit {
         _default = nil
+        _ITitleBar2 = nil
     }
 }
 
@@ -86913,6 +86947,35 @@ extension __ABI_Microsoft_UI_Xaml_Controls {
 
     }
 
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CITitleBar2: WindowsFoundation.IID = .init(
+        Data1: 0x55533AC5, Data2: 0x80BF, Data3: 0x5B29, Data4: ( 0x8B,0xE9,0x4F,0xAD,0xB7,0x34,0xDB,0x0A ) // 55533AC5-80BF-5B29-8BE9-4FADB734DB0A
+    ) 
+
+    public class ITitleBar2: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CITitleBar2 }
+
+        public func get_AutoRefreshDragRegions() throws -> Bool {
+            var value: boolean = 0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CITitleBar2.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_AutoRefreshDragRegions(pThis, &value))
+            }
+            return .init(from: value)
+        }
+
+        public func put_AutoRefreshDragRegions(_ value: Bool) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CITitleBar2.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_AutoRefreshDragRegions(pThis, .init(from: value)))
+            }
+        }
+
+        public func RecomputeDragRegions() throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CITitleBar2.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.RecomputeDragRegions(pThis))
+            }
+        }
+
+    }
+
     private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CITitleBarFactory: WindowsFoundation.IID = .init(
         Data1: 0xC4452799, Data2: 0x4606, Data3: 0x59EF, Data4: ( 0x93,0x92,0xA0,0x54,0x8D,0x48,0xB8,0x2E ) // C4452799-4606-59EF-9392-A0548D48B82E
     ) 
@@ -87030,6 +87093,50 @@ extension __ABI_Microsoft_UI_Xaml_Controls {
                 }
             }
             return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CITitleBarStatics2: WindowsFoundation.IID = .init(
+        Data1: 0xCD36D484, Data2: 0x36F5, Data3: 0x510C, Data4: ( 0x9E,0xCD,0x7E,0x28,0x9C,0x97,0xF2,0x63 ) // CD36D484-36F5-510C-9ECD-7E289C97F263
+    ) 
+
+    public class ITitleBarStatics2: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CControls_CITitleBarStatics2 }
+
+        public func get_AutoRefreshDragRegionsProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CITitleBarStatics2.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_AutoRefreshDragRegionsProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_IsDragRegionProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CITitleBarStatics2.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_IsDragRegionProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func GetIsDragRegion(_ element: WinUI.UIElement?) throws -> Bool? {
+            let (result) = try ComPtrs.initialize { resultAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CITitleBarStatics2.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.GetIsDragRegion(pThis, RawPointer(element), &resultAbi))
+                }
+            }
+            return WinUI.__x_ABI_C__FIReference_1_booleanWrapper.unwrapFrom(abi: result)
+        }
+
+        public func SetIsDragRegion(_ element: WinUI.UIElement?, _ value: Bool?) throws {
+            let valueWrapper = WinUI.__x_ABI_C__FIReference_1_booleanWrapper(value)
+            let _value = try! valueWrapper?.toABI { $0 }
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CControls_CITitleBarStatics2.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.SetIsDragRegion(pThis, RawPointer(element), _value))
+            }
         }
 
     }
