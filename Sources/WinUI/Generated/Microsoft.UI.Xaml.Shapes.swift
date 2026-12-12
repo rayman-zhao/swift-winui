@@ -69,6 +69,216 @@ extension __ABI_Microsoft_UI_Xaml_Shapes {
     }
 
 }
+// MARK: - Line
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.shapes.line)
+@MainActor
+public final class Line : WinUI.Shape, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Shapes.ILine
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CShapes_CILine
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi: fromAbi)
+    }
+
+    private static nonisolated let _defaultFactory: WindowsFoundation.IActivationFactory = try! RoGetActivationFactory("Microsoft.UI.Xaml.Shapes.Line")
+    nonisolated override public init() {
+        super.init(fromAbi: try! Self._defaultFactory.ActivateInstance())
+    }
+
+    private static nonisolated let _ILineStatics: __ABI_Microsoft_UI_Xaml_Shapes.ILineStatics = try! RoGetActivationFactory("Microsoft.UI.Xaml.Shapes.Line")
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.shapes.line.x1property)
+    public static var x1Property : WinUI.DependencyProperty! {
+        get { try! _ILineStatics.get_X1Property() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.shapes.line.x2property)
+    public static var x2Property : WinUI.DependencyProperty! {
+        get { try! _ILineStatics.get_X2Property() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.shapes.line.y1property)
+    public static var y1Property : WinUI.DependencyProperty! {
+        get { try! _ILineStatics.get_Y1Property() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.shapes.line.y2property)
+    public static var y2Property : WinUI.DependencyProperty! {
+        get { try! _ILineStatics.get_Y2Property() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.shapes.line.x1)
+    public var x1 : Double {
+        get { try! _default.get_X1() }
+        set { try! _default.put_X1(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.shapes.line.x2)
+    public var x2 : Double {
+        get { try! _default.get_X2() }
+        set { try! _default.put_X2(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.shapes.line.y1)
+    public var y1 : Double {
+        get { try! _default.get_Y1() }
+        set { try! _default.put_Y1(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.shapes.line.y2)
+    public var y2 : Double {
+        get { try! _default.get_Y2() }
+        set { try! _default.put_Y2(newValue) }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - Line Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Shapes {
+    public enum LineBridge: AbiBridge {
+        public typealias SwiftProjection = Line
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CShapes_CILine
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CShapes_CILine>?) -> Line? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class LineMaker: MakeFromAbi {
+    public typealias SwiftType = Line
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return Line(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Shapes {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CShapes_CILine: WindowsFoundation.IID = .init(
+        Data1: 0x507B3858, Data2: 0xAF7E, Data3: 0x559B, Data4: ( 0xA8,0x7E,0x4C,0xC6,0xA5,0xD8,0xBA,0x96 ) // 507B3858-AF7E-559B-A87E-4CC6A5D8BA96
+    ) 
+
+    public class ILine: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CShapes_CILine }
+
+        public func get_X1() throws -> Double {
+            var value: DOUBLE = 0.0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CShapes_CILine.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_X1(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_X1(_ value: Double) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CShapes_CILine.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_X1(pThis, value))
+            }
+        }
+
+        public func get_Y1() throws -> Double {
+            var value: DOUBLE = 0.0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CShapes_CILine.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Y1(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_Y1(_ value: Double) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CShapes_CILine.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_Y1(pThis, value))
+            }
+        }
+
+        public func get_X2() throws -> Double {
+            var value: DOUBLE = 0.0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CShapes_CILine.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_X2(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_X2(_ value: Double) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CShapes_CILine.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_X2(pThis, value))
+            }
+        }
+
+        public func get_Y2() throws -> Double {
+            var value: DOUBLE = 0.0
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CShapes_CILine.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_Y2(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_Y2(_ value: Double) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CShapes_CILine.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_Y2(pThis, value))
+            }
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CShapes_CILineStatics: WindowsFoundation.IID = .init(
+        Data1: 0xA425BF93, Data2: 0xF1F3, Data3: 0x5DCB, Data4: ( 0x99,0x7E,0xB6,0xA2,0x6F,0x7A,0xE8,0xC0 ) // A425BF93-F1F3-5DCB-997E-B6A26F7AE8C0
+    ) 
+
+    public class ILineStatics: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CShapes_CILineStatics }
+
+        public func get_X1Property() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CShapes_CILineStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_X1Property(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_Y1Property() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CShapes_CILineStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_Y1Property(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_X2Property() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CShapes_CILineStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_X2Property(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_Y2Property() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CShapes_CILineStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_Y2Property(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+    }
+
+}
 // MARK: - Path
 
 /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.shapes.path)
@@ -217,6 +427,292 @@ extension __ABI_Microsoft_UI_Xaml_Shapes {
             let (value) = try ComPtrs.initialize { valueAbi in
                 _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CShapes_CIPathStatics.self) { pThis in
                     try CHECKED(pThis.pointee.lpVtbl.pointee.get_DataProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+    }
+
+}
+// MARK: - Polygon
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.shapes.polygon)
+@MainActor
+public final class Polygon : WinUI.Shape, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Shapes.IPolygon
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CShapes_CIPolygon
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi: fromAbi)
+    }
+
+    private static nonisolated let _defaultFactory: WindowsFoundation.IActivationFactory = try! RoGetActivationFactory("Microsoft.UI.Xaml.Shapes.Polygon")
+    nonisolated override public init() {
+        super.init(fromAbi: try! Self._defaultFactory.ActivateInstance())
+    }
+
+    private static nonisolated let _IPolygonStatics: __ABI_Microsoft_UI_Xaml_Shapes.IPolygonStatics = try! RoGetActivationFactory("Microsoft.UI.Xaml.Shapes.Polygon")
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.shapes.polygon.fillruleproperty)
+    public static var fillRuleProperty : WinUI.DependencyProperty! {
+        get { try! _IPolygonStatics.get_FillRuleProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.shapes.polygon.pointsproperty)
+    public static var pointsProperty : WinUI.DependencyProperty! {
+        get { try! _IPolygonStatics.get_PointsProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.shapes.polygon.fillrule)
+    public var fillRule : WinUI.FillRule {
+        get { try! _default.get_FillRule() }
+        set { try! _default.put_FillRule(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.shapes.polygon.points)
+    public var points : WinUI.PointCollection! {
+        get { try! _default.get_Points() }
+        set { try! _default.put_Points(newValue) }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - Polygon Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Shapes {
+    public enum PolygonBridge: AbiBridge {
+        public typealias SwiftProjection = Polygon
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CShapes_CIPolygon
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CShapes_CIPolygon>?) -> Polygon? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class PolygonMaker: MakeFromAbi {
+    public typealias SwiftType = Polygon
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return Polygon(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Shapes {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CShapes_CIPolygon: WindowsFoundation.IID = .init(
+        Data1: 0xFA126347, Data2: 0xD1D4, Data3: 0x54DD, Data4: ( 0xB1,0xA4,0xC3,0x50,0x19,0x39,0x79,0x44 ) // FA126347-D1D4-54DD-B1A4-C35019397944
+    ) 
+
+    public class IPolygon: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CShapes_CIPolygon }
+
+        public func get_FillRule() throws -> WinUI.FillRule {
+            var value: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CFillRule = .init(0)
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CShapes_CIPolygon.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_FillRule(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_FillRule(_ value: WinUI.FillRule) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CShapes_CIPolygon.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_FillRule(pThis, value))
+            }
+        }
+
+        public func get_Points() throws -> WinUI.PointCollection? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CShapes_CIPolygon.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_Points(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml_Media.PointCollectionBridge.from(abi: value)
+        }
+
+        public func put_Points(_ value: WinUI.PointCollection?) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CShapes_CIPolygon.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_Points(pThis, RawPointer(value)))
+            }
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CShapes_CIPolygonStatics: WindowsFoundation.IID = .init(
+        Data1: 0x85DDBADA, Data2: 0x9E37, Data3: 0x5971, Data4: ( 0xA9,0xAA,0xDC,0xE3,0x1F,0x9C,0xF6,0x7A ) // 85DDBADA-9E37-5971-A9AA-DCE31F9CF67A
+    ) 
+
+    public class IPolygonStatics: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CShapes_CIPolygonStatics }
+
+        public func get_FillRuleProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CShapes_CIPolygonStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_FillRuleProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_PointsProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CShapes_CIPolygonStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_PointsProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+    }
+
+}
+// MARK: - Polyline
+
+/// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.shapes.polyline)
+@MainActor
+public final class Polyline : WinUI.Shape, @unchecked Sendable {
+    private typealias SwiftABI = __ABI_Microsoft_UI_Xaml_Shapes.IPolyline
+    private typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CShapes_CIPolyline
+    private nonisolated(unsafe) lazy var _default: SwiftABI! = getInterfaceForCaching()
+    @_spi(WinRTInternal)
+    nonisolated override public func _getABI<T>() -> UnsafeMutablePointer<T>? {
+        if T.self == CABI.self {
+            return RawPointer(_default)
+        }
+        return super._getABI()
+    }
+
+    @_spi(WinRTInternal)
+    nonisolated override public init(fromAbi: WindowsFoundation.IInspectable) {
+        super.init(fromAbi: fromAbi)
+    }
+
+    private static nonisolated let _defaultFactory: WindowsFoundation.IActivationFactory = try! RoGetActivationFactory("Microsoft.UI.Xaml.Shapes.Polyline")
+    nonisolated override public init() {
+        super.init(fromAbi: try! Self._defaultFactory.ActivateInstance())
+    }
+
+    private static nonisolated let _IPolylineStatics: __ABI_Microsoft_UI_Xaml_Shapes.IPolylineStatics = try! RoGetActivationFactory("Microsoft.UI.Xaml.Shapes.Polyline")
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.shapes.polyline.fillruleproperty)
+    public static var fillRuleProperty : WinUI.DependencyProperty! {
+        get { try! _IPolylineStatics.get_FillRuleProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.shapes.polyline.pointsproperty)
+    public static var pointsProperty : WinUI.DependencyProperty! {
+        get { try! _IPolylineStatics.get_PointsProperty() }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.shapes.polyline.fillrule)
+    public var fillRule : WinUI.FillRule {
+        get { try! _default.get_FillRule() }
+        set { try! _default.put_FillRule(newValue) }
+    }
+
+    /// [Open Microsoft documentation](https://learn.microsoft.com/windows/windows-app-sdk/api/winrt/microsoft.ui.xaml.shapes.polyline.points)
+    public var points : WinUI.PointCollection! {
+        get { try! _default.get_Points() }
+        set { try! _default.put_Points(newValue) }
+    }
+
+    deinit {
+        _default = nil
+    }
+}
+
+// MARK: - Polyline Internals
+
+@_spi(WinRTInternal)
+extension __IMPL_Microsoft_UI_Xaml_Shapes {
+    public enum PolylineBridge: AbiBridge {
+        public typealias SwiftProjection = Polyline
+        public typealias CABI = __x_ABI_CMicrosoft_CUI_CXaml_CShapes_CIPolyline
+        public static func from(abi: consuming ComPtr<__x_ABI_CMicrosoft_CUI_CXaml_CShapes_CIPolyline>?) -> Polyline? {
+            guard let abi = abi else { return nil }
+            return .init(fromAbi: WindowsFoundation.IInspectable(abi))
+        }
+    }
+
+}
+@_spi(WinRTInternal)
+public class PolylineMaker: MakeFromAbi {
+    public typealias SwiftType = Polyline
+    public static func from(abi: WindowsFoundation.IInspectable) -> SwiftType {
+        return Polyline(fromAbi: abi)
+    }
+}
+@_spi(WinRTInternal)
+extension __ABI_Microsoft_UI_Xaml_Shapes {
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CShapes_CIPolyline: WindowsFoundation.IID = .init(
+        Data1: 0xC7F0BEC6, Data2: 0x184C, Data3: 0x5D96, Data4: ( 0x81,0x02,0x04,0xDD,0x21,0x1E,0x10,0x0C ) // C7F0BEC6-184C-5D96-8102-04DD211E100C
+    ) 
+
+    public class IPolyline: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CShapes_CIPolyline }
+
+        public func get_FillRule() throws -> WinUI.FillRule {
+            var value: __x_ABI_CMicrosoft_CUI_CXaml_CMedia_CFillRule = .init(0)
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CShapes_CIPolyline.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.get_FillRule(pThis, &value))
+            }
+            return value
+        }
+
+        public func put_FillRule(_ value: WinUI.FillRule) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CShapes_CIPolyline.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_FillRule(pThis, value))
+            }
+        }
+
+        public func get_Points() throws -> WinUI.PointCollection? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CShapes_CIPolyline.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_Points(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml_Media.PointCollectionBridge.from(abi: value)
+        }
+
+        public func put_Points(_ value: WinUI.PointCollection?) throws {
+            _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CShapes_CIPolyline.self) { pThis in
+                try CHECKED(pThis.pointee.lpVtbl.pointee.put_Points(pThis, RawPointer(value)))
+            }
+        }
+
+    }
+
+    private static let IID___x_ABI_CMicrosoft_CUI_CXaml_CShapes_CIPolylineStatics: WindowsFoundation.IID = .init(
+        Data1: 0x48840FE7, Data2: 0xD735, Data3: 0x5080, Data4: ( 0x9C,0x6D,0x28,0x62,0x66,0x5C,0xDD,0xA0 ) // 48840FE7-D735-5080-9C6D-2862665CDDA0
+    ) 
+
+    public class IPolylineStatics: WindowsFoundation.IInspectable, @unchecked Sendable {
+        override public class var IID: WindowsFoundation.IID { IID___x_ABI_CMicrosoft_CUI_CXaml_CShapes_CIPolylineStatics }
+
+        public func get_FillRuleProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CShapes_CIPolylineStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_FillRuleProperty(pThis, &valueAbi))
+                }
+            }
+            return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)
+        }
+
+        public func get_PointsProperty() throws -> WinUI.DependencyProperty? {
+            let (value) = try ComPtrs.initialize { valueAbi in
+                _ = try perform(as: __x_ABI_CMicrosoft_CUI_CXaml_CShapes_CIPolylineStatics.self) { pThis in
+                    try CHECKED(pThis.pointee.lpVtbl.pointee.get_PointsProperty(pThis, &valueAbi))
                 }
             }
             return __IMPL_Microsoft_UI_Xaml.DependencyPropertyBridge.from(abi: value)

@@ -45,9 +45,7 @@
     "Microsoft.UI.Xaml.Media.Imaging",
 
     "Microsoft.UI.Xaml.Setter",
-    "Microsoft.UI.Xaml.Shapes.Ellipse",
-    "Microsoft.UI.Xaml.Shapes.Path",
-    "Microsoft.UI.Xaml.Shapes.Rectangle",
+    "Microsoft.UI.Xaml.Shapes",
     "Microsoft.UI.Xaml.VisualStateManager",
     "Microsoft.UI.Xaml.Window",
     "Microsoft.UI.Xaml.XamlTypeInfo.XamlControlsXamlMetaDataProvider"
